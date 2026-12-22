@@ -1967,3 +1967,5 @@ About a minute	约 1 分钟
 Less than a minute left	剩余不足 1 分钟
 About a minute left	剩余约 1 分钟
 Saving the shaders	正在保存着色器
+Turnip for Peanuts Native (Alliance-Sky)	Turnip Peanuts 专版（Alliance-Sky，推荐 Y700）
+Turnip builds tuned for Peanuts Native (Adreno 6xx/7xx and 8xx/Gen 8, KGSL clock floor, Full LTO).	专为 Peanuts Native 调优的 Turnip 驱动（支持 Adreno 6xx/7xx 与 8xx/Gen 8，含 KGSL 频率保底与 Full LTO 优化）。
