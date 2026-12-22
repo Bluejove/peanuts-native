@@ -11,7 +11,7 @@ HERE=$(cd "$(dirname "$0")" && pwd)
 [ -f "$INC/Python.h" ] || { echo "[RED] $INC has no Python.h"; exit 1; }
 [ -n "${ANDROID_NDK_HOME:-}" ] || { echo "[RED] set ANDROID_NDK_HOME"; exit 1; }
 BIN=$(ls -d "$ANDROID_NDK_HOME"/toolchains/llvm/prebuilt/*/bin | head -1)
-ORYON_FLAGS="${ORYON_FLAGS:--march=armv8.2-a+crc+crypto+lse+dotprod+fp16+rdm+rcpc}"
+ORYON_FLAGS="${ORYON_FLAGS:--march=armv8.6-a+crc+crypto+fp16+fp16fml+sha3+sm4+i8mm+bf16}"
 mkdir -p "$S/python/bin"
 "$BIN/clang" --target=aarch64-linux-android33 $ORYON_FLAGS -O2 -Wall -ffile-prefix-map="$HERE"/=dm/peanuts/pack_worker/ -ffile-prefix-map="$INC"/=python3.14/ -fPIE -pie -I"$INC" -o "$S/python/bin/nxpack_worker" "$HERE/pack_worker.c" \
   -L"$S/lib" -lpython3.14 -Wl,-rpath,'$ORIGIN/../../lib' -Wl,-z,max-page-size=16384

@@ -11,7 +11,7 @@ NDK=${ANDROID_NDK_HOME:-$(ls -d ~/Library/Android/sdk/ndk/* 2>/dev/null | sort -
 mkdir -p $W; W=${W:A}
 [ -d $W/src ] || git clone -q --depth 1 -b $TAG https://github.com/KhronosGroup/SPIRV-Tools.git $W/src
 [ -d $W/src/external/spirv-headers ] || git clone -q --depth 1 -b $TAG https://github.com/KhronosGroup/SPIRV-Headers.git $W/src/external/spirv-headers
-ORYON_FLAGS="${ORYON_FLAGS:--march=armv8.2-a+crc+crypto+lse+dotprod+fp16+rdm+rcpc}"
+ORYON_FLAGS="${ORYON_FLAGS:--march=armv8.6-a+crc+crypto+fp16+fp16fml+sha3+sm4+i8mm+bf16}"
 cmake -S $W/src -B $W/build-android -G Ninja -DCMAKE_TOOLCHAIN_FILE=$NDK/build/cmake/android.toolchain.cmake -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-33 \
   -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_FLAGS="$ORYON_FLAGS" -DCMAKE_CXX_FLAGS="$ORYON_FLAGS" -DSPIRV_SKIP_TESTS=ON -DSPIRV_WERROR=OFF -DCMAKE_SHARED_LINKER_FLAGS=-Wl,-z,max-page-size=16384 > $W/cmake.log
 ninja -C $W/build-android SPIRV-Tools-shared > $W/ninja.log

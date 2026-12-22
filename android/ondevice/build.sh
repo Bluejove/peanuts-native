@@ -20,8 +20,8 @@ mkdir -p $W; W=${W:A}
 NDK=${ANDROID_NDK_HOME:-$(ls -d ~/Library/Android/sdk/ndk/* 2>/dev/null | sort -V | tail -1)}
 [ -d "$NDK/toolchains/llvm/prebuilt" ] || { echo "[RED] no Android NDK (set ANDROID_NDK_HOME)"; exit 1; }
 BIN=$(ls -d $NDK/toolchains/llvm/prebuilt/*/bin | head -1)
-# Y700 Gen 5 (Snapdragon 8 Elite Gen 5 / Oryon): ARMv8.2+ without SVE (Oryon has no SVE/SVE2)
-ORYON_FLAGS="${ORYON_FLAGS:--march=armv8.2-a+crc+crypto+lse+dotprod+fp16+rdm+rcpc}"
+# Y700 Gen 5 (Snapdragon 8 Elite Gen 5 / SM8850P): ARMv8.6-A verified against /proc/cpuinfo features
+ORYON_FLAGS="${ORYON_FLAGS:--march=armv8.6-a+crc+crypto+fp16+fp16fml+sha3+sm4+i8mm+bf16}"
 CC="$BIN/clang --target=aarch64-linux-android33 $ORYON_FLAGS"
 PYV=3.14.6
 sha256_of() {

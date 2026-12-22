@@ -74,9 +74,19 @@ class TranslatorTest(unittest.TestCase):
             '中文文本保持不变',
             'Docked\nHandheld',
             'Console mode: Docked',
+            'Set up',
+            'Ready, with limits',
+            '4 games run with less here.',
+            'Graphics self-test running (600 frames, about 10 s)',
+            'PASS (return code 0)',
         ]
         out = dict(zip(samples, self.translate(*samples)))
         self.assertEqual(out['Settings'], '设置')
+        self.assertEqual(out['Set up'], '开始设置')
+        self.assertEqual(out['Ready, with limits'], '基本就绪（存在限制）')
+        self.assertEqual(out['4 games run with less here.'], '有 4 款游戏在此设备上功能受限。')
+        self.assertEqual(out['Graphics self-test running (600 frames, about 10 s)'], '图形自检运行中（共 600 帧，约 10 秒）')
+        self.assertEqual(out['PASS (return code 0)'], '通过（返回码 0）')
         self.assertEqual(out['●  Ready'], '●  就绪')
         self.assertEqual(out['Default (Docked)'], '默认（底座模式）')
         self.assertEqual(out['Step 2 of 5, 42 %'], '第 2/5 步，42%')

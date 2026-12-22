@@ -7,7 +7,7 @@ if(NOT NX_GAMES AND NOT NX_GENERIC_HOST)   # PEANUTS: or the generic host (-PnxG
   message(FATAL_ERROR "NX_GAMES is not set: -DNX_GAMES=<title ID>,… (build.gradle passes nxGames), or -DNX_GENERIC_HOST=ON (-PnxGenericHost=true)")
 endif()
 set(CMAKE_SHARED_LINKER_FLAGS "${CMAKE_SHARED_LINKER_FLAGS} -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384")
-set(NX_ARM64_MARCH "-march=armv8.2-a+crc+crypto+lse+dotprod+fp16+rdm+rcpc" CACHE STRING "ARM64 -march flags for Android targets")
+set(NX_ARM64_MARCH "-march=armv8.6-a+crc+crypto+fp16+fp16fml+sha3+sm4+i8mm+bf16" CACHE STRING "ARM64 -march flags for Android targets")
 set(NX_ARCH_OPTS $<$<COMPILE_LANGUAGE:C,CXX>:${NX_ARM64_MARCH}>)
 # PEANUTS: source paths in the libraries (__FILE__ in log lines, debug info) relative to the repository, not the build machine's folders
 get_filename_component(NX_REPO_ROOT ${CMAKE_CURRENT_SOURCE_DIR}/../../../../.. ABSOLUTE)

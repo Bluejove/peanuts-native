@@ -13,9 +13,8 @@ if(NOT ANDROID OR NOT CMAKE_ANDROID_ARCH_ABI STREQUAL "arm64-v8a")
   message(FATAL_ERROR "libnxhost is built for Android arm64-v8a only: use the NDK toolchain file with -DANDROID_ABI=arm64-v8a")
 endif()
 option(NX_GENERIC_HOST "PEANUTS: one libnxhost.so that loads any title's profile at run time (-PnxGenericHost=true), instead of one host per title" OFF)
-# Y700 Gen 5 (Snapdragon 8 Elite Gen 5 / Oryon): ARMv8.2+ with LSE atomics, DotProd, FP16, CRC32, Crypto, RDM, RCPC.
-# Note: Qualcomm Oryon cores do NOT support SVE/SVE2, so never pass +sve.
-set(NX_ARM64_MARCH "-march=armv8.2-a+crc+crypto+lse+dotprod+fp16+rdm+rcpc" CACHE STRING "ARM64 -march flags for Android targets")
+# Y700 Gen 5 (Snapdragon 8 Elite Gen 5 / SM8850P): ARMv8.6-A verified against /proc/cpuinfo features
+set(NX_ARM64_MARCH "-march=armv8.6-a+crc+crypto+fp16+fp16fml+sha3+sm4+i8mm+bf16" CACHE STRING "ARM64 -march flags for Android targets")
 set(NX_ARCH_OPTS $<$<COMPILE_LANGUAGE:C,CXX>:${NX_ARM64_MARCH}>)
 if(NX_GENERIC_HOST)
   # no GAME / NX_GAMES needed: the generic host is not built for any one title

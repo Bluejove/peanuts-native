@@ -82,6 +82,11 @@ public final class ZhCnCore {
     private static final Pattern P_OPEN_APP_TAP_PLAY = Pattern.compile("^Open\\s+(.+?)\\s+and tap Play\\.$");
     private static final Pattern P_BUILD_LOG_OF = Pattern.compile("^Build log of\\s+(.+)$");
     private static final Pattern P_SHARE_LOG_OF = Pattern.compile("^Share\\s+(.+?)(?:'s log)?$");
+    private static final Pattern P_GAMES_LIMIT = Pattern.compile("^(\\d+)\\s+games?\\s+run with less here\\.$");
+    private static final Pattern P_SELFTEST_RUN = Pattern.compile("^Graphics self-test running \\((\\d+) frames, about (\\d+) s\\)$");
+    private static final Pattern P_PASS_CODE = Pattern.compile("^PASS \\(return code (\\d+)\\)$");
+    private static final Pattern P_FAIL_CODE = Pattern.compile("^FAIL \\(return code (-?\\d+)\\)$");
+    private static final Pattern P_GAME_OWN_DRV = Pattern.compile("^This game uses its own GPU driver,\\s*(.+)$");
 
     /** Loads a UTF-8 TSV dictionary (English\tChinese). Safe to call once at app startup or in tests. */
     public static int load(InputStream in) throws IOException {
@@ -360,6 +365,16 @@ public final class ZhCnCore {
         }
         if ((m = P_SHARE_LOG_OF.matcher(s)).matches() && s.endsWith("'s log"))
             return "分享 " + m.group(1) + " 的日志";
+        if ((m = P_GAMES_LIMIT.matcher(s)).matches())
+            return "有 " + m.group(1) + " 款游戏在此设备上功能受限。";
+        if ((m = P_SELFTEST_RUN.matcher(s)).matches())
+            return "图形自检运行中（共 " + m.group(1) + " 帧，约 " + m.group(2) + " 秒）";
+        if ((m = P_PASS_CODE.matcher(s)).matches())
+            return "通过（返回码 " + m.group(1) + "）";
+        if ((m = P_FAIL_CODE.matcher(s)).matches())
+            return "失败（返回码 " + m.group(1) + "）";
+        if ((m = P_GAME_OWN_DRV.matcher(s)).matches())
+            return "该游戏使用独立 GPU 驱动：" + m.group(1);
         return null;
     }
 
