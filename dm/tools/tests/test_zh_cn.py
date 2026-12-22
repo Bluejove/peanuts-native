@@ -1,0 +1,99 @@
+"""Unit tests for the Simplified Chinese UI dictionary and ZhCnCore translator."""
+import shutil
+import subprocess
+import tempfile
+import unittest
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[3]
+TSV = REPO / 'android/app/src/main/assets/i18n/zh_cn.tsv'
+SRC = REPO / 'android/app/src/main/java/dev/peanuts/ui/ZhCnCore.java'
+TEST = REPO / 'android/app/src/jvmtest/java/dev/peanuts/ui/ZhCnJvmTest.java'
+XML_BASE = REPO / 'android/app/src/main/res/values/strings.xml'
+XML_ZH = REPO / 'android/app/src/main/res/values-zh/strings.xml'
+XML_ZH_CN = REPO / 'android/app/src/main/res/values-zh-rCN/strings.xml'
+
+
+class DictionaryTest(unittest.TestCase):
+    def test_tsv_integrity(self):
+        self.assertTrue(TSV.is_file(), f'missing {TSV}')
+        seen = set()
+        for lineno, line in enumerate(TSV.read_text(encoding='utf-8').splitlines(), 1):
+            if not line or line.startswith('#'):
+                continue
+            parts = line.split('\t')
+            self.assertEqual(len(parts), 2, f'line {lineno}: expected 2 columns: {line!r}')
+            k, v = parts
+            self.assertTrue(k and v, f'line {lineno}: empty key or value')
+            self.assertNotIn(k, seen, f'line {lineno}: duplicate key {k!r}')
+            seen.add(k)
+        self.assertGreater(len(seen), 500, 'dictionary should contain >500 entries')
+
+    def test_android_xml_resources_match(self):
+        base_keys = {el.attrib['name'] for el in ET.parse(XML_BASE).getroot().findall('string')}
+        for p in (XML_ZH, XML_ZH_CN):
+            self.assertTrue(p.is_file(), f'missing {p}')
+            keys = {el.attrib['name'] for el in ET.parse(p).getroot().findall('string')}
+            self.assertEqual(keys, base_keys, f'{p.name} keys mismatch')
+
+
+@unittest.skipUnless(shutil.which('javac') and shutil.which('java'), 'no JDK')
+class TranslatorTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp = Path(tempfile.mkdtemp(prefix='zhcn_'))
+        subprocess.run(['javac', '-encoding', 'UTF-8', '-d', str(cls.tmp / 'classes'), str(SRC), str(TEST)], check=True)
+
+    @classmethod
+    def tearDownClass(cls):
+        shutil.rmtree(cls.tmp, ignore_errors=True)
+
+    def translate(self, *samples):
+        r = subprocess.run(
+            ['java', '-Dfile.encoding=UTF-8', '-cp', str(self.tmp / 'classes'),
+             'dev.peanuts.ui.ZhCnJvmTest', str(TSV), *samples],
+            capture_output=True, text=True, encoding='utf-8', check=True,
+        )
+        lines = r.stdout.splitlines()
+        return lines[1:]
+
+    def test_exact_dynamic_and_guards(self):
+        samples = [
+            'Settings',
+            '●  Ready',
+            'Default (Docked)',
+            'Step 2 of 5, 42 %',
+            'Building Mario Kart 8 Deluxe',
+            '12 games',
+            'Played 2h 15m',
+            '01007EF00011E000',
+            'DM_VK_DRIVER=system',
+            '/storage/emulated/0/Games',
+            'https://github.com/igawa6/peanuts-native',
+            '中文文本保持不变',
+            'Docked\nHandheld',
+            'Console mode: Docked',
+        ]
+        out = dict(zip(samples, self.translate(*samples)))
+        self.assertEqual(out['Settings'], '设置')
+        self.assertEqual(out['●  Ready'], '●  就绪')
+        self.assertEqual(out['Default (Docked)'], '默认（底座模式）')
+        self.assertEqual(out['Step 2 of 5, 42 %'], '第 2/5 步，42%')
+        self.assertEqual(out['Building Mario Kart 8 Deluxe'], '正在构建 Mario Kart 8 Deluxe')
+        self.assertEqual(out['12 games'], '12 款游戏')
+        self.assertEqual(out['Played 2h 15m'], '已游玩 2 小时 15 分钟')
+        # Safety guards: must stay untouched
+        self.assertEqual(out['01007EF00011E000'], '01007EF00011E000')
+        self.assertEqual(out['DM_VK_DRIVER=system'], 'DM_VK_DRIVER=system')
+        self.assertEqual(out['/storage/emulated/0/Games'], '/storage/emulated/0/Games')
+        self.assertEqual(out['https://github.com/igawa6/peanuts-native'], 'https://github.com/igawa6/peanuts-native')
+        # Idempotent on Chinese
+        self.assertEqual(out['中文文本保持不变'], '中文文本保持不变')
+        # Multi-line and key-value
+        self.assertEqual(out['Docked\\nHandheld'.replace('\\n', '\n')], '底座模式\\n掌机模式')
+        self.assertEqual(out['Console mode: Docked'], '运行模式：底座模式')
+
+
+if __name__ == '__main__':
+    unittest.main()

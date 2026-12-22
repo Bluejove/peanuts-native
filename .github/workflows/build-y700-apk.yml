@@ -94,10 +94,11 @@ jobs:
           test -f "$PACK_WORK/stage/python/lib/python3.14/lib-dynload/_nxyaz0.cpython-314-aarch64-linux-android.so" || { echo "Missing _nxyaz0"; exit 1; }
           python3 dm/gfx/tools/xlate_tree.py --check-lib "$PACK_WORK/stage/lib/libdmsh_xlate.so"
 
-      - name: Run unit tests (CpuCores, RunningDisplay, Importer)
+      - name: Run unit tests (CpuCores, RunningDisplay, ZhCn, Importer)
         run: |
           python3 dm/tools/tests/test_android_cpucores.py
           python3 peanuts/tests/test_running_display.py
+          python3 dm/tools/tests/test_zh_cn.py
           cmake -S dm/peanuts/import -B /tmp/nximport-test -DCMAKE_BUILD_TYPE=Release
           cmake --build /tmp/nximport-test -j "$(nproc)"
           ctest --test-dir /tmp/nximport-test --output-on-failure
@@ -159,7 +160,8 @@ jobs:
           1. **Oryon ARMv8.2+ 原生指令集与编译优化**：全线原生库启用 \`-march=armv8.2-a+crc+crypto+lse+dotprod+fp16+rdm+rcpc\`（规避 Oryon 不支持的 SVE/SVE2），宿主 \`libnxhost.so\` 由 \`-O1\` 提升至 \`-O2 -fno-strict-aliasing\`，NativeAOT 着色器转译器启用 \`OptimizationPreference=Speed\`。
           2. **全大核 2+6 调度适配**：修正 \`dm_pack.c\`、\`nxlaunch.c\` 与 \`CpuCores.java\` 的核心分类规则（新增 \`>= 3.0 GHz\` 大核底线），确保 6 颗 Oryon Performance 核不会被误判为小核。
           3. **平板端 Build 并发提速**：结合 Y700 第五代 17353mm² 大 VC 散热与 ≥12 GB LPDDR5T 内存，\`CpuCores.MAX_WORKERS\` 提升至 \`6\`（保留 2 核给系统/IO），\`BuildMemory\` 12GB 档 \`4/4\`、16GB+ 档 \`6/6\`，解除 \`PackService\` 对转译并发的 4 线程硬上限。
-          4. **高刷帧节奏与比例说明**：已验证 \`RunningDisplayPolicy\` 会将 165Hz 屏自动匹配到 60fps→120Hz、45fps→90Hz、30fps→60/120Hz 整除刷新率；可在游戏设置中启用 **Screen shape**（16:10）与 **Use fast cores**。
+          4. **高刷帧节奏与比例说明**：已验证 \`RunningDisplayPolicy\` 会将 165Hz 屏自动匹配到 60fps→120Hz、45fps→90Hz、30fps→60/120Hz 整除刷新率；可在游戏设置中启用 **贴合屏幕比例 (Screen shape)**（16:10）与 **使用大核 (Use fast cores)**。
+          5. **简体中文界面汉化**：内置 1,898 条常用词条 + 动态模板引擎，覆盖引导页、主页、10 大设置分区、游戏详情页、游戏内快捷菜单、弹窗提示、通知栏与设置中英文双语搜索，同时保留游戏名、标题 ID、路径与技术日志原文不变。
 
           ### 注意事项
           - 需自备 \`prod.keys\`、Switch 固件与自己导出的游戏文件。

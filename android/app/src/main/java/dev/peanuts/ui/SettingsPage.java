@@ -1209,7 +1209,9 @@ public final class SettingsPage {
                     TextView v = value(r);
                     rows.add(r);
                     titles.add(x.title);
-                    texts.add(SettingsSearch.text(x.title, s.label, SettingsSections.MORE.equals(x.place.group) ? null : x.place.group, v == null ? null : v.getText()));
+                    SettingsHelp.Help hh = SettingsHelp.of(x.title);
+                    String base = SettingsSearch.text(x.title, s.label, SettingsSections.MORE.equals(x.place.group) ? null : x.place.group, v == null ? null : v.getText());
+                    texts.add(base + " " + ZhCn.tr(x.title) + " " + ZhCn.tr(s.label) + " " + ZhCn.tr(x.place.group) + (hh == null ? "" : " " + ZhCn.tr(hh.text)));
                 }
             }
         }

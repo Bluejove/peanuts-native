@@ -91,9 +91,9 @@ public final class GameHold extends Service {
     private Notification note() {
         Notification.Builder b = new Notification.Builder(this, CHANNEL).setSmallIcon(android.R.drawable.ic_media_play).setOngoing(true);   // (the channel's importance is MIN: no sound, no peek)
         boolean named = name != null && !name.isEmpty();
-        if (hosting == null) return b.setContentTitle(named ? name : "Game running").setContentText("Playing").build();
-        return b.setContentTitle(named ? "Hosting " + name : "Hosting a room").setContentText(hosting)
-                .setStyle(new Notification.BigTextStyle().bigText(hosting + "\n" + PlayersList.KEEP_ON)).build();
+        if (hosting == null) return b.setContentTitle(named ? name : dev.peanuts.ui.ZhCn.tr("Game running")).setContentText(dev.peanuts.ui.ZhCn.tr("Playing")).build();
+        return b.setContentTitle(named ? dev.peanuts.ui.ZhCn.tr("Hosting " + name) : dev.peanuts.ui.ZhCn.tr("Hosting a room")).setContentText(dev.peanuts.ui.ZhCn.tr(hosting))
+                .setStyle(new Notification.BigTextStyle().bigText(dev.peanuts.ui.ZhCn.tr(hosting) + "\n" + dev.peanuts.ui.ZhCn.tr(PlayersList.KEEP_ON))).build();
     }
 
     /**
