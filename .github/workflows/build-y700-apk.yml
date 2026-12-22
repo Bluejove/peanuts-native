@@ -114,8 +114,18 @@ jobs:
 
       - name: Build optimized Y700 Gen 5 APK
         working-directory: android/app
+        env:
+          Y700_KEYSTORE_B64: ${{ secrets.Y700_KEYSTORE_B64 }}
+          Y700_KEYSTORE_PASS: ${{ secrets.Y700_KEYSTORE_PASS }}
         run: |
           chmod +x gradlew
+          if [ -n "$Y700_KEYSTORE_B64" ] && [ -n "$Y700_KEYSTORE_PASS" ]; then
+            printf '%s' "$Y700_KEYSTORE_B64" | base64 -d > /tmp/y700-signing.p12
+            export NX_SIGN_STORE=/tmp/y700-signing.p12
+            export NX_SIGN_ALIAS=y700
+            export NX_SIGN_PASS="$Y700_KEYSTORE_PASS"
+            trap 'rm -f /tmp/y700-signing.p12' EXIT
+          fi
           ./gradlew assembleRelease \
             -PnxApp=peanuts \
             -PnxAppId=y700 \
@@ -157,11 +167,13 @@ jobs:
           - **SHA-256**: \`${SHA}\`
 
           ### 针对拯救者 Y700 第五代（骁龙 8E5 + Adreno 840 + 3040×1904 16:10 165Hz）的优化
-          1. **SM8850P ARMv8.6-A 原生指令集与编译优化**：根据 \`TB323FU\` 实机 \`/proc/cpuinfo\` 验证的特性，全线原生库升级启用 \`-march=armv8.6-a+crc+crypto+fp16+fp16fml+sha3+sm4+i8mm+bf16\`，宿主 \`libnxhost.so\` 由 \`-O1\` 提升至 \`-O2 -fno-strict-aliasing\`，NativeAOT 着色器转译器启用 \`OptimizationPreference=Speed\`。
-          2. **全大核 2+6 调度适配**：修正 \`dm_pack.c\`、\`nxlaunch.c\` 与 \`CpuCores.java\` 的核心分类规则（新增 \`>= 3.0 GHz\` 大核底线），确保 6 颗 Oryon Performance 核不会被误判为小核。
-          3. **平板端 Build 并发提速**：结合 Y700 第五代 17353mm² 大 VC 散热与 ≥12 GB LPDDR5T 内存，\`CpuCores.MAX_WORKERS\` 提升至 \`6\`（保留 2 核给系统/IO），\`BuildMemory\` 12GB 档 \`4/4\`、16GB+ 档 \`6/6\`，解除 \`PackService\` 对转译并发的 4 线程硬上限。
-          4. **高刷帧节奏与比例说明**：已验证 \`RunningDisplayPolicy\` 会将 165Hz 屏自动匹配到 60fps→120Hz、45fps→90Hz、30fps→60/120Hz 整除刷新率；可在游戏设置中启用 **贴合屏幕比例 (Screen shape)**（16:10）与 **使用大核 (Use fast cores)**。
-          5. **简体中文界面汉化**：内置 1,945 条常用词条 + 动态模板引擎，覆盖引导页（含「开始设置」）、主页、10 大设置分区与帮助副标题、环境就绪检查、图形自检、游戏详情页、游戏内快捷菜单、弹窗提示、通知栏与设置中英文双语搜索，同时保留游戏名、标题 ID、路径与技术日志原文不变。
+          1. **SM8850P ARMv8.6-A 原生指令集与编译优化**：根据 \`TB323FU\` 实机 \`/proc/cpuinfo\` 验证的特性，全线原生库升级启用 \`-march=armv8.6-a+crc+crypto+fp16+fp16fml+sha3+sm4+i8mm+bf16\`，宿主 \`libnxhost.so\` 由 \`-O1\` 提升至 \`-O2 -fno-strict-aliasing\`。
+          2. **修复着色器转译器崩溃**：移除 .NET 10.0.15 NativeAOT \`linux-bionic-arm64\` 下的 \`-p:OptimizationPreference=Speed\`（该参数在 \`Ssa.Rename\` 处触发 ARM64 代码生成 Access Violation），恢复上游稳定的 NativeAOT 默认配置。
+          3. **全大核 2+6 调度适配**：修正 \`dm_pack.c\`、\`nxlaunch.c\` 与 \`CpuCores.java\` 的核心分类规则（新增 \`>= 3.0 GHz\` 大核底线），确保 6 颗 Oryon Performance 核不会被误判为小核。
+          4. **平板端 Build 并发提速**：结合 Y700 第五代 17353mm² 大 VC 散热与 ≥12 GB LPDDR5T 内存，\`CpuCores.MAX_WORKERS\` 提升至 \`6\`（保留 2 核给系统/IO），\`BuildMemory\` 12GB 档 \`5/4\`、16GB+ 档 \`6/6\`，解除 \`PackService\` 对转译并发的 4 线程硬上限。
+          5. **高刷帧节奏与比例说明**：已验证 \`RunningDisplayPolicy\` 会将 165Hz 屏自动匹配到 60fps→120Hz、45fps→90Hz、30fps→60/120Hz 整除刷新率；可在游戏设置中启用 **贴合屏幕比例 (Screen shape)**（16:10）与 **使用大核 (Use fast cores)**。
+          6. **简体中文界面汉化**：内置 1,967 条常用词条 + 动态模板引擎，覆盖引导页（含「开始设置」）、主页、构建页、10 大设置分区与帮助副标题、环境就绪检查、图形自检、游戏详情页、游戏内快捷菜单、弹窗提示、通知栏与设置中英文双语搜索，同时保留游戏名、标题 ID、路径与技术日志原文不变。
+          7. **固定签名密钥**：CI 通过 GitHub Secrets 持久化签名密钥，后续更新可直接覆盖安装、保留应用内配置。
 
           ### 注意事项
           - 需自备 \`prod.keys\`、Switch 固件与自己导出的游戏文件。

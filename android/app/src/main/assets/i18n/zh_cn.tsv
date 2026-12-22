@@ -1945,3 +1945,25 @@ Texture tables (partially bound): the game's texture pools live in them	纹理�
 Texture tables (runtime arrays): the game's texture pools live in them	纹理表（运行时数组）：存放游戏纹理池
 Graphics self-test: waiting for the surface	图形自检：等待渲染表面就绪
 Back to return; Share log sends this run's log.	按返回键退出；点击「分享日志」可发送本次测试日志。
+The last build stopped	上次构建已停止
+The last build was stopped	上次构建已手动停止
+The companion did not install	副屏伴侣未安装
+Direct NSP/XCI	直读 NSP/XCI
+Reads your original NSP/XCI files	直接读取原始 NSP/XCI 文件
+Direct NSP/XCI: the game reads your original NSP/XCI files, with no .nup copy. Keep them where they are.	直读 NSP/XCI：游戏直接读取原始 NSP/XCI 文件，无需复制为 .nup。请保持原文件位置不变。
+The newest found	已找到的最新版本
+Picked by you	你手动选择的版本
+Left out by you	已由你排除
+Supported, slower first build	支持（首次构建较慢）
+Where and how	构建位置与选项
+WHERE AND HOW	构建位置与选项
+Destination	输出位置
+Default location	默认位置
+Install the companion	安装副屏伴侣
+None for this game yet	该游戏暂无副屏伴侣
+Dump folder	解包文件夹
+Plaintext NSP	明文 NSP
+About a minute	约 1 分钟
+Less than a minute left	剩余不足 1 分钟
+About a minute left	剩余约 1 分钟
+Saving the shaders	正在保存着色器

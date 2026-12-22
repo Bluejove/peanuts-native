@@ -87,6 +87,17 @@ public final class ZhCnCore {
     private static final Pattern P_PASS_CODE = Pattern.compile("^PASS \\(return code (\\d+)\\)$");
     private static final Pattern P_FAIL_CODE = Pattern.compile("^FAIL \\(return code (-?\\d+)\\)$");
     private static final Pattern P_GAME_OWN_DRV = Pattern.compile("^This game uses its own GPU driver,\\s*(.+)$");
+    private static final Pattern P_BASE_VER = Pattern.compile("^Base\\s+(v\\d+|\\d+(?:\\.\\d+)+)$");
+    private static final Pattern P_N_FOUND = Pattern.compile("^(\\d+)\\s+found$");
+    private static final Pattern P_ABOUT_MIN = Pattern.compile("^About\\s+(\\d+)\\s+minutes?$");
+    private static final Pattern P_ABOUT_MIN_LEFT = Pattern.compile("^About\\s+(\\d+)\\s+minutes?\\s+left$");
+    private static final Pattern P_ABOUT_HM = Pattern.compile("^About\\s+(\\d+)\\s+hours?\\s+(\\d+)\\s+minutes?$");
+    private static final Pattern P_NEEDS_SPACE_FREE = Pattern.compile("^Needs about\\s+(.+?)\\.\\s+(.+?)\\s+(?:are|is) free there\\.$");
+    private static final Pattern P_NEEDS_SPACE_ROUGH = Pattern.compile("^Needs about\\s+(.+?),\\s+a rough estimate\\.$");
+    private static final Pattern P_COMPANION_VER = Pattern.compile("^Version\\s+([^,]+),\\s+([^,]+),\\s+(not installed|after the build|installed)$");
+    private static final Pattern P_STEP_STOPPED_ERR = Pattern.compile("^(.+?)\\s+stopped on an unexpected error\\.\\s+Tap Retry\\. If it stops again, share the build log with a bug report\\.$");
+    private static final Pattern P_MAKING_SHADERS_PROG = Pattern.compile("^Making shaders for this phone:\\s*([\\d,]+)\\s+of\\s+([\\d,]+)$");
+    private static final Pattern P_FINDING_SHADERS_PROG = Pattern.compile("^Finding the shaders:\\s*([\\d,]+)\\s+of\\s+([\\d,]+)\\s+files?$");
 
     /** Loads a UTF-8 TSV dictionary (English\tChinese). Safe to call once at app startup or in tests. */
     public static int load(InputStream in) throws IOException {
@@ -375,6 +386,31 @@ public final class ZhCnCore {
             return "失败（返回码 " + m.group(1) + "）";
         if ((m = P_GAME_OWN_DRV.matcher(s)).matches())
             return "该游戏使用独立 GPU 驱动：" + m.group(1);
+        if ((m = P_BASE_VER.matcher(s)).matches())
+            return "本体 " + m.group(1);
+        if ((m = P_N_FOUND.matcher(s)).matches())
+            return "找到 " + m.group(1) + " 个";
+        if ((m = P_ABOUT_MIN.matcher(s)).matches())
+            return "约 " + m.group(1) + " 分钟";
+        if ((m = P_ABOUT_MIN_LEFT.matcher(s)).matches())
+            return "剩余约 " + m.group(1) + " 分钟";
+        if ((m = P_ABOUT_HM.matcher(s)).matches())
+            return "约 " + m.group(1) + " 小时 " + m.group(2) + " 分钟";
+        if ((m = P_NEEDS_SPACE_FREE.matcher(s)).matches())
+            return "约需 " + m.group(1) + "，当前可用 " + m.group(2) + "。";
+        if ((m = P_NEEDS_SPACE_ROUGH.matcher(s)).matches())
+            return "约需 " + m.group(1) + "（粗略估算）。";
+        if ((m = P_COMPANION_VER.matcher(s)).matches()) {
+            String st = m.group(3);
+            String statusZh = st.equals("not installed") ? "未安装" : st.equals("after the build") ? "构建后安装" : "已安装";
+            return "版本 " + m.group(1) + "，" + m.group(2) + "，" + statusZh;
+        }
+        if ((m = P_STEP_STOPPED_ERR.matcher(s)).matches())
+            return tr(m.group(1)) + "遇到意外错误并停止。请点击「重试」；如果再次失败，请分享构建日志反馈问题。";
+        if ((m = P_MAKING_SHADERS_PROG.matcher(s)).matches())
+            return "正在为本机生成着色器：" + m.group(1) + " / " + m.group(2);
+        if ((m = P_FINDING_SHADERS_PROG.matcher(s)).matches())
+            return "正在查找着色器：" + m.group(1) + " / " + m.group(2) + " 个文件";
         return null;
     }
 

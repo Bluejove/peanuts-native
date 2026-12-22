@@ -79,6 +79,14 @@ class TranslatorTest(unittest.TestCase):
             '4 games run with less here.',
             'Graphics self-test running (600 frames, about 10 s)',
             'PASS (return code 0)',
+            'The last build stopped',
+            'Making shaders for this phone stopped on an unexpected error. Tap Retry. If it stops again, share the build log with a bug report.',
+            'Base v12',
+            '2 found',
+            'Needs about 20.9 GB. 147.1 GB are free there.',
+            'Version 1.1.1, 2.9 MB, not installed',
+            'About 8 minutes',
+            'WHERE AND HOW',
         ]
         out = dict(zip(samples, self.translate(*samples)))
         self.assertEqual(out['Settings'], '设置')
@@ -87,6 +95,15 @@ class TranslatorTest(unittest.TestCase):
         self.assertEqual(out['4 games run with less here.'], '有 4 款游戏在此设备上功能受限。')
         self.assertEqual(out['Graphics self-test running (600 frames, about 10 s)'], '图形自检运行中（共 600 帧，约 10 秒）')
         self.assertEqual(out['PASS (return code 0)'], '通过（返回码 0）')
+        self.assertEqual(out['The last build stopped'], '上次构建已停止')
+        self.assertEqual(out['Making shaders for this phone stopped on an unexpected error. Tap Retry. If it stops again, share the build log with a bug report.'],
+                         '为本机编译着色器遇到意外错误并停止。请点击「重试」；如果再次失败，请分享构建日志反馈问题。')
+        self.assertEqual(out['Base v12'], '本体 v12')
+        self.assertEqual(out['2 found'], '找到 2 个')
+        self.assertEqual(out['Needs about 20.9 GB. 147.1 GB are free there.'], '约需 20.9 GB，当前可用 147.1 GB。')
+        self.assertEqual(out['Version 1.1.1, 2.9 MB, not installed'], '版本 1.1.1，2.9 MB，未安装')
+        self.assertEqual(out['About 8 minutes'], '约 8 分钟')
+        self.assertEqual(out['WHERE AND HOW'], '构建位置与选项')
         self.assertEqual(out['●  Ready'], '●  就绪')
         self.assertEqual(out['Default (Docked)'], '默认（底座模式）')
         self.assertEqual(out['Step 2 of 5, 42 %'], '第 2/5 步，42%')
