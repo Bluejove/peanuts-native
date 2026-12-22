@@ -169,6 +169,8 @@ else()
 endif()
 if(TARGET nximport)
   target_include_directories(nximport PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
-  target_compile_options(nximport PRIVATE -O2 -Wall -Wextra -Wno-unused-parameter -Wno-unused-function -Wno-misleading-indentation -fvisibility=hidden)
+  target_compile_options(nximport PRIVATE -O2
+    $<$<AND:$<BOOL:${ANDROID}>,$<STREQUAL:${CMAKE_ANDROID_ARCH_ABI},arm64-v8a>>:-march=armv8.2-a+crc+crypto+lse+dotprod+fp16+rdm+rcpc>
+    -Wall -Wextra -Wno-unused-parameter -Wno-unused-function -Wno-misleading-indentation -fvisibility=hidden)
 endif()
 # exported: the nximport.h API (NXIMPORT_API) and the JNI (JNIEXPORT); the nx_* internals stay hidden

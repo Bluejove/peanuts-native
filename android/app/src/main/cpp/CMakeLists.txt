@@ -7,6 +7,8 @@ if(NOT NX_GAMES AND NOT NX_GENERIC_HOST)   # PEANUTS: or the generic host (-PnxG
   message(FATAL_ERROR "NX_GAMES is not set: -DNX_GAMES=<title ID>,… (build.gradle passes nxGames), or -DNX_GENERIC_HOST=ON (-PnxGenericHost=true)")
 endif()
 set(CMAKE_SHARED_LINKER_FLAGS "${CMAKE_SHARED_LINKER_FLAGS} -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384")
+set(NX_ARM64_MARCH "-march=armv8.2-a+crc+crypto+lse+dotprod+fp16+rdm+rcpc" CACHE STRING "ARM64 -march flags for Android targets")
+set(NX_ARCH_OPTS $<$<COMPILE_LANGUAGE:C,CXX>:${NX_ARM64_MARCH}>)
 # PEANUTS: source paths in the libraries (__FILE__ in log lines, debug info) relative to the repository, not the build machine's folders
 get_filename_component(NX_REPO_ROOT ${CMAKE_CURRENT_SOURCE_DIR}/../../../../.. ABSOLUTE)
 add_compile_options(-ffile-prefix-map=${NX_REPO_ROOT}/=)   # PEANUTS: see above
@@ -16,7 +18,7 @@ add_subdirectory(${CMAKE_CURRENT_SOURCE_DIR}/../../../../../dm/peanuts/import ${
 if(NX_GENERIC_HOST)
   add_library(nxlaunch SHARED nxlaunch.c ${CMAKE_CURRENT_SOURCE_DIR}/../../../../../dm/peanuts/peanuts_jni.c)
   target_include_directories(nxlaunch PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/../../../../../dm/host/android ${CMAKE_CURRENT_SOURCE_DIR}/../../../../../dm/gfx/vk_android)
-  target_compile_options(nxlaunch PRIVATE -O2 -g -Wall -Wextra -Wno-unused-parameter)
+  target_compile_options(nxlaunch PRIVATE -O2 ${NX_ARCH_OPTS} -g -Wall -Wextra -Wno-unused-parameter)
   target_link_options(nxlaunch PRIVATE -Wl,--no-undefined)
   target_link_libraries(nxlaunch PRIVATE nxhost android log)
 else()
@@ -24,7 +26,7 @@ else()
   foreach(g ${games})
     add_library(nxlaunch_${g} SHARED nxlaunch.c ${CMAKE_CURRENT_SOURCE_DIR}/../../../../../dm/peanuts/peanuts_jni.c)   # PEANUTS: the companion page's JNI
     target_include_directories(nxlaunch_${g} PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/../../../../../dm/host/android ${CMAKE_CURRENT_SOURCE_DIR}/../../../../../dm/gfx/vk_android)   # the host's launcher interface
-    target_compile_options(nxlaunch_${g} PRIVATE -O2 -g -Wall -Wextra -Wno-unused-parameter)
+    target_compile_options(nxlaunch_${g} PRIVATE -O2 ${NX_ARCH_OPTS} -g -Wall -Wextra -Wno-unused-parameter)
     target_link_options(nxlaunch_${g} PRIVATE -Wl,--no-undefined)
     target_link_libraries(nxlaunch_${g} PRIVATE nxhost_${g} android log)
   endforeach()

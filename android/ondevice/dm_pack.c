@@ -181,10 +181,10 @@ static void pin_fast_cores(void) {
     for (int c = 0; c < n; c++) { long k = cpu_max_khz(c); if (k > top) top = k; }
     if (!top) return;   // no cpufreq: leave the scheduler alone
     cpu_set_t cs; CPU_ZERO(&cs); int cnt = 0;
-    for (int c = 0; c < n; c++) { long k = cpu_max_khz(c); if (k * 4 >= top * 3) { CPU_SET(c, &cs); cnt++; } }
+    for (int c = 0; c < n; c++) { long k = cpu_max_khz(c); if (k * 4 >= top * 3 || k >= 3000000) { CPU_SET(c, &cs); cnt++; } }
     if (!cnt) return;
     if (sched_setaffinity(0, sizeof cs, &cs)) fprintf(stderr, "[pack] thread placement: sched_setaffinity failed, errno %d\n", errno);
-    else fprintf(stderr, "[pack] thread placement: %d of %d cores (%ld MHz or more): the little cores stay with the system\n", cnt, n, top * 3 / 4000);
+    else fprintf(stderr, "[pack] thread placement: %d of %d cores (%ld MHz or more, or >= 3000 MHz): the little cores stay with the system\n", cnt, n, top * 3 / 4000);
 }
 #endif
 

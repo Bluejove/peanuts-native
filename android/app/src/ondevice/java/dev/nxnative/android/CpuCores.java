@@ -11,7 +11,8 @@ import java.nio.file.Files;
  */
 final class CpuCores {
     static final double LITTLE = 0.75;
-    static final int MAX_WORKERS = 4;   // more workers each hold a copy of the profile's tables (memory) for little more speed
+    static final long BIG_FLOOR_KHZ = 3_000_000L;   // keep Oryon Performance cores (3.5-3.63 GHz) classified as big beside 4.6-4.74 GHz Prime cores
+    static final int MAX_WORKERS = 6;   // allow up to 6 workers on 8-core all-big SoCs (Y700 Gen 5 large VC cooling), leaving 2 cores free for system/IO
 
     private CpuCores() {}
 
@@ -21,8 +22,9 @@ final class CpuCores {
         for (long f : maxKhz) high = Math.max(high, f);
         int n;
         if (high == 0) n = available - 2;
-        else { n = 0; for (long f : maxKhz) if (f >= LITTLE * high) n++; }
-        return Math.max(1, Math.min(MAX_WORKERS, n));
+        else { n = 0; for (long f : maxKhz) if (f >= LITTLE * high || f >= BIG_FLOOR_KHZ) n++; }
+        int cap = available >= 8 ? Math.min(MAX_WORKERS, available - 2) : MAX_WORKERS;
+        return Math.max(1, Math.min(cap, n));
     }
 
     /** The highest clock of each core of this device, from /sys/devices/system/cpu/cpu<n>/cpufreq/cpuinfo_max_freq (0 where it cannot be read) */

@@ -13,8 +13,8 @@ import java.nio.file.Files;
  *
  * <pre>
  *   total memory (MemTotal)   split / shader workers   translator calls at once
- *   14 GB and more (16 GB)    CpuCores (4)             4         (unchanged)
- *   10-14 GB (12 GB)          CpuCores (4)             3
+ *   14 GB and more (16/24 GB) min(CpuCores, 6)         6
+ *   10-14 GB (12 GB)          min(CpuCores, 5)         4
  *   6.5-10 GB (8 GB)          2                        2
  *   under 6.5 GB              1                        1
  *   MemAvailable under 2.5 GB: at most 2 and 2; under 1.5 GB: 1 and 1;   each earlier kill: halved (never under 1)
@@ -33,8 +33,8 @@ public final class BuildMemory {
     public static Plan plan(long totalMb, long availMb, int kills, int cpuWorkers) {
         int w = Math.max(1, cpuWorkers), x = 4;
         if (totalMb > 0) {
-            if (totalMb >= 14000) { }
-            else if (totalMb >= 10000) x = 3;
+            if (totalMb >= 14000) { w = Math.min(w, 6); x = 6; }
+            else if (totalMb >= 10000) { w = Math.min(w, 5); x = 4; }
             else if (totalMb >= 6500) { w = Math.min(w, 2); x = 2; }
             else { w = 1; x = 1; }
         }

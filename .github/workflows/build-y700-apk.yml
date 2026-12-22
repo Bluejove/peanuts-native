@@ -1,0 +1,176 @@
+name: Build Y700 Gen 5 APK
+
+on:
+  push:
+    branches: [y700-gen5-opt]
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "GitHub Release tag to publish the APK under"
+        required: false
+        default: "y700-latest"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-y700-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build Peanuts Native Y700 (arm64 Oryon)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      PACK_WORK: /tmp/nxpack-work
+      RELEASE_TAG: ${{ github.event.inputs.release_tag || 'y700-latest' }}
+      APK_NAME: PeanutsNative-0.2.2.1-y700-gen5.apk
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Install system packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y zsh patch ninja-build cmake zlib1g-dev
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Python 3.14
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+          cache: pip
+          cache-dependency-path: .github/requirements/lint.txt
+
+      - name: Install Python packages
+        run: python -m pip install -r .github/requirements/lint.txt fonttools
+
+      - name: Setup .NET 10 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Setup Android SDK & NDK 28.2.13676358
+        run: |
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_NDK_HOME=$SDK/ndk/28.2.13676358" >> "$GITHUB_ENV"
+          yes | "$SDK/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+          "$SDK/cmdline-tools/latest/bin/sdkmanager" \
+            "platforms;android-36" \
+            "build-tools;35.0.0" \
+            "cmake;3.22.1" \
+            "ndk;28.2.13676358"
+
+      - name: Cache on-device packer stage
+        id: stage-cache
+        uses: actions/cache@v4
+        with:
+          path: /tmp/nxpack-work/stage
+          key: nxpack-stage-oryon-${{ hashFiles('android/ondevice/**', 'dm/peanuts/pack_worker/**', 'dm/gfx/tools/dmsh_xlate_android/**', 'dm/gfx/tools/dmsh_xlate/**', 'dm/gfx/tools/vk_android_spv_native/**', 'dm/tools/rwspin_native/**', 'dm/third_party/ooz/**', 'dm/third_party/zstd-zbic/**', 'dm/third_party/ryujinx/**') }}
+
+      - name: Build on-device packer stage (Oryon ARMv8.2+)
+        if: steps.stage-cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p "$PACK_WORK"
+          zsh peanuts/scripts/ondevice-stage.sh "$PACK_WORK" all
+          ls -lh "$PACK_WORK/stage/lib"
+
+      - name: Verify packer stage contents
+        run: |
+          for f in libpython3.14.so libnxpack.so libzbicdec.so libcra.so libdmsh_xlate.so libSPIRV-Tools-shared.so libdmsh_spvn.so libdmsh_rwspin.so libunoodle.so; do
+            test -f "$PACK_WORK/stage/lib/$f" || { echo "Missing $f"; exit 1; }
+          done
+          test -f "$PACK_WORK/stage/python/lib/python3.14/lib-dynload/_nxyaz0.cpython-314-aarch64-linux-android.so" || { echo "Missing _nxyaz0"; exit 1; }
+          python3 dm/gfx/tools/xlate_tree.py --check-lib "$PACK_WORK/stage/lib/libdmsh_xlate.so"
+
+      - name: Run unit tests (CpuCores, RunningDisplay, Importer)
+        run: |
+          python3 dm/tools/tests/test_android_cpucores.py
+          python3 peanuts/tests/test_running_display.py
+          cmake -S dm/peanuts/import -B /tmp/nximport-test -DCMAKE_BUILD_TYPE=Release
+          cmake --build /tmp/nximport-test -j "$(nproc)"
+          ctest --test-dir /tmp/nximport-test --output-on-failure
+
+      - name: Cache Gradle packages
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ hashFiles('android/app/build.gradle', 'android/app/gradle/wrapper/gradle-wrapper.properties') }}
+          restore-keys: gradle-
+
+      - name: Build optimized Y700 Gen 5 APK
+        working-directory: android/app
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleRelease \
+            -PnxApp=peanuts \
+            -PnxAppId=y700 \
+            -PnxLabel="Peanuts Native Y700" \
+            -PnxGenericHost=true \
+            -PnxKits=bundled \
+            -PnxDebuggable=false \
+            -PnxVersion=0.2.2.1-y700 \
+            -PnxPackStage="$PACK_WORK/stage" \
+            --no-daemon \
+            --stacktrace
+          APK=$(find build/outputs/apk/release -name '*.apk' | head -n 1)
+          test -n "$APK" || { echo "APK not found"; exit 1; }
+          cp "$APK" "$GITHUB_WORKSPACE/$APK_NAME"
+          ls -lh "$GITHUB_WORKSPACE/$APK_NAME"
+          sha256sum "$GITHUB_WORKSPACE/$APK_NAME" | tee "$GITHUB_WORKSPACE/$APK_NAME.sha256"
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: PeanutsNative-Y700-Gen5-APK
+          path: |
+            ${{ env.APK_NAME }}
+            ${{ env.APK_NAME }}.sha256
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SHA=$(cut -d' ' -f1 "$GITHUB_WORKSPACE/$APK_NAME.sha256")
+          SIZE=$(du -h "$GITHUB_WORKSPACE/$APK_NAME" | cut -f1)
+          cat > /tmp/release-notes.md <<EOF
+          ## Peanuts Native Y700 Gen 5 (\`TB323FU\`) 定制优化版
+
+          - **版本**: \`0.2.2.1-y700\` (commit \`${{ github.sha }}\`)
+          - **包名**: \`dev.nxnative.android.y700\`（可与官方原版 Peanuts Native 并存安装，互不覆盖）
+          - **构建内容**: 完整通用宿主（Generic Host）+ 内置全部 197 款游戏 Build Kits + 非调试 Release ART 模式（\`debuggable=false\`）
+          - **文件大小**: \`${SIZE}\`
+          - **SHA-256**: \`${SHA}\`
+
+          ### 针对拯救者 Y700 第五代（骁龙 8E5 + Adreno 840 + 3040×1904 16:10 165Hz）的优化
+          1. **Oryon ARMv8.2+ 原生指令集与编译优化**：全线原生库启用 \`-march=armv8.2-a+crc+crypto+lse+dotprod+fp16+rdm+rcpc\`（规避 Oryon 不支持的 SVE/SVE2），宿主 \`libnxhost.so\` 由 \`-O1\` 提升至 \`-O2 -fno-strict-aliasing\`，NativeAOT 着色器转译器启用 \`OptimizationPreference=Speed\`。
+          2. **全大核 2+6 调度适配**：修正 \`dm_pack.c\`、\`nxlaunch.c\` 与 \`CpuCores.java\` 的核心分类规则（新增 \`>= 3.0 GHz\` 大核底线），确保 6 颗 Oryon Performance 核不会被误判为小核。
+          3. **平板端 Build 并发提速**：结合 Y700 第五代 17353mm² 大 VC 散热与 ≥12 GB LPDDR5T 内存，\`CpuCores.MAX_WORKERS\` 提升至 \`6\`（保留 2 核给系统/IO），\`BuildMemory\` 12GB 档 \`4/4\`、16GB+ 档 \`6/6\`，解除 \`PackService\` 对转译并发的 4 线程硬上限。
+          4. **高刷帧节奏与比例说明**：已验证 \`RunningDisplayPolicy\` 会将 165Hz 屏自动匹配到 60fps→120Hz、45fps→90Hz、30fps→60/120Hz 整除刷新率；可在游戏设置中启用 **Screen shape**（16:10）与 **Use fast cores**。
+
+          ### 注意事项
+          - 需自备 \`prod.keys\`、Switch 固件与自己导出的游戏文件。
+          - GPU 驱动（系统高通驱动 vs Turnip Gen8）精细调优可在设备联网抓取实机 Vulkan 信息后进一步补充。
+          EOF
+          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release upload "$RELEASE_TAG" "$GITHUB_WORKSPACE/$APK_NAME" "$GITHUB_WORKSPACE/$APK_NAME.sha256" --clobber
+            gh release edit "$RELEASE_TAG" --notes-file /tmp/release-notes.md --title "Peanuts Native Y700 Gen 5 (0.2.2.1-y700)"
+          else
+            gh release create "$RELEASE_TAG" "$GITHUB_WORKSPACE/$APK_NAME" "$GITHUB_WORKSPACE/$APK_NAME.sha256" \
+              --target "${{ github.sha }}" \
+              --title "Peanuts Native Y700 Gen 5 (0.2.2.1-y700)" \
+              --notes-file /tmp/release-notes.md
+          fi

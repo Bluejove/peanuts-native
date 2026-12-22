@@ -105,6 +105,7 @@ target_include_directories(peanuts_rt
           ${PNRT_THIRD_PARTY}/bc_decoder ${PNRT_THIRD_PARTY}/astc)
 target_compile_definitions(peanuts_rt PRIVATE PNRT=1 EDEN_DSMOD_BUILD_DEV_TOOLS=0)
 target_compile_options(peanuts_rt PRIVATE -fvisibility=hidden -fvisibility-inlines-hidden
+  $<$<AND:$<BOOL:${ANDROID}>,$<STREQUAL:${CMAKE_ANDROID_ARCH_ABI},arm64-v8a>>:-march=armv8.2-a+crc+crypto+lse+dotprod+fp16+rdm+rcpc>
   -Wall -Wno-unused-parameter -Wno-unused-function -Wno-unused-variable -Wno-unused-but-set-variable
   -Wno-missing-field-initializers)
 find_package(Threads REQUIRED)
