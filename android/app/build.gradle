@@ -541,7 +541,7 @@ android {
         release {
             minifyEnabled false
             debuggable nxDebuggable     // default !nxRelease; -PnxDebuggable=false enables non-debuggable ART AOT release mode for side-by-side builds
-            signingConfig (nxRelease || hasCustomSign) ? signingConfigs.live : signingConfigs.debug
+            signingConfig((nxRelease || hasCustomSign) ? signingConfigs.live : signingConfigs.debug)
         }
     }
     externalNativeBuild {
