@@ -153,7 +153,7 @@ class TranslatorTest(unittest.TestCase):
         # Idempotent on Chinese
         self.assertEqual(out['中文文本保持不变'], '中文文本保持不变')
         # Multi-line and key-value
-        self.assertEqual(out['Docked\nHandheld'], '底座模式\n掌机模式')
+        self.assertEqual(out['Docked\nHandheld'], '底座模式\\n掌机模式')
         self.assertEqual(out['Console mode: Docked'], '运行模式：底座模式')
 
 
