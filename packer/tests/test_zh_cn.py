@@ -137,7 +137,7 @@ class TranslatorTest(unittest.TestCase):
         self.assertEqual(out['The GPU is at its limit'], 'GPU 已达性能瓶颈')
         self.assertEqual(out['Tested on your GPU'], '已在你的 GPU 上实测')
         self.assertEqual(out['Tested on Adreno 8xx'], '已在 Adreno 8xx 上实测')
-        self.assertEqual(out['Needs Turnip'], '需要 Turnip')
+        self.assertEqual(out['Needs Turnip'], '需要 Turnip 驱动')
         self.assertEqual(out['All tests (4)'], '全部测试（4）')
         self.assertEqual(out['Playing for 42 min'], '已游玩 42 分钟')
         self.assertEqual(out['Default (Settings: ZeroFG)'], '默认（全局设置：ZeroFG）')

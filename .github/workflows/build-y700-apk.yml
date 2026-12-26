@@ -79,6 +79,16 @@ jobs:
             "cmake;3.22.1" \
             "ndk;28.2.13676358"
 
+      - name: Run unit tests (CpuCores, RunningDisplay, ZhCn, Rust, Importer)
+        run: |
+          python3 packer/tests/test_android_cpucores.py
+          python3 tests/test_running_display.py
+          python3 packer/tests/test_zh_cn.py
+          (cd crates && cargo test --workspace --locked --offline)
+          cmake -S engine/peanuts/import -B /tmp/nximport-test -DCMAKE_BUILD_TYPE=Release
+          cmake --build /tmp/nximport-test -j "$(nproc)"
+          ctest --test-dir /tmp/nximport-test --output-on-failure
+
       - name: Cache large game tables store
         uses: actions/cache@v4
         with:
@@ -111,16 +121,6 @@ jobs:
           done
           test -f "$PACK_WORK/stage/python/lib/python3.14/lib-dynload/_nxyaz0.cpython-314-aarch64-linux-android.so" || { echo "Missing _nxyaz0"; exit 1; }
           python3 packer/xlate_tree.py --check-lib "$PACK_WORK/stage/lib/libdmsh_xlate.so"
-
-      - name: Run unit tests (CpuCores, RunningDisplay, ZhCn, Rust, Importer)
-        run: |
-          python3 packer/tests/test_android_cpucores.py
-          python3 tests/test_running_display.py
-          python3 packer/tests/test_zh_cn.py
-          (cd crates && cargo test --workspace --locked --offline)
-          cmake -S engine/peanuts/import -B /tmp/nximport-test -DCMAKE_BUILD_TYPE=Release
-          cmake --build /tmp/nximport-test -j "$(nproc)"
-          ctest --test-dir /tmp/nximport-test --output-on-failure
 
       - name: Cache Gradle packages
         uses: actions/cache@v4
