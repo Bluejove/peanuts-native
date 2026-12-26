@@ -99,6 +99,7 @@ public final class Pop {
         Window w = d.getWindow();
         w.setWindowAnimations(Bars.moves(a) ? dev.peanuts.app.R.style.PeanutsPop : dev.peanuts.app.R.style.PeanutsSheetReduced);
         w.setFlags(WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE, WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE);   // until it shows: a window that takes the focus brings the system's bars back
+        dev.peanuts.ui.ZhCn.watchWindow(w);
         frame(w.getDecorView());
     }
 

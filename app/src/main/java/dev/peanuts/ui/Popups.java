@@ -210,7 +210,9 @@ public final class Popups {
     /** game: the in-game look (over the game), else the launcher's pills */
     private static void show(Activity a, PopupQueue.Kind kind, String text, String line, String key, boolean held, boolean game) {
         if (a == null || text == null || text.isEmpty()) return;
-        if (Looper.myLooper() != Looper.getMainLooper()) { a.runOnUiThread(() -> show(a, kind, text, line, key, held, game)); return; }
+        text = ZhCn.tr(text);
+        if (line != null) line = ZhCn.tr(line);
+        if (Looper.myLooper() != Looper.getMainLooper()) { String t = text, l = line; a.runOnUiThread(() -> show(a, kind, t, l, key, held, game)); return; }
         Screen s = game ? screen(a) : null;
         if (game && s == null) return;
         int ms = SECONDS[pick(a, "popups_time", SECONDS.length, 1)] * 1000;

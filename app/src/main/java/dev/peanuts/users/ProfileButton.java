@@ -64,6 +64,7 @@ public final class ProfileButton {
         card.setElevation(PUi.dp(a, 8));
         int width = PUi.dp(a, 280);
         PopupWindow pop = new PopupWindow(card, width, ViewGroup.LayoutParams.WRAP_CONTENT, true);
+        dev.peanuts.ui.ZhCn.watchView(card);
         pop.setBackgroundDrawable(new ColorDrawable(0));
         pop.setOutsideTouchable(true);
 

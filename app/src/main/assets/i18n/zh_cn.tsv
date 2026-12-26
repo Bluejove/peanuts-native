@@ -1,0 +1,2909 @@
+# Peanuts Native Simplified Chinese UI dictionary (UTF-8 TSV: English<TAB>Chinese)
+# Literal newlines escaped as \n, tabs as \t. Loaded by dev.peanuts.ui.ZhCn.
+Peanuts Native	Peanuts Native
+Peanuts Native Y700	Peanuts Native Y700
+Setting up Peanuts Native	正在初始化 Peanuts Native
+OK	确定
+Cancel	取消
+Close	关闭
+Back	返回
+Next	下一步
+Done	完成
+Save	保存
+Delete	删除
+Remove	移除
+Reset	重置
+Reset to default	恢复默认
+Reset to defaults	恢复默认设置
+Restore	还原
+Rename	重命名
+Change	更改
+Choose	选择
+Choose another	重新选择
+Choose another file	选择其他文件
+Add	添加
+Edit	编辑
+Copy	复制
+Copy report	复制报告
+Details	详情
+Copy details	复制详情
+Details copied	详情已复制
+Hide	隐藏
+Show	显示
+Open	打开
+Share	分享
+Import	导入
+Export	导出
+Apply	应用
+Clear	清除
+Clear all	全部清除
+Clear the search	清除搜索
+Search	搜索
+Find	查找
+Refresh	刷新
+Rescan	重新扫描
+Retry	重试
+Stop	停止
+Pause	暂停
+Resume	继续
+Continue	继续
+Later	稍后
+Skip	跳过
+Allow	允许
+Deny	拒绝
+Turn on	开启
+Turn off	关闭
+Install	安装
+Uninstall	卸载
+Update	更新
+Download	下载
+Downloading	正在下载
+Downloading…	正在下载…
+Checking	正在检查
+Checking…	正在检查…
+Checking...	正在检查…
+Checking.	正在检查…
+Starting…	正在启动…
+Starting...	正在启动…
+Loading…	正在加载…
+Reading	正在读取
+Reading…	正在读取…
+Copying	正在复制
+Copying…	正在复制…
+Saving	正在保存
+Preparing	正在准备
+Preparing…	正在准备…
+Try again	重试
+Try anyway	仍然继续
+Go on anyway	强制继续
+Ignore	忽略
+Dismiss	忽略
+Confirm	确认
+Yes	是
+No	否
+On	开
+Off	关
+on	开
+off	关
+Auto	自动
+Automatic	自动
+Default	默认
+System	系统
+Custom	自定义
+None	无
+None on	均未开启
+Not set	未设置
+Unknown	未知
+Ready	就绪
+Ready to play	可游玩
+Play	开始游戏
+Playing	游玩中
+Paused	已暂停
+Waiting	等待中
+Running	运行中
+Stopped	已停止
+Failed	失败
+All	全部
+More	更多
+Less	更少
+New	新增
+Beta	测试版
+Info	信息
+Warning	警告
+Error	错误
+Success	成功
+Saved	已保存
+Added	已添加
+Removed	已移除
+Deleted	已删除
+Copied	已复制
+Imported	已导入
+Exported	已导出
+Installed	已安装
+Enabled	已开启
+Disabled	已关闭
+Enabled for this game	已为该游戏开启
+Disabled for this game	已为该游戏关闭
+Current	当前
+current	当前
+Now	当前
+Allowed	已允许
+Not allowed yet	尚未允许
+Not added yet	尚未添加
+Not supported yet	暂不支持
+Not Supported Yet	暂不支持
+Just now	刚刚
+Today	今天
+Yesterday	昨天
+Never	从未
+Always	始终
+Recommended	推荐
+Optional	可选
+Needed for	用途
+Applies at the next start.	将在下次启动游戏时生效。
+Applies from the next start.	将在下次启动游戏时生效。
+From the next start.	将在下次启动游戏时生效。
+Applies now	立即生效
+Live	实时
+Keep running	继续运行
+Got it	知道了
+Manage	管理
+Select all	全选
+Select none	全不选
+Swap	交换
+Change order	调整顺序
+Change picture	更换图片
+Sort	排序
+View	视图
+Filter	筛选
+List	列表
+Grid	网格
+Row	横排
+Compact	紧凑
+Carousel	轮播
+Covers	封面
+Normal	正常
+Small	小
+Medium	中
+Large	大
+Slower	更慢
+Faster	更快
+Light	浅色
+Dark	深色
+Classic	经典
+Reduced	减弱
+Full	完整
+Basic	基础
+Empty	空
+Unavailable	不可用
+Not available	不可用
+No results	无结果
+Nothing matches. Try another word, or a word of what the setting does.	没有找到匹配项。请尝试其他关键词或功能描述。
+Home	主页
+Library	游戏库
+Games	游戏
+All games	全部游戏
+Your games	你的游戏
+Add game	添加游戏
+Add your game	添加你的游戏
+Add game: your dump is…	添加游戏：你的文件是…
+Builds	构建队列
+Build	构建
+Build all	全部构建
+Build all…	全部构建…
+Build again	重新构建
+Rebuild	重新构建
+Build next	接下来构建
+Build queue	构建队列
+Build destination	构建目标位置
+History	历史记录
+Settings	设置
+About	关于
+Help	帮助
+Search settings	搜索设置
+Search every setting	搜索全部设置
+A row's name, a word of what it does or its value. Advanced's switches are found too.	可输入设置名称、功能描述或当前值，也支持搜索高级开关。
+Nothing found	未找到内容
+No games yet	还没有游戏
+No games found	未找到游戏
+Favorites	收藏
+Recent	最近游玩
+Recently played	最近游玩
+Installed games	已安装游戏
+Ready games	可游玩游戏
+Needs build	需要构建
+Update available	有可用更新
+Shaders needed	需要构建着色器
+Play time	游玩时间
+Played	游玩时间
+Add to home screen	添加到桌面
+Shortcut added	已添加桌面快捷方式
+Remove game data…	移除游戏数据…
+Remove from library	从游戏库移除
+Delete build	删除构建
+Game files	游戏文件
+Game info	游戏信息
+Title ID	游戏 ID
+Version	版本
+Game version	游戏版本
+Base	本体
+DLC	DLC
+Add-on content	追加内容 (DLC)
+Updates	更新
+No updates	暂无更新
+Up to date	已是最新版本
+Welcome	欢迎
+All set	全部就绪
+All set. Try it.	一切就绪，快来试试吧。
+Keys, firmware and folders stay on this device.	密钥、固件和文件夹均仅保存在本机。
+Allow file access	授予文件访问权限
+Add your keys	添加密钥
+Add your firmware	添加固件
+Where are your games?	你的游戏放在哪里？
+Looking for your games	正在扫描你的游戏
+Your games are set up	游戏库已完成设置
+Your own Switch games, built for this device. Four short steps: file access, your keys, your firmware, your games.	在本地构建并原生运行你自己的 Switch 游戏。只需简单四步：文件访问权限、密钥、固件、游戏目录。
+The app reads your games and your firmware where you keep them, on this device or an SD card. Android asks for this once.	应用需要读取本机或 SD 卡上的游戏与固件文件。Android 仅需授权一次。
+The prod.keys of your own console. The app opens NSP and XCI files with them; they never leave this device.	请导入你本人主机的 prod.keys，用于解析 NSP 和 XCI 文件；密钥绝不会离开本机。
+Games take their fonts from it, Miis their parts. The same version as your keys.	用于加载游戏字体与 Mii 组件，建议与密钥版本一致。
+Every folder with NSP, NSZ, XCI, XCZ, .nup files or dump folders. Add each place you keep games.	请添加存放 NSP、NSZ、XCI、XCZ、.nup 或解包目录的文件夹。
+Four steps, about a minute. Everything can be changed later in Settings.	共四步，约需一分钟。所有选项之后均可在设置中修改。
+File access	文件访问
+File access allowed	已授予文件访问权限
+Allow access	允许访问
+Allow file access first	请先授予文件访问权限
+Allow file access: dump folders need it, .nup files do not. Opens Android's settings	允许所有文件访问权限（解包目录需要，.nup 文件不需要），将打开系统设置
+Android opens its page for this app: turn the switch on, then come back here.	将打开系统授权页面，请开启开关后返回应用。
+Step 1	第 1 步
+Step 2	第 2 步
+Step 3	第 3 步
+Step 4	第 4 步
+Not a prod.keys. Nothing was changed.	不是有效的 prod.keys 文件，未做任何修改。
+Pick your prod.keys	选择你的 prod.keys
+Choose prod.keys	选择 prod.keys
+Choose keys	选择密钥
+Add keys…	添加密钥…
+Firmware added	已添加固件
+Firmware not added	未添加固件
+Firmware not added: add your prod.keys	未添加固件：请先添加 prod.keys
+Add your keys first: the firmware is read with them	请先添加密钥：解析固件需要用到密钥
+Go to keys	前往添加密钥
+Waiting for file access	等待授予文件访问权限
+Allow file access: the firmware is read then	授予文件访问权限后即可读取固件
+Not read. Pick your own console's firmware, the same version as your keys	读取失败，请选择与你的密钥版本一致的主机固件
+A folder	文件夹
+Its NCA files, unpacked	已解包的 NCA 文件目录
+Pick your firmware folder	选择固件文件夹
+A .zip file	.zip 压缩包
+As it comes	直接使用压缩包
+Pick your firmware zip	选择固件 zip 文件
+Choose firmware…	选择固件…
+Add a folder	添加文件夹
+Use Download	使用 Download 文件夹
+Use the Games folder	使用 Games 文件夹
+Make a Games folder	创建 Games 文件夹
+The Games folder could not be made. Add a folder instead.	无法创建 Games 文件夹，请改为手动添加文件夹。
+Updates and DLC in a folder of their own? Add it too	更新与 DLC 单独放在其他文件夹？可一并添加
+Add another update and DLC folder	继续添加更新与 DLC 文件夹
+Keys later: needed before your first build	稍后添加密钥（首次构建前必需）
+Firmware later: needed before your first build	稍后添加固件（首次构建前必需）
+Reading your games	读取你的游戏
+An NSP or XCI file is locked with your console's keys. The app reads it with them on this device and never sends them anywhere.	NSP 或 XCI 文件使用主机密钥加密，应用仅在本机解密读取，不会上传至任何地方。
+Set up	开始设置
+Show my games	查看我的游戏
+Where the app finds your games, the space they take and the time you played.	管理游戏扫描目录、存储空间与游玩时长。
+Console	主机
+What games find on a console of their own: its keys, its firmware, its language and its clock.	配置主机级基础环境：密钥、固件、语言与时钟。
+Graphics	画面
+For every game. A game's own settings come first.	全局默认设置；单个游戏的独立设置优先。
+Controls	控制
+Screens	屏幕
+What each screen shows, where the companion goes, and when the screen stays on.	配置屏幕显示、副屏伴侣布局与常亮策略。
+Users	用户
+Who plays, and the Miis and amiibo games can use.	管理玩家用户、Mii 形象与 amiibo。
+App	应用
+How the app looks and feels, its pop-ups, its in-game panel, and its updates.	自定义界面外观、交互反馈、弹窗、游戏内面板与更新。
+Checks for this device, the log, and answers to common questions.	设备就绪检查、日志分享与常见问题。
+Developer	开发者
+For testing and for adb. Leave these as they are unless you were asked to change one.	仅用于测试和 ADB 调试，除非明确需要请保持默认。
+The app, the games in it and the people who made it.	应用信息、支持游戏列表与致谢。
+Game, update and DLC folders, builds, space and play time	游戏/更新/DLC 目录、构建、空间与游玩时长
+Keys, firmware, language and the clock	密钥、固件、语言与时钟
+GPU driver, picture and speed	GPU 驱动、画面与性能
+Buttons, touch controls and the controller	按键、触控与手柄
+Both screens, the companion, a TV, rotation, keeping the screen on	双屏、副屏伴侣、TV、旋转与常亮
+The companion beside the game, a TV, rotation, keeping the screen on	游戏旁副屏伴侣、TV、旋转与常亮
+Users, Miis and amiibo	用户、Mii 与 amiibo
+Home view, theme, haptics, motion, sounds, pop-ups, the in-game panel, updates, Smooth Experience and other apps' sound	主页视图、主题、触感、动效、音效、弹窗、更新与后台音频
+Readiness check, self-test, log and answers	就绪检查、自检、日志与常见问题
+Advanced, tester settings, adb and Developer view	高级选项、测试设置、ADB 与开发者视图
+The app, its games, credits, licenses and Peanuts cracked	应用信息、游戏列表、致谢与开源许可
+Folders, builds and space	目录、构建与空间
+Keys, firmware and the clock	密钥、固件与时钟
+Driver, picture and speed	驱动、画面与速度
+Buttons, touch and controller	按键、触控与手柄
+Companion, TV and rotation	伴侣、TV 与旋转
+Look, feel and updates	外观、手感与更新
+Checks, log and answers	检查、日志与问答
+Advanced and testing	高级与测试
+The app, credits and licenses	应用、致谢与许可
+Folders	文件夹
+PC	电脑端
+Space	存储空间
+Keys and firmware	密钥与固件
+Language	语言
+Clock	时钟
+Driver	驱动
+Picture	画面
+Speed	速度
+Performance	性能
+Touch	触控
+In game	游戏内
+Second screen	第二屏
+Companion	副屏伴侣
+TV	电视 / 外接屏
+Display	显示
+Miis	Mii
+amiibo	amiibo
+Look	外观
+Feel	触感与动效
+Pop-ups	弹窗提示
+In-game panel	游戏内面板
+Extras	扩展功能
+Checks	自检
+Questions and logs	问答与日志
+Testing	测试
+Prepare	构建准备
+Pack	游戏包
+On this device	本机
+Game options	游戏选项
+Mods & Cheats	模组与金手指
+Saves	存档
+Files	文件
+Advanced	高级设置
+Game folder	游戏文件夹
+Update and DLC folder	更新与 DLC 文件夹
+Build folder	构建文件夹
+Saves folder	存档文件夹
+Frontend pictures	前端封面目录
+Frontend folder	前端启动目录
+Add folder	添加文件夹
+Add folder…	添加文件夹…
+Only while charging	仅充电时构建
+Overnight	夜间构建
+Ignore PCs	忽略电脑端连接
+Load NSP / XCI directly	直接读取 NSP / XCI
+Free up space	释放空间
+Storage	存储管理
+Keys	密钥
+Firmware	固件
+Console language	主机语言
+Time of day	系统时间
+GPU driver	GPU 驱动
+Console mode	运行模式
+Resolution	分辨率
+Game resolution	游戏分辨率
+Resolution scale	分辨率缩放
+Upscaler	画面超分
+FSR sharpness	FSR 锐度
+Sharpness	锐度
+Temporal sharpness	时域锐度
+Motion clarity	动态清晰度
+CRT filter	CRT 滤镜
+CRT filter on the bottom screen	副屏启用 CRT 滤镜
+Dynamic resolution	动态分辨率
+Frame rate cap	帧率上限
+Frame generation	帧生成
+Use fast cores	使用大核
+Overlay	性能悬浮窗
+Controllers	手柄
+On-screen controller	虚拟触控手柄
+On-screen controls	虚拟触控按键
+Controller: in-game panel	手柄呼出菜单
+Quick menu button	快捷菜单按键
+Bottom screen	底屏 / 副屏
+Games without a companion	无伴侣游戏副屏显示
+Swap screens	交换主副屏
+Match main screen brightness	同步主屏亮度
+Companion beside the game	游戏旁显示伴侣
+Companion on a TV	在 TV 上显示伴侣
+Dual-screen companions	双屏伴侣管理
+Dual-screen companion	双屏伴侣
+TV and monitors	电视与显示器
+Screen rotation	屏幕旋转
+Keep the screen on while preparing	构建时保持屏幕常亮
+amiibo pictures	amiibo 图片
+Home view	主页视图
+Theme	主题
+Haptics	触觉反馈
+Motion	动效
+Sounds	提示音效
+Place in games	游戏内显示位置
+Pop-up time	弹窗停留时长
+Pop-up size	弹窗大小
+Pop-ups at once	同时显示上限
+Pop-up sound	弹窗音效
+Mods tab	模组标签页
+App update	应用更新
+Check for updates	检查更新
+Changelog	更新日志
+Beta updates	接收测试版更新
+Build kits	构建套件 (Build Kits)
+Mod kits	模组套件 (Mod Kits)
+Smooth Experience	流畅体验模式
+Start screen	启动界面
+Preparing graphics notice	图形准备提示
+Graphics driver notice	显卡驱动提示
+Play with other apps' sound	与其他应用混音
+Readiness check	环境就绪检查
+Graphics self-test	图形自检
+Questions and answers	常见问题解答
+Share log	分享日志
+Share log…	分享日志…
+Share build log	分享构建日志
+Tester settings	测试者设置
+ADB control (debug)	ADB 控制（调试）
+Developer view	开发者视图
+Docked	底座模式
+Handheld	掌机模式
+Phone's language	跟随系统语言
+The phone's clock	跟随系统时间
+Each game's own	游戏默认
+Phone 1080p	1080p（推荐）
+Phone 720p	720p（省电）
+Phone 1440p	1440p（高清）
+Phone 540p	540p
+Phone 480p	480p
+Fit (keep aspect)	适应屏幕（保持比例）
+Stretch to screen	拉伸填满屏幕
+Fit	适应
+Stretch	拉伸
+Fill	铺满
+Screen shape	贴合屏幕比例
+Aspect ratio	画面比例
+Landscape	横屏
+Reverse landscape	反向横屏
+Top center	顶部居中
+Top left	左上角
+Top right	右上角
+Bottom left	左下角
+Bottom center	底部居中
+Bottom right	右下角
+3 seconds	3 秒
+Up to four	最多 4 条
+Stats	实时状态
+The game's cover	游戏封面
+Home, or hold − and +	Home 键，或长按 − 和 +
+Steady	稳定
+Game owned	跟随游戏
+Frame rate	帧率
+A folder the app looks in for your games: NSP, NSZ, XCI and XCZ files, .nup files and dump folders. Everything inside shows on Home. Open it to remove it from the list; its files stay where they are.	应用扫描游戏的目录：支持 NSP、NSZ、XCI、XCZ、.nup 和解包目录。打开可从列表移除，不会删除实际文件。
+A folder with game updates and DLC as NSP or NSZ files, matched to their games by title ID. Open it to remove it from the list; its files stay where they are.	存放游戏更新与 DLC（NSP/NSZ）的目录，按游戏 ID 自动匹配。移除不会删除实际文件。
+Where new builds are written, on the phone or on an SD card. The first folder is the default, and a game page can pick another.	新构建文件的保存位置（本机或 SD 卡）。第一个目录为默认位置，单个游戏可单独指定。
+The folder where your frontend, such as ES-DE or Cocoon, keeps the covers and pictures it scraped. Each game takes its cover and banner from there, and Game options › Pictures can still choose others. The app only reads the folder.	前端（如 ES-DE、Cocoon）保存刮削封面的目录，仅只读读取。
+One folder for every game's save, each in a folder named after its title ID, so a sync app such as Syncthing or a save editor can reach them, and they stay when the app is uninstalled. Setting it copies your saves there, and a game with a different save in each place asks which one to keep; nothing is deleted. A game with its own save folder keeps that one. Open it to pick another or turn it off.	将所有游戏存档统一存放在该目录下（按游戏 ID 分子目录），方便 Syncthing 同步或备份。
+A folder for frontends such as Cocoon. Each game ready to play gets a small file here, named after the game, that starts it. The app keeps the files current and changes only its own. Open it to turn it off.	为外部前端生成可启动对应游戏的快捷文件。
+Adds a folder with games, with updates and DLC, for builds, for your saves, with your frontend's pictures, or for a frontend: it asks what is in it, then opens the folder picker. Add several in a row, on the phone and on an SD card.	添加游戏、更新/DLC、构建、存档或前端目录，支持本机和 SD 卡。
+One game's folders: where its game files, its pack and its saves are. With more than one game, it asks which game first.	查看单个游戏的文件、构建包与存档所在目录。
+Reads the folders again, for games you added or removed while the app was open.	重新扫描已添加的文件夹，识别新增或删除的游戏。
+Builds and plays uncompressed NSP and XCI files directly without creating a .nup copy. Saves gigabytes of storage, but the original files must stay where they are and your keys must stay in the app at every start. NSZ and XCZ files still import to .nup.	直接构建并运行未压缩的 NSP/XCI 文件，无需额外生成 .nup 副本，节省数 GB 空间。但需保留原文件与密钥；NSZ/XCZ 仍会导入为 .nup。
+Deletes the original dump of a game that is built already. The game keeps playing from its build. Keep the original while a later update may come: an update needs it.	删除已完成构建的游戏原始文件以释放空间（不影响继续游玩，但后续安装更新时仍需原文件）。
+Finds leftovers and old files the app no longer needs, and removes the ones you tick. Saves are never listed.	查找应用不再需要的残留或旧文件并勾选清理（绝不会删除存档）。
+The time you played every game in this app, counted only while a game runs. Each game's own time is on its page and on the second screen's card.	统计所有游戏在本应用内的累计游玩时长。
+A new build starts only while the phone charges. A build that runs goes on when the phone is unplugged; the next one waits for the charger.	仅在充电时启动新的构建任务；已在进行的任务拔电后仍会继续。
+New builds start only from 23:00 to 7:00. A build that runs at 7:00 goes on; the next one waits for the night. On Android 14 and newer it asks once for Alarms & reminders, so the builds start on time.	仅在 23:00–7:00 自动启动新构建任务。
+A builder on a computer connected over adb can show on Home what it does for this device and the games it can bring. On, the app leaves what the computer writes unread until you turn it off again. Commands over adb still work.	开启后忽略电脑端通过 ADB 推送到主页的构建状态。
+Your console's prod.keys. The app needs them to read inside NSP and XCI files and to build a game. They stay inside the app.	你本人主机的 prod.keys，用于解析与构建游戏，仅保存在应用内部。
+Your console's firmware, from a folder or a .zip. The app takes its fonts and Mii parts from it. Use the same version as your keys.	你本人主机的固件（文件夹或 zip），用于字体与 Mii 组件，建议与密钥版本一致。
+The default language and region (such as English, Spanish or Japanese) every game starts in. Once set, each game's Default follows this language instead of the phone's, and a game's own Game language setting can still override it with any fixed language.	设置所有游戏的默认语言与地区；单个游戏仍可单独覆盖。
+The clock a game sees from its next start.	游戏读取到的系统时钟，下次启动生效。
+The Vulkan driver games run on: the phone's own, or one you installed. A game can have its own.	选择游戏使用的 Vulkan 驱动（系统驱动或自行导入的 Turnip/高通驱动）。
+Docked draws as on a TV, up to 1080p. Handheld draws as on the Switch's own screen, up to 720p, which is lighter. Unset, each game uses its own mode.	底座模式最高 1080p 画质；掌机模式最高 720p 更省电。未设置时遵循各游戏默认。
+The size games with a choice of their own draw at.	支持切换分辨率的游戏所采用的默认画质。
+Draws the game's picture at a multiple of the size the game asks for. Above 1x is sharper and needs more of the GPU, below 1x is lighter. From the next start.	按倍数缩放游戏渲染分辨率。大于 1x 更清晰但更耗 GPU，小于 1x 更流畅。下次启动生效。
+How the game's picture is scaled up to the screen. FSR and SGSR also sharpen it, the plain filters only scale.	将游戏画面放大至屏幕尺寸的算法。FSR 与 SGSR 会同时锐化画面。
+How strongly FSR sharpens the picture. Higher is crisper and can show hard edges.	调整 FSR 锐化强度，数值越高越锐利。
+Draws the picture as a CRT shows it: scanlines, and for the CRT looks an aperture-grille mask and a vignette, curved as well. A game can have its own, and the quick menu changes it live.	模拟 CRT 显示器的扫描线与暗角效果，可在快捷菜单实时切换。
+Draws the same CRT filter look on a game's companion screen on the bottom screen too, live. Android 13 and later; not on the companion beside the game.	在底屏伴侣界面同步应用 CRT 滤镜。
+Lets a game draw smaller while a scene is heavy, so its frame rate holds.	在复杂场景自动降低渲染分辨率以稳住帧率。
+The highest frame rate games run at. A lower cap saves battery and keeps the device cooler.	限制游戏的最高帧率，降低上限可省电并减少发热。
+Draws frames between the game's own, for smoother motion with a little more input delay. Needs Lossless.dll.	在真实帧之间插入补帧，画面更顺滑但略微增加延迟（需 Lossless.dll）。
+Keeps the game's busiest threads off the small cores of the processor. Faster, and a little warmer.	将游戏核心线程绑定到高性能大核，帧率更稳但发热略增。
+Shows the frame rate and other values over the game. Tap the row to pick what it shows.	在游戏画面上叠加显示帧率等信息，点击可自定义显示项。
+Each player and the controller on it: its button mapping, the set-up, sticks and rumble. Kept for each controller.	管理各玩家手柄的按键映射、摇杆与震动。
+The touch controls over the game: their layout, when they show, their size and opacity, and vibration.	调整虚拟触控手柄的布局、显隐、大小、透明度与震动。
+How a controller opens the in-game menus: pressed, the game menu; held, the quick menu. By touch, swipe in from the left edge for the game menu or from the right edge for the quick menu.	设置手柄呼出游戏内菜单的方式。触控可从屏幕左边缘内滑打开游戏菜单，从右边缘内滑打开快捷菜单。
+A button of your own that opens the quick menu in a game at once. Home (on the AYN Thor: Back) still opens the game menu, and held the quick menu.	自定义一键直达快捷菜单的手柄按键。
+On a device with a second screen: the game you are on, with Play and its page, while you are in the app. Off leaves that screen to Android.	双屏设备上在第二屏显示当前选中游戏信息；关闭则交由系统管理。
+What the second screen shows while you play a game that has no companion: Android's own screen, the game's live stats, or its cover. The stats page's gear picks what it shows and its OLED guards.	无伴侣游戏时，第二屏显示实时状态、封面或系统界面。
+Starts games on the other screen and the companion on this one, for a clip-on top screen. From the next game start.	交换游戏主屏与副屏伴侣所在的屏幕。
+While a companion shows, its screen follows the brightness of the main screen. Off leaves each screen's brightness to Android, so the second screen keeps its own. From the next game start.	显示副屏伴侣时同步主屏亮度。
+Dual-screen companions are pages made for one game that show while you play, like its map, items or stats: on a second screen, beside the game or from the in-game menu. Install, update or remove them here, also from a .dsmod.zip file without the internet.	管理游戏的双屏伴侣扩展（地图、道具、状态等），支持本地 .dsmod.zip 离线安装。
+On a device with one screen, while a controller is connected, the game and its companion share the screen: the game at the left or on top, the companion beside it. Arrange screens in the in-game menu moves and resizes them. Without a controller the touch controls need the whole screen, so the game keeps it.	单屏设备连接手柄时，允许游戏与副屏伴侣同屏并排显示。
+While you play on this device, a TV or monitor connected by cable or wireless shows the game's companion. With Play on the TV the game goes to the TV, and its companion stays on this device.	外接电视或显示器时，在另一块屏幕显示伴侣画面。
+What a connected TV or monitor shows. System leaves it to Android and the device, as for any app. Play on the TV starts a game full screen there, and the screen it left goes black.	选择外接电视/显示器的投屏模式。
+Whether a game keeps the screen in landscape (either side, or one fixed side), or turns with the phone.	控制游戏运行时的屏幕旋转方向。
+Keeps the screen on while Home shows a game being prepared. Some phones stop a job once the screen goes off.	在主页构建游戏期间保持屏幕常亮，避免被系统中断。
+The console's users, each with saves of their own, and the one games start with.	管理本地用户账号，各用户拥有独立存档。
+Make Miis of your own. Games that ask for a Mii list them as the console's.	创建和管理你的 Mii 角色形象。
+Lets games find your amiibo on Peanuts' own stand, no figure or keys needed. Off, a game finds no amiibo, as before. A game's own amiibo switch in its Game options comes first. From the next start.	启用虚拟 amiibo 底座，无需实体手办或额外密钥。下次启动生效。
+Turning this on downloads each amiibo's picture from AmiiboAPI on GitHub (raw.githubusercontent.com) when a page shows it, while amiibo is on, and keeps it on this device. Off, the app downloads nothing for amiibo and shows its own card.	开启后从 GitHub AmiiboAPI 下载并缓存 amiibo 图标。
+How Home shows your games: Grid, Row, Compact, Carousel or Covers. The View button on Home switches it too; hold it to choose.	选择主页游戏列表的展示布局。
+The app's touch feedback. System follows Android's setting, Off turns the app's own feedback off.	控制应用界面的震动触感反馈。
+How the app looks: its background and its colours, on both screens. Games never change.	更改应用界面的配色与背景主题。
+The app's animations and the moving backgrounds. System follows Android's setting, Reduced keeps fades and progress only.	控制界面动画与动态背景效果。
+Soft sounds for each step, choice and Play, in the app and in the in-game menus. Silent when Android's touch sounds are off or the phone is on silent.	开启界面操作与游戏内菜单的轻柔提示音。
+Short messages over the game and in the app, like when the second screen hides or comes back. Off shows none.	在游戏内与应用顶部显示简短提示弹窗。
+Where pop-ups show in a game. At the top they come down from the top edge, at the bottom left and right they slide in from that side. Short ones stack away from the edge, the newest nearest it; a longer one shows alone. In the app they always show at the top center, joined into one.	设置游戏内提示弹窗的弹出位置。
+How long a pop-up stays before it goes. A warning stays half as long again. With TalkBack on, as long as Android's accessibility timeout asks.	设置每条提示弹窗的停留时间。
+The size of a pop-up's text, and with it the pop-up.	调整提示弹窗文字与卡片尺寸。
+How many pop-ups show at the same time. The others wait their turn.	设置同时显示的弹窗数量上限。
+The menus' soft open sound when a pop-up comes. Only while Sounds is on.	弹窗出现时播放轻柔提示音（需开启提示音效）。
+The quick menu's Cheats and Mods tabs: the game's cheats and mods while it runs, each tab when the game has some. A game's own Mods & Cheats page can hide them for that game.	在快捷菜单中显示当前游戏的金手指和模组标签页。
+A newer version of the app: what it brings, the download and the installation. Games, builds, saves, mods and settings stay.	查看、下载并安装应用更新（保留全部游戏、存档与设置）。
+Looks for a newer version of the app on GitHub.	在 GitHub 检查是否有新版本可用。
+A new version is a pre-release on GitHub for about a day before it becomes a full release. On, the app offers it already then, marked as a beta. Off, only full releases, and a beta on offer goes at once. A beta you have installed stays until the next update.	开启后可提前获取标记为 Beta 的预发布版本。
+How the game is drawn and how fast it runs. What is not set here follows Settings.	控制该游戏的画面渲染与运行速度，未设置的项遵循全局设置。
+Cheats and mods you added from this device. A cheat works at once in the game, a mod from its next start.	管理该游戏的金手指与模组。金手指实时生效，模组下次启动生效。
+The game's saves: back one up, bring one back, or give it to another user.	备份、还原或导入该游戏的存档，或复制给其他用户。
+The game's own switches and its language. Most apply from the next start.	游戏专属开关与语言设置，大部分在下次启动时生效。
+Rumble, buttons and motion for this game. What is not set here follows Settings.	为该游戏单独配置震动、按键映射与体感，未设置遵循全局。
+Your amiibo and every one this game uses: what each does here, the game's data on it, and Import.	管理你的 amiibo 与该游戏支持的 amiibo。
+The second screen's page made for this game, and what that screen shows while it runs.	管理该游戏的双屏伴侣扩展与副屏显示。
+Makes the game from your files: the base, its update and DLC, where it goes and how long it takes.	使用本体、更新与 DLC 文件构建游戏包。
+The game's files, its pack, its folders and its shortcut.	管理游戏文件、构建包、目录与桌面快捷方式。
+Your play time, the newest log for a bug report, and the game's details.	查看游玩时间、最新运行日志与游戏详情。
+Everything about playing this game over the internet: online play with Nextendo, who plays, and why it may be off.	联网联机与 Nextendo 相关设置。
+For testing and troubleshooting. Each switch starts at Auto.	仅用于测试和排查问题，各项开关默认为自动。
+Window	窗口大小
+3D scene	3D 场景
+Hold 60 fps	锁定 60 fps
+Full game speed	保持原速
+Full game speed at low frame rates	低帧率下保持游戏原速
+Hold 60 fps: never drop to 30, no frame holds	锁定 60 fps：掉帧时不降为 30 fps
+Switch 2 Edition	Switch 2 版本
+Full vegetation	完整植被
+Hidden layers off	跳过遮挡图层
+Cheats	金手指
+Cheat files	金手指文件
+Link Play	联机模式 (Link Play)
+Game language	游戏语言
+Rumble	震动
+Rumble (the game's vibration)	震动（游戏反馈）
+Button mapping	按键映射
+Button mapping for every game	全局按键映射
+Motion sensitivity	体感灵敏度
+Install from file	从文件安装
+Back up saves	备份存档
+Back up the save	备份存档
+Restore saves	还原存档
+Import save	导入存档
+Copy to another user	复制给其他用户
+Delete save data	删除存档数据
+Prepare again	重新构建
+Export pack…	导出游戏包…
+Import pack…	导入游戏包…
+GPU timing	GPU 计时
+Instanced draws	实例化绘制
+Classic render passes	传统渲染通道
+Background pipelines	后台编译管线
+RAM saver	内存节省模式
+Pause on return	切回时暂停
+Advanced switches	高级开关
+Extra environment	额外环境变量
+The Vulkan driver this game runs on. A driver picked here is for this game only; Default follows Settings.	仅针对该游戏选择的 Vulkan 驱动，默认跟随全局设置。
+The size the game draws at. Higher is sharper and needs more of the GPU. From the next start.	该游戏的渲染分辨率。越高越清晰但更耗 GPU，下次启动生效。
+The size of the game's window, set apart from its 3D scene. For testers.	独立设置游戏窗口分辨率（测试用）。
+The size of the game's 3D scene inside its window. Menus and text stay sharp. From the next start.	仅调整 3D 场景渲染分辨率，菜单和文字保持清晰。下次启动生效。
+Docked draws as on a TV, up to 1080p. Handheld draws as on the Switch's own screen, which is lighter, and turns on its touch screen.	底座模式画质更高（1080p）；掌机模式更轻量并启用触屏输入。
+Draws the game's picture at a multiple of the size it asks for. Above 1x is sharper and heavier, below 1x is lighter. From the next start.	按倍数缩放该游戏分辨率，下次启动生效。
+How the game's picture is scaled up to the screen. FSR and SGSR also sharpen it. It changes at once in a running game.	画面放大与锐化算法，游戏中实时生效。
+How much of the frames before the upscaler keeps. Steady hides shimmer, Clear shows less ghosting.	调节时域超分的历史帧权重：稳定可减少闪烁，清晰可减少拖影。
+How strongly the upscaler sharpens the picture. Higher is crisper and can show hard edges.	调节超分锐化强度。
+Fit keeps the game's shape with bars at its sides, Stretch fills the screen, and Fill lets a game that can draw for this screen's shape fill it.	适应保持原始比例（带黑边）；拉伸填满屏幕；铺满让支持宽屏/16:10 的游戏原生填满屏幕。
+A wider picture where the game can draw one. From the next start.	在支持的游戏中使用更贴合屏幕的画面比例，下次启动生效。
+The highest frame rate this game runs at. A lower cap saves battery and keeps the device cooler. It changes at once in a running game.	限制该游戏最高帧率，可在游戏中实时调整。
+Keeps the game at 60 when a frame is late, instead of dropping to 30.	单帧超时时尽量保持 60 fps，而非直接掉到 30 fps。
+Keeps the game at its normal speed when the frame rate drops. Off, it slows down with the frame rate, as on the console.	帧率波动时保持正常游戏速度；关闭则按帧同步变慢。
+Lets the game draw smaller while a scene is heavy, so its frame rate holds.	场景负载高时自动降低分辨率以维持帧率。
+Draws frames between the game's own, for smoother motion with a little more input delay. Needs your Lossless.dll. Default follows Settings.	启用补帧以提升流畅度（需 Lossless.dll），默认跟随全局设置。
+Which game Play starts: the Switch game or its Switch 2 Edition. Both use one save.	选择启动 Switch 原版或 Switch 2 版本，两者共用存档。
+All grass and foliage, or less of it for less work on the GPU.	控制草丛与植被渲染密度以平衡画质和性能。
+Skips layers the picture covers anyway. Faster; turn it off if something is missing from the picture.	跳过被遮挡的渲染层以提升速度；如画面缺件请关闭。
+Plays together with a PC that hosts the game.	与电脑端主机进行联机。
+The language the game starts in. Default follows the phone's language where the game has it.	设置该游戏的启动语言，默认跟随系统。
+Lets this game rumble the controller, or the phone when no controller is connected.	允许该游戏触发手柄或设备震动。
+Which button of your controller presses which Switch button, for this game. Default follows Settings.	自定义该游戏的手柄按键映射。
+The touch buttons for this game: its own Show, Size, sticks and layout. What is not set here follows Settings.	为该游戏独立设置虚拟按键布局与大小。
+How far the phone's gyro turns the aim. From the next start.	调节体感陀螺仪灵敏度，下次启动生效。
+Lets this game find your amiibo on Peanuts' own stand. Off, it finds none, as before. Default follows Settings › Users › amiibo. From the next start.	为该游戏开启或关闭虚拟 amiibo。
+The second screen's page made for this game: install it, update it or remove it.	安装、更新或卸载该游戏的双屏伴侣。
+Installs a companion for this game from a .dsmod.zip on this device.	从本地 .dsmod.zip 安装该游戏的伴侣扩展。
+Whether the companion shows on the second screen while the game runs.	控制游戏运行时是否在副屏显示伴侣。
+Copies the save into a backup you can bring back. The game and its save stay as they are.	将当前存档备份一份，不影响现有存档。
+Brings back a backup. The save you have now is backed up first.	恢复指定备份（会先自动备份当前存档）。
+Takes a save from a .zip or a folder. The save you have now is backed up first.	从 zip 或文件夹导入存档（会先备份当前存档）。
+Gives this save to another user of this device. Their save is backed up first.	将该存档复制给其他用户（会先备份对方存档）。
+Backs the save up, then deletes it, so the game starts from the beginning.	自动备份后删除当前存档，使游戏重新开始。
+Makes the game's pack again from its dump, for what no longer fits.	从原始游戏文件重新构建游戏包。
+The preparation of this game that runs now: forget it, or delete its files.	管理当前正在进行的构建任务。
+Saves the game's pack as one .zip, in a folder you pick.	将游戏构建包导出为 zip 文件。
+Takes a pack from a .zip or a folder. It is checked before it replaces anything.	从 zip 或文件夹导入游戏构建包。
+Where the game's files, its pack and its saves are.	查看该游戏原文件、构建包与存档的位置。
+A shortcut on the phone's home screen that starts this game.	在桌面创建直达启动该游戏的快捷方式。
+The time you played this game in this app, counted only while it runs.	你在本应用内游玩该游戏的累计时长。
+Sends the newest log of a run or a build of this game, for a bug report.	分享该游戏最新的运行或构建日志用于反馈问题。
+Sends the newest log of a run of this game, for a bug report.	分享最新运行日志。
+Sends the logs of this game's build in one .zip, for a bug report.	将构建日志打包为 zip 并分享。
+What the game's GPU timestamps measure. Per segment lets its dynamic resolution see the real GPU time.	调整 GPU 时间戳测量方式（测试用）。
+Draws repeated meshes as one: less work for the GPU. For testing.	合并重复网格进行实例化绘制（测试用）。
+Render passes as before dynamic rendering: less work on the CPU with Qualcomm's driver. For testing.	使用传统渲染通道以降低高通驱动 CPU 开销（测试用）。
+Makes the game's pipelines in the background: a short pop-in instead of a stutter.	后台异步编译管线，以短暂加载代替卡顿。
+Keeps texture data in a file instead of compressed memory. Needs gigabytes free.	将纹理数据换出到文件以节省内存（需较多可用存储）。
+Keeps the game's busiest threads off the small cores. Faster, and a little warmer.	将核心线程锁定在大核运行，提升速度但发热略增。
+When you come back to the game from another app, it waits paused until a tap.	从其他应用切回游戏时先保持暂停，点击后再继续。
+Every switch the app's host has for this game, by area, with a search. Each starts at Auto.	按类别浏览并搜索该游戏的全部底层高级开关。
+Lines for the game's environment, for testers.	自定义游戏启动环境变量（测试用）。
+In-game menus	游戏内菜单
+Quick menu	快捷菜单
+Game menu	游戏菜单
+General	通用
+Panel	面板
+Menu	菜单
+Layout	布局
+Size	大小
+Text size	文字大小
+Next start	下次启动
+This game	当前游戏
+Back to the game	返回游戏
+Pause the game	暂停游戏
+Stop the game	退出游戏
+Stop the game?	确定退出游戏？
+The game ends; unsaved progress is lost. The log stays for Share log.	游戏即将结束，未保存的进度将会丢失。运行日志会保留供排查使用。
+Arrange screens	调整屏幕布局
+Open the game menu	打开游戏菜单
+Open the in-game panel	打开游戏内面板
+Close the panel, back to the game	关闭面板并返回游戏
+The game runs on behind this panel	游戏正在面板后继续运行
+The game runs on behind this panel; every change applies now and is kept, except those marked for the next start.	游戏正在面板后继续运行；除标注「下次启动」外，所有更改均立即生效并保存。
+Pause when the game comes back	切回前台时暂停游戏
+Pause when the game comes back from the background	从后台切回时自动暂停游戏
+Vibrate on each step	操作时震动反馈
+Menu sounds	菜单音效
+Two menus	双菜单模式
+One menu at the right	右侧单菜单
+Home or Back opens the game menu at the left, held the quick menu at the right.	短按 Home/返回打开左侧游戏菜单，长按打开右侧快捷菜单。
+Home or Back opens one menu at the right with Game first; held, on the tab shown last.	短按打开右侧综合菜单（默认游戏页），长按回到上次标签页。
+Home or Back opens one menu on the bottom screen, and the game stays in full view on top.	在副屏打开菜单，主屏保持完整游戏画面。
+No save yet	暂无存档
+Backing up	正在备份
+Backing up…	正在备份…
+Not backed up	尚未备份
+This game has no save yet.	该游戏还没有存档。
+The game kept saving while it was copied. Try again in a moment.	游戏正在持续写入存档，请稍后再试。
+The backup did not finish. The save was only read, never changed.	备份未完成；原有存档未被修改。
+No log of this game yet.	暂无该游戏的日志。
+Did not load	加载失败
+Not in a local room	当前未加入局域网房间
+Custom setup	自定义配置
+Console mode: this host cannot change it while the game runs; it applies at the next start	运行模式无法在游戏中实时切换，将于下次启动生效
+Resolution: this host cannot change the window live; it applies at the next start	窗口分辨率无法实时更改，将于下次启动生效
+Game resolution: this host cannot change it live; it applies at the next start	游戏分辨率无法实时更改，将于下次启动生效
+Switching to or from Game owned applies on the next start.	切换「跟随游戏」将于下次启动生效。
+Restart the game to apply Fill.	请重启游戏以应用「铺满」模式。
+Restart the game to leave Fill.	请重启游戏以退出「铺满」模式。
+Fill makes the game draw for this screen's shape, so nothing is stretched and there are no bars: from the next start.	「铺满」让支持的游戏按本机屏幕比例原生渲染，无拉伸无黑边（下次启动生效）。
+Applies at the next start (this run takes no live changes: DM_CTL is off).	将于下次启动生效（当前 DM_CTL 已关闭）。
+Applies now: the game resizes its picture within a few frames. Kept for this game (the same setting as Game settings › Game resolution).	立即生效：游戏将在数帧内调整画面大小，并保存为该游戏设置。
+Applies at the next start (the same setting as Game settings › Game resolution).	将于下次启动生效（与游戏设置中的分辨率同步）。
+Applies from the next frame, kept for this game (the same setting as Game settings › Upscaler).	从下一帧立即生效，并保存为该游戏设置。
+This build has no frame rate cap.	当前版本不支持帧率上限。
+This game picks its own frame rate.	该游戏自行控制帧率。
+Player 1	玩家 1
+Player 2	玩家 2
+Player 3	玩家 3
+Player 4	玩家 4
+Checking the game files	检查游戏文件
+Converting the game's code	转换游戏代码
+Finding the shaders	扫描着色器
+Making shaders for this phone	为本机编译着色器
+Finishing up	正在收尾
+Checking the saved shaders	检查已保存的着色器
+Adding a mod	正在添加模组
+It shows in the game's Mods & Cheats when it is done.	完成后将在该游戏的「模组与金手指」中显示。
+The build queue is paused	构建队列已暂停
+Your games are ready to play	你的游戏已全部构建完成
+The build queue was stopped	构建队列已停止
+The build queue has finished	构建队列已完成
+Game running	游戏运行中
+Hosting a room	正在创建房间
+The phone keeps getting hot; building on a charger heats it more. Go on anyway builds without pausing.	设备温度持续偏高（充电时构建更容易发热）。点击「强制继续」将不再自动暂停。
+A game's page builds it, and Build all builds every game that needs it, one after the other. History shows the builds that ended.	在游戏详情页点击构建，或使用「全部构建」依次完成所有任务。「历史记录」可查看已结束的构建。
+This goes on without the check that stopped it. The game may not start, may crash, or may draw parts wrongly or not at all. It has not been tested this way. Your game files and saves are not changed.	跳过刚才拦截的检查继续构建。游戏可能无法启动、闪退或显示异常，但不会影响原文件与存档。
+Tap Retry. If it stops again, share the build log with a bug report.	请点击「重试」。如再次失败，请分享构建日志以排查问题。
+This app version's shader maker does not match the rest of the app, so Retry will not help. Install the latest release of the app, or share the build log with a bug report.	当前版本的着色器编译器与主程序不匹配，重试无法解决。请更新到最新版本或分享日志。
+Building now: Builds shows how far it is.	正在构建：可在「构建队列」查看进度。
+Build the game first. Its companion is installed next to the build.	请先构建游戏，副屏伴侣将随构建一同安装。
+Build kit checked. Builds of this game use it.	构建套件校验通过，构建该游戏时将自动使用。
+Play together	联机同玩
+Peanuts Local	局域网联机
+Play together on this Wi-Fi	在同一 Wi-Fi 下联机
+Play this game with others on the same Wi-Fi. Start it with Play and use the game's own local play, or host or join a room here. Every device plays its own copy with its own save.	与同一 Wi-Fi 下的玩家本地联机。每台设备使用各自的游戏与存档。
+Host a room	创建房间
+Others on your Wi-Fi join you	让同一 Wi-Fi 下的玩家加入你
+Join a room	加入房间
+Join	加入
+Start game	启动游戏
+Room code	房间代码
+Room code or address	房间代码或地址
+Join with code or address	输入代码或地址加入
+Code	代码
+Your name	你的昵称
+Mods	模组
+Players	玩家
+Up to 8	最多 8 人
+Ready to host	可创建房间
+No rooms on this Wi-Fi yet	当前 Wi-Fi 暂无房间
+Rooms on this Wi-Fi	当前 Wi-Fi 内的房间
+Other games	其他游戏
+Looking for more rooms	正在搜索更多房间
+Room not open yet	房间尚未开放
+1 room nearby	附近有 1 个房间
+The room is full (8 players).	房间已满（8 人）。
+Removed by the host.	你已被房主移出房间。
+Others need the same game version and the same mods.	其他玩家需要相同的游戏版本与模组。
+Keep the screens on while others play. The room ends for everyone when this game stops.	联机期间请保持屏幕常亮；游戏关闭时房间将自动解散。
+In the game, open its local play. Everyone else joins from Peanuts on their device.	请在游戏内打开本地联机功能，其他玩家可在应用中加入。
+Other version	版本不同
+Link Play stays off for a game started from here.	从此处启动时将自动关闭 Link Play。
+Or just press Play, then create or join a room in the game.	也可以直接点击开始游戏，在游戏内创建或加入房间。
+Some Wi-Fi networks keep devices apart, often guest and public ones. A phone's hotspot works: one player turns it on and everyone else connects to it.	部分 Wi-Fi（如访客/公共网络）会隔离设备，可改用手机热点联机。
+Both devices need to be on the same Wi-Fi. Some Wi-Fi networks keep devices apart, often guest ones. A phone's hotspot works.	双方设备需连接同一 Wi-Fi；如遇隔离可改用手机热点。
+Add cheats or mods	添加金手指或模组
+Add mod	添加模组
+Atmosphère, Eden or Ryujinx cheats for this game's build: a .txt, a .zip or a folder	支持该版本的 Atmosphère、Eden 或 Ryujinx 格式金手指（.txt / .zip / 文件夹）
+All cheats are off.	所有金手指均已关闭。
+A cheat switches at once in a running game and is kept for the next start. Cheated values are stored when the game saves.	金手指在游戏运行时实时生效，并会在下次启动时保留。修改后的数值会在存档时保存。
+A switch acts at once and is kept for the next start. Cheated values are stored when the game saves.	开关实时生效并自动保留，修改后的数值会在存档时保存。
+Cheats are made for one build of the game, and this game's build is not known yet. Prepare the game, then add its cheats.	金手指与具体游戏版本绑定，请先构建游戏再添加金手指。
+Cheats come with it	内置金手指
+Code: needs a build with mods	代码类：需要含模组重新构建
+Comes with the app	应用自带
+Back up each time the game saves	每次存档时自动备份
+Copy the save?	复制该存档？
+Copying the save	正在复制存档
+Copying the saves	正在复制存档
+Copying the saves you chose	正在复制所选存档
+Add a driver	添加驱动
+Change driver	更换驱动
+Choose driver	选择驱动
+Add a user	添加用户
+Add user	添加用户
+A user needs a name	请输入用户名
+Add a button	添加按键
+Buttons	按键
+D-pad	十字键
+Color	颜色
+Brightness	亮度
+Banner	横幅
+Cover	封面
+Add again	再次添加
+Add another	继续添加
+Add a file…	添加文件…
+Add a DLC folder	添加 DLC 文件夹
+Allow alarms	允许闹钟权限
+Allow build kit downloads	允许下载构建套件
+Allow installs	允许安装应用
+Allow unsigned build kits?	允许未签名的构建套件？
+Contributors	贡献者
+Brought by	适配贡献
+Built on	构建于
+CPU clock	CPU 频率
+Controller type	手柄类型
+Connected, not playing	已连接（未在游戏中）
+Connect it again to go on where you were.	重新连接后可继续当前操作。
+Colors for all games	全局配色
+A skin changes how the controls look. Where they are, their size and what they press stay.	皮肤仅改变虚拟按键外观，不影响位置、大小与映射。
+A tap uses the theme at once; Custom opens its own page. Classic is the app's own look.	点击立即切换主题；「自定义」可进入单独页面配置。
+1 amiibo added.	已添加 1 个 amiibo。
+1 file is no amiibo.	有 1 个文件不是有效的 amiibo。
+1 was already there.	已有 1 个存在，已跳过。
+1 DLC	1 个 DLC
+Also on the bottom screen (the companion)	同时在底屏伴侣上显示
+Also used by	也适用于
+Ask me when I build	构建时询问我
+AmiiboAPI lists no amiibo for this game. It looked for one, so any of yours can be placed.	AmiiboAPI 未列出此游戏的专属 amiibo，但仍可放置你的任意 amiibo。
+AmiiboAPI lists no use of it in this game. The game may still take it.	AmiiboAPI 未记录该 amiibo 在此游戏中的用途，但游戏仍可能识别它。
+Battery	电池
+Battery target sets the frame rate cap, as Performance does, and keeps it for this game. With a time to play for, Peanuts moves the cap a step down or up every 30 seconds so the battery lasts, for this session.	电池目标模式会自动调整帧率上限以延长续航。
+A game's pack and shaders are kept while it is in your list. Remove game data… shows what it takes first.	游戏在列表中时会保留其构建包与着色器；移除数据前会先显示占用空间。
+Cannot start the game	无法启动游戏
+Checking the game files…	正在检查游戏文件…
+Choose a screen to go to its settings.	请选择一个屏幕以进入其设置。
+A command from another app was ignored (Settings › ADB control is off)	已忽略来自其他应用的命令（设置 › ADB 控制已关闭）
+A pre-release: it becomes a full release after about a day without problems, and until then it may still have a fault.	预发布版本：确认无问题后约一天转为正式版，期间可能存在瑕疵。
+Custom's picture is no longer here. Choose it again in Settings › App › Look › Theme.	自定义主题背景图已失效，请在「设置 › 应用 › 外观 › 主题」重新选择。
+Close matches	相近结果
+A game option of its own	游戏专属选项
+A game's data	游戏数据
+A game's name	游戏名称
+A game's own settings (tap its tile) override these.	点击游戏卡片中的独立设置可覆盖此处全局值。
+Could not save Link Play settings.	无法保存 Link Play 设置。
+Android has no Alarms & reminders page here	此设备没有「闹钟和提醒」权限页面
+Android has no record of an ended process of this app.	系统没有记录到该应用的异常结束进程。
+Console mode: Docked from the Players window	运行模式：已通过玩家窗口切换为底座模式
+Changes now, as when a Switch leaves its dock, and is kept for this game. A game may take the new picture size only at its next scene, or at its next start.	立即切换（模拟 Switch 拔插底座），部分游戏需切换场景或重启后调整分辨率。
+At least as light as the quiet text needs. The slider only goes lighter.	至少保持次要文字清晰可读的亮度。
+A screen takes at most	单个屏幕最多显示
+GPU clock	GPU 频率
+Memory	内存
+Temperature	温度
+FPS	帧率
+Frame time	帧时间
+Draw calls	绘制调用
+Shaders	着色器
+Pipelines	管线
+Preparing graphics	正在准备图形管线
+System driver	系统驱动
+Turnip	Turnip 驱动
+Qualcomm	高通驱动
+Default (System)	默认（系统）
+Default (Docked)	默认（底座模式）
+Default (Handheld)	默认（掌机模式）
+Default (Auto)	默认（自动）
+Default (On)	默认（开启）
+Default (Off)	默认（关闭）
+Default (1x)	默认（1x）
+Follows Settings	跟随全局设置
+Not installed	未安装
+Not found	未找到
+Not ready	未就绪
+No changes	无更改
+Saved to	已保存至
+Permissions	权限
+Licenses	开源许可
+Credits	致谢
+Source code	源代码
+Bug report	问题反馈
+Import from file	从文件导入
+Export to file	导出到文件
+Reset all	全部重置
+Delete all	全部删除
+Manage storage	管理存储
+Free space	可用空间
+Used space	已用空间
+Total	总计
+Status	状态
+Progress	进度
+Queue	队列
+Paused: heat	已暂停（温度过高）
+Paused: battery	已暂停（电量不足）
+Low battery	电量不足
+Overheating	温度过高
+Cooling down	正在降温
+Plug in to continue	请连接充电器后继续
+Touch controls	触控按键
+Opacity	透明度
+Scale	缩放
+Deadzone	死区
+Sensitivity	灵敏度
+Invert Y	反转 Y 轴
+Vibration	震动
+Audio	音频
+Sound	声音
+Volume	音量
+Mute	静音
+Display mode	显示模式
+Refresh rate	刷新率
+VSync	垂直同步
+Unlimited	无限制
+Uncapped	无上限
+Off (default)	关（默认）
+On (default)	开（默认）
+Keep	保留
+Replace	替换
+Overwrite	覆盖
+Merge	合并
+Finish	完成
+Start	开始
+Exit	退出
+Quit	退出
+Restart	重启
+Restart game	重启游戏
+Save and exit	保存并退出
+Discard	放弃
+Enable	启用
+Disable	禁用
+Select	选择
+Selected	已选择
+Unselected	未选择
+Move up	上移
+Move down	下移
+Preview	预览
+Test	测试
+Test every button	测试全部按键
+Calibrate	校准
+Reset layout	重置布局
+Save layout	保存布局
+Edit layout	编辑布局
+Skins	皮肤
+Show overlay	显示悬浮窗
+Hide overlay	隐藏悬浮窗
+Show FPS	显示帧率
+Show battery	显示电量
+Show clock	显示时间
+Show graph	显示帧率曲线
+Show temps	显示温度
+Show memory	显示内存
+1% low	1% 低帧
+English	英语
+Japanese	日语
+Chinese	中文
+Simplified Chinese	简体中文
+Traditional Chinese	繁体中文
+Korean	韩语
+French	法语
+German	德语
+Spanish	西班牙语
+Italian	意大利语
+Portuguese	葡萄牙语
+Russian	俄语
+Dutch	荷兰语
+Polish	波兰语
+Korean (Korea)	韩语（韩国）
+Chinese (Simplified)	简体中文
+Chinese (Traditional)	繁体中文
+American English	美式英语
+British English	英式英语
+Latin American Spanish	拉美西班牙语
+Canadian French	加拿大法语
+Brazilian Portuguese	巴西葡萄牙语
+Taiwanese Chinese	繁体中文（台湾）
+System default	系统默认
+Log	日志
+Logs	日志
+Build log	构建日志
+Game log	游戏日志
+Latest log	最新日志
+Backup	备份
+Backups	备份
+No backups yet	暂无备份
+Saved backups	已保存的备份
+Restore backup	恢复备份
+Delete backup	删除备份
+No mods yet	暂无模组
+No cheats yet	暂无金手指
+No drivers installed	暂未安装驱动
+No controllers connected	未连接手柄
+No companions installed	暂未安装伴侣
+Check again	重新检查
+All checks passed	全部检查通过
+Ready to build	可开始构建
+Needs keys	缺少密钥
+Needs firmware	缺少固件
+Missing keys	缺少密钥
+Missing firmware	缺少固件
+Storage full	存储空间不足
+Not enough space	可用空间不足
+Out of memory	内存不足
+Build stopped	构建已停止
+Build failed	构建失败
+Build finished	构建完成
+Build complete	构建完成
+Rebuilding	正在重新构建
+Installing	正在安装
+Unpacking	正在解包
+Splitting shaders	正在提取着色器
+Translating shaders	正在转译着色器
+Rewriting code	正在重写代码
+Verifying	正在校验
+Wait	等待
+Waiting for charger	等待充电
+Waiting for night	等待夜间时段
+Waiting to cool down	等待设备降温
+Checking updates	正在检查更新
+New version available	发现新版本
+What's new	更新内容
+Install update	安装更新
+Skip this version	跳过此版本
+Download failed	下载失败
+Install failed	安装失败
+Copied to clipboard	已复制到剪贴板
+Settings copied	设置已复制
+Path copied	路径已复制
+Cleared	已清除
+Updated	已更新
+Reset done	已重置
+Applied	已应用
+Active	已激活
+Inactive	未激活
+Connected	已连接
+Disconnected	已断开
+Searching	正在搜索
+Searching…	正在搜索…
+Scanning	正在扫描
+Scanning…	正在扫描…
+Empty folder	空文件夹
+Folder added	已添加文件夹
+Folder removed	已移除文件夹
+Keys added	已添加密钥
+Keys updated	已更新密钥
+Keys removed	已移除密钥
+Firmware updated	已更新固件
+Firmware removed	已移除固件
+Game added	已添加游戏
+Game removed	已移除游戏
+Mod added	已添加模组
+Mod removed	已移除模组
+Cheat added	已添加金手指
+Cheat removed	已移除金手指
+User added	已添加用户
+User removed	已移除用户
+User renamed	已重命名用户
+Driver added	已添加驱动
+Driver removed	已移除驱动
+Companion installed	伴侣已安装
+Companion updated	伴侣已更新
+Companion removed	伴侣已移除
+Save backed up	存档已备份
+Save restored	存档已还原
+Save imported	存档已导入
+Save deleted	存档已删除
+Save copied	存档已复制
+Pack exported	游戏包已导出
+Pack imported	游戏包已导入
+Done!	完成！
+Please wait…	请稍候…
+Please wait	请稍候
+This may take a while.	这可能需要一些时间。
+Are you sure?	确定要执行此操作吗？
+Cannot be undone.	此操作无法撤销。
+This cannot be undone.	此操作无法撤销。
+Left	左
+Right	右
+Top	上
+Bottom	下
+Center	居中
+Horizontal	水平
+Vertical	垂直
+Width	宽度
+Height	高度
+Position	位置
+Spacing	间距
+Padding	边距
+Rounded	圆角
+Blur	模糊
+Transparency	透明度
+Background	背景
+Text	文字
+Icon	图标
+Icons	图标
+Border	边框
+Shadow	阴影
+Animation	动画
+Fast	快
+Slow	慢
+High	高
+Low	低
+Off (fastest)	关（最快）
+Quality	画质
+Balanced	均衡
+Battery saver	省电
+Battery target	续航目标
+Auto (recommended)	自动（推荐）
+SGSR 1	SGSR 1
+FSR 1	FSR 1
+FSR 2	FSR 2
+FSR 3	FSR 3
+Bilinear	双线性
+Nearest	最近邻
+Sharp bilinear	锐利双线性
+Lanczos	Lanczos
+Scanlines	扫描线
+Aperture grille	栅格
+Vignette	暗角
+Curvature	曲率
+Use system driver	使用系统驱动
+Custom driver	自定义驱动
+Driver version	驱动版本
+Vulkan version	Vulkan 版本
+Device	设备
+Android version	Android 版本
+Architecture	架构
+Cores	核心
+RAM	内存
+Available	可用
+Free	剩余
+Used	已用
+App version	应用版本
+Build tag	构建标识
+Commit	提交
+Channel	更新通道
+Stable	正式版
+Developer options	开发者选项
+Enable ADB control	启用 ADB 控制
+Debug	调试
+Logcat	系统日志
+Clear cache	清除缓存
+Cache cleared	缓存已清除
+Reset settings	重置设置
+Reset all settings	重置全部设置
+Export settings	导出设置
+Import settings	导入设置
+Open folder	打开文件夹
+Choose folder	选择文件夹
+Pick folder	选择文件夹
+Pick file	选择文件
+Browse	浏览
+No file chosen	未选择文件
+No folder chosen	未选择文件夹
+Supported games	支持的游戏
+Catalog	目录
+Search games	搜索游戏
+Search mods	搜索模组
+Search cheats	搜索金手指
+Search companions	搜索伴侣
+Search switches	搜索开关
+All switches	全部开关
+Changed	已修改
+Modified	已修改
+Only changed	仅看已修改
+Warning!	警告！
+Success!	成功！
+Failed!	失败！
+Copy all	全部复制
+Apply and restart	应用并重启
+Later (next start)	下次启动生效
+Changes apply on the next start.	更改将在下次启动游戏时生效。
+Not supported on this device.	当前设备不支持此功能。
+No internet connection.	无网络连接。
+Connection failed.	连接失败。
+Timed out.	请求超时。
+Try again later.	请稍后再试。
+Check your connection.	请检查网络连接。
+Open settings	打开设置
+Go to Settings	前往设置
+Go to Builds	前往构建队列
+Go to Home	返回主页
+More info	了解更多
+Show more	展开更多
+Show less	收起
+Expand	展开
+Collapse	收起
+Summary	摘要
+Overview	概览
+Note	说明
+Tip	提示
+Important	重要
+Notice	通知
+Alert	提醒
+Error details	错误详情
+Technical details	技术详情
+Version history	版本历史
+Release notes	更新说明
+Download size	下载大小
+Install now	立即安装
+Cancel download	取消下载
+Paused download	下载已暂停
+Resume download	继续下载
+Ready to install	已下载，可安装
+Verifying download	正在校验下载
+Verification failed	校验失败
+Signature invalid	签名无效
+Permission needed	需要权限
+Grant permission	授予权限
+Storage permission	存储权限
+All files access	所有文件访问权限
+Notifications	通知
+Allow notifications	允许通知
+Alarms & reminders	闹钟和提醒
+Battery optimization	电池优化
+Unrestricted	无限制
+Game settings	游戏设置
+Global settings	全局设置
+Default settings	默认设置
+Player	玩家
+Guest	访客
+Switch user	切换用户
+Who plays?	谁来玩？
+Choose user	选择用户
+Edit user	编辑用户
+Delete user	删除用户
+Profile	个人资料
+Avatar	头像
+Nickname	昵称
+Name	名称
+Mii editor	Mii 编辑器
+New Mii	新建 Mii
+Edit Mii	编辑 Mii
+Delete Mii	删除 Mii
+Import Mii	导入 Mii
+Import amiibo	导入 amiibo
+Remove amiibo	移除 amiibo
+Place amiibo	放置 amiibo
+Lift amiibo	拿开 amiibo
+Scan amiibo	扫描 amiibo
+No amiibo yet	暂无 amiibo
+No Miis yet	暂无 Mii
+Controller settings	手柄设置
+Connected controllers	已连接的手柄
+Map buttons	映射按键
+Stick calibration	摇杆校准
+Gyro	陀螺仪
+Motion controls	体感控制
+Swap A/B	交换 A/B
+Swap X/Y	交换 X/Y
+Nintendo layout	任天堂布局
+Xbox layout	Xbox 布局
+By label	按按键标签
+By position	按按键位置
+Touch layout	触控布局
+Hide touch controls when controller connected	连接手柄时隐藏触控按键
+Auto-hide	自动隐藏
+Show always	始终显示
+Hide always	始终隐藏
+Save changes?	是否保存更改？
+Discard changes	放弃更改
+Unsaved changes	有未保存的更改
+Confirm delete	确认删除
+Confirm reset	确认重置
+Remove item?	确定移除？
+Delete item?	确定删除？
+Reset item?	确定重置？
+Add to favorites	加入收藏
+Remove from favorites	取消收藏
+Show all	显示全部
+Show favorites	仅看收藏
+Sort by name	按名称排序
+Sort by recent	按最近游玩排序
+Sort by play time	按游玩时长排序
+Sort by size	按占用空间排序
+Last played	上次游玩
+Never played	从未游玩
+Built	已构建
+Not built	未构建
+Needs rebuild	需重新构建
+Ready to start	可启动
+Launch	启动
+Resume game	继续游戏
+Close game	关闭游戏
+Save state	即时存档
+Load state	读取存档
+Screenshot	截图
+Capture	截图
+Picture size	画面大小
+Picture position	画面位置
+Center picture	画面居中
+Original	原始
+Auto-fit	自动适应
+Full screen	全屏
+Windowed	窗口
+Borderless	无边框
+Portrait	竖屏
+Landscape (auto)	横屏（自动）
+Landscape (left)	横屏（左）
+Landscape (right)	横屏（右）
+Follow system	跟随系统
+Off for this game	已为该游戏关闭
+On for this game	已为该游戏开启
+Not available for this game	该游戏暂不支持
+No companion available	暂无可用的伴侣扩展
+Install companion	安装伴侣
+Update companion	更新伴侣
+Remove companion	移除伴侣
+Roll back	回滚版本
+Older versions	历史版本
+Latest	最新
+Current version	当前版本
+Installed version	已安装版本
+New version	新版本
+Reload	重新加载
+Reload cheats	重新加载金手指
+Open Mods & Cheats	打开模组与金手指
+Enable all	全部开启
+Disable all	全部关闭
+Import zip	导入 zip
+Import txt	导入 txt
+Import folder	导入文件夹
+Remove mod	移除模组
+Move mod up	上移模组
+Move mod down	下移模组
+Load order	加载顺序
+Build with mods	含模组构建
+Play with mods	带模组启动
+Mod build ready	模组构建已就绪
+Mod build failed	模组构建失败
+Shader cache	着色器缓存
+Pipeline cache	管线缓存
+Clear shader cache	清除着色器缓存
+Rebuild shaders	重建着色器
+Shader upgrade	着色器升级
+Smoother next start	下次启动更流畅
+Preparing graphics…	正在准备图形…
+Loading shaders…	正在加载着色器…
+Skip notice	跳过提示
+Don't show again	不再提示
+Remember my choice	记住我的选择
+First start	首次启动
+Game details	游戏详情
+Update details	更新详情
+Save details	存档详情
+Storage details	存储详情
+Build details	构建详情
+System info	系统信息
+Hardware	硬件
+Device info	设备信息
+Report a bug	报告问题
+Feedback	反馈
+Documentation	文档
+FAQ	常见问题
+Open GitHub	打开 GitHub
+Support	支持
+License	许可证
+Third-party notices	第三方声明
+Acknowledgements	致谢
+Version info	版本信息
+Build info	构建信息
+Time	时间
+Date	日期
+File	文件
+Folder	文件夹
+Path	路径
+Format	格式
+Count	数量
+Duration	耗时
+Started	开始时间
+Finished	结束时间
+Reason	原因
+Action	操作
+Actions	操作
+Options	选项
+More options	更多选项
+Settings saved	设置已保存
+Changes saved	更改已保存
+Restart required	需要重启生效
+Game restart required	需要重启游戏生效
+App restart required	需要重启应用生效
+Peanuts cracked	已拆开花生
+Readiness	就绪状态
+Pass	通过
+Passed	已通过
+Missing	缺失
+Found	已找到
+Detected	已检测
+Not detected	未检测
+Supported	支持
+Unsupported	不支持
+Recommended driver	推荐驱动
+Install driver	安装驱动
+Download driver	下载驱动
+Delete driver	删除驱动
+Set as default	设为默认
+Use default	使用默认
+Use custom	使用自定义
+Reset to system	恢复系统默认
+Off (use game default)	关（使用游戏默认）
+Auto (use best)	自动（最佳）
+Charging	充电中
+Not charging	未充电
+Discharging	放电中
+Plugged in	已插电
+Thermal status	温控状态
+Good	良好
+Light heat	轻微发热
+Moderate heat	中度发热
+Severe heat	严重发热
+Critical heat	过热
+Hot	较热
+Cool	正常
+Safe	安全
+Danger	危险
+Error log	错误日志
+Run log	运行日志
+Session report	运行报告
+Share file	分享文件
+Send	发送
+No logs found	未找到日志
+Nothing to clean up	无需清理
+Cleaned up	已清理
+Space freed	已释放空间
+Re-check	重新检查
+Run test	开始测试
+Running test…	正在测试…
+Test passed	测试通过
+Test failed	测试失败
+Tap to test	点击测试
+Press any button	请按任意按键
+Press a button	请按一个按键
+Hold to confirm	长按确认
+Tap to continue	点击继续
+Swipe to close	滑动关闭
+Create	创建
+Duplicate	复制
+Share…	分享…
+Save…	保存…
+Export…	导出…
+Import…	导入…
+Loading games…	正在加载游戏…
+Scanning folders…	正在扫描文件夹…
+No game folders yet	尚未添加游戏文件夹
+Add a game folder to get started.	请先添加游戏文件夹以开始使用。
+Keys missing	缺少密钥
+Firmware missing	缺少固件
+Add keys and firmware in Settings › Console before your first build.	首次构建前，请在「设置 › 主机」中添加密钥与固件。
+All games are up to date.	所有游戏均已是最新状态。
+No builds in queue.	当前队列为空。
+No build history yet.	暂无构建历史记录。
+Tap Play to start.	点击「开始游戏」即可游玩。
+Game page	游戏详情页
+Open game page	打开游戏页面
+Back to Settings	返回设置
+Back to Library	返回游戏库
+Back to Home	返回主页
+Back to Builds	返回构建队列
+Search games…	搜索游戏…
+Filter games	筛选游戏
+Hide unsupported	隐藏暂不支持
+Show unsupported	显示暂不支持
+Show ready only	仅显示可游玩
+Build queue paused	构建队列已暂停
+Waiting to build	等待构建
+Pause queue	暂停队列
+Resume queue	继续队列
+Stop queue	停止队列
+Clear finished	清除已完成
+Retry failed	重试失败项
+Move to top	置顶
+Remove from queue	移出队列
+Started building	已开始构建
+Finished building	已完成构建
+Build cancelled	构建已取消
+Cancelled	已取消
+Canceled	已取消
+Cancel build	取消构建
+Cancel build?	确定取消构建？
+Stop building	停止构建
+Keep building	继续构建
+Pause build	暂停构建
+Resume build	继续构建
+Estimated time	预计剩余时间
+Elapsed	已用时间
+Remaining	剩余
+Step	步骤
+Log output	日志输出
+Show log	查看日志
+Hide log	隐藏日志
+Copy log	复制日志
+Build with default settings	按默认设置构建
+Choose what to include	选择要包含的内容
+Include DLC	包含 DLC
+Include update	包含更新
+Verify files	校验文件
+Use build kits	使用构建套件
+Download build kits	下载构建套件
+Offline mode	离线模式
+Online	在线
+Offline	离线
+Account	账号
+Sign in	登录
+Sign out	退出登录
+Connected as	当前登录
+Friends	好友
+Rooms	房间
+Create room	创建房间
+Leave room	离开房间
+Kick	移出
+Host	房主
+Ping	延迟
+Latency	延迟
+Weak connection	网络信号较弱
+Connection lost	连接已断开
+Reconnecting…	正在重连…
+Connected!	已连接！
+Peanuts Online	Peanuts 联网联机
+Local wireless	本地无线联机
+Co-op	协作联机
+Save sync	存档同步
+Auto-backup	自动备份
+Manual backup	手动备份
+Restore from backup	从备份恢复
+Export save	导出存档
+Import save…	导入存档…
+Delete save	删除存档
+Delete save data?	确定删除存档数据？
+Keep backup	保留备份
+View backups	查看备份
+Manage saves	管理存档
+Manage files	管理文件
+Manage mods	管理模组
+Manage cheats	管理金手指
+Manage controllers	管理手柄
+Manage users	管理用户
+Manage companions	管理伴侣
+Manage drivers	管理驱动
+Manage folders	管理文件夹
+Manage space	管理空间
+Space used	已占空间
+Original files	原始游戏文件
+Built files	构建产物
+Cache files	缓存文件
+Temp files	临时文件
+Safe to delete	可安全删除
+Delete selected	删除所选
+Clean up	清理
+Nothing selected	未选择任何项
+Select all items	选择全部项目
+Unselect all	取消全选
+Checking space…	正在计算空间…
+Done cleaning up	清理完成
+Display settings	显示设置
+Audio settings	音频设置
+Input settings	输入设置
+System settings	系统设置
+App settings	应用设置
+Graphics settings	画面设置
+Performance settings	性能设置
+Reset to default?	恢复为默认值？
+Yes, reset	确定重置
+Yes, delete	确定删除
+Yes, remove	确定移除
+Yes, stop	确定停止
+Not now	暂不
+Maybe later	以后再说
+Never ask again	不再询问
+Always allow	始终允许
+While using app	仅使用期间
+Ask every time	每次询问
+Check	检查
+Verify	校验
+Repair	修复
+Manual	手动
+Fixed	固定
+Dynamic	动态
+Available now	现已可用
+Coming soon	即将推出
+Experimental	实验性
+Legacy	兼容模式
+Default value	默认值
+Current value	当前值
+Reset value	重置此项
+About this setting	关于此设置
+No description available.	暂无说明。
+Tap to open	点击打开
+Tap to change	点击更改
+Tap to choose	点击选择
+Hold for more	长按查看更多
+Hold a game's cover to open its page.	长按游戏封面可打开其专属设置页。
+Welcome to Peanuts Native	欢迎使用 Peanuts Native
+Built with	构建于
+Made by	开发者
+Powered by	基于
+Version check	版本检查
+Update check	更新检查
+Auto-check for updates	自动检查更新
+No update available	当前已是最新版本
+Checking for updates…	正在检查更新…
+Could not check for updates.	检查更新失败。
+Install from APK	从 APK 安装
+Open releases page	打开发布页
+Full release	正式版
+Pre-release	预发布版
+Beta channel	测试版通道
+Stable channel	正式版通道
+Switch channel	切换通道
+Change log	更新日志
+View changelog	查看更新日志
+No notes.	暂无说明。
+No notes available.	暂无更新说明。
+Dismiss all	全部忽略
+Mark all read	全部标为已读
+Copy link	复制链接
+Open link	打开链接
+Open in browser	在浏览器中打开
+Link copied	链接已复制
+Close panel	关闭面板
+Back to game	返回游戏
+Pause game	暂停游戏
+Quit game	退出游戏
+Exit game	退出游戏
+Save and quit	保存并退出
+Frame rate limit	帧率上限
+Frame cap	帧率上限
+Target FPS	目标帧率
+No limit	不限制
+Half refresh	半刷新率
+Full refresh	全刷新率
+2x	2 倍
+3x	3 倍
+4x	4 倍
+Multiplier	倍率
+Target rate	目标帧率
+Adaptive	自适应
+Power saving	省电
+Low power	低功耗
+High performance	高性能
+Fast cores	大核调度
+Thread placement	线程绑核
+Memory saver	内存节省
+Resolution scaling	分辨率缩放
+Scaling filter	缩放滤镜
+Aspect	比例
+Screen	屏幕
+Orientation	方向
+Rotation	旋转
+Keep screen on	保持屏幕常亮
+Immersive mode	沉浸模式
+Show status bar	显示状态栏
+Hide status bar	隐藏状态栏
+Dark mode	深色模式
+Light mode	浅色模式
+Follow phone	跟随系统
+System theme	系统主题
+Accent color	强调色
+Wallpaper	壁纸
+Background image	背景图片
+Pick image	选择图片
+Clear image	清除图片
+Use default image	使用默认背景
+Compact mode	紧凑模式
+Grid size	网格大小
+Show titles	显示标题
+Show badges	显示角标
+Show progress	显示进度
+Show play time	显示游玩时长
+Show version	显示版本
+Show size	显示大小
+Show ID	显示 ID
+Hide ID	隐藏 ID
+Advanced mode	高级模式
+Simple mode	精简模式
+Developer mode	开发者模式
+Expert	专家
+Safe mode	安全模式
+Android	Android
+Another game	其他游戏
+Convert	转换
+Copy and use	复制并使用
+Copy into the app	复制到应用内
+Couldn't reach the room	无法连接到房间
+DLC that goes in	将包含的 DLC
+Delete the copy	删除副本
+Delete the old file first…	先删除旧文件…
+Delete the prepared pack too…	同时删除已构建的游戏包…
+Delete working files…	删除工作文件…
+Deleting…	正在删除…
+Diagnostic switches	诊断开关
+Display Fill	显示铺满模式
+Docked now.	已切换为底座模式。
+Don't show this again	不再显示
+Download a driver (GitHub releases)	下载驱动（GitHub 发布页）
+Downloading build kits	正在下载构建套件
+Download…	下载…
+Dump folders need it, .nup files do not.	解包目录需要此权限，.nup 文件不需要。
+Each step, the queue and what stopped.	查看各步骤进度、队列与异常。
+Edit this Mii	编辑此 Mii
+Editor background	编辑器背景
+Everyone on GitHub	GitHub 全体贡献者
+Favourite colour	喜爱的颜色
+Firmware and keys	固件与密钥
+Firmware needed	需要固件
+Fix the save folder	修复存档目录
+Fix the saves folder	修复全局存档目录
+For another version	适用于其他版本
+For example Racing	例如：竞速
+For games you have not added yet	适用于尚未添加的游戏
+For this game only. Default follows Settings.	仅对该游戏生效，默认跟随全局设置。
+For two screens	双屏专用
+Forget	移除记录
+Forget this job…	移除此任务…
+Frame	帧
+Frame generation (LSFG)	帧生成 (LSFG)
+Frames per game frame	每真实帧插帧数
+Free storage	可用存储
+From Eden, yuzu or Ryujinx	支持从 Eden、yuzu 或 Ryujinx 导入
+From a file	来自文件
+From the game	来自游戏
+From your picture	来自图片
+GPU and driver	GPU 与驱动
+GPU driver picked	已选择 GPU 驱动
+GPU features	GPU 特性
+Game	游戏
+Game data on it	内含游戏数据
+Game data reset.	游戏数据已重置。
+Game folders	游戏文件夹
+Games found	已发现游戏
+Games in this app:	本应用支持的游戏：
+Games with their own layout	已单独定制布局的游戏
+Get	获取
+Get it	获取
+Get the update from the PC	从电脑端获取更新
+Handheld now.	已切换为掌机模式。
+Hold	长按
+Import from emulator	从模拟器导入
+Import game	导入游戏
+Import updates and DLC	导入更新与 DLC
+Importing…	正在导入…
+Install from file…	从文件安装…
+Keys needed	需要密钥
+Keys and firmware needed	需要密钥与固件
+Keep the file	保留原文件
+Keep the save on this device	保留本机存档
+Keep the save in the folder	保留存档文件夹中的存档
+Leave	离开
+Look for updates	检查更新
+Manage build kits	管理构建套件
+Move	移动
+Move to SD card	移至 SD 卡
+My games	我的游戏
+My saves	我的存档
+Name this user	为该用户命名
+New folder	新建文件夹
+New layout	新建布局
+No companion	无副屏伴侣
+No DLC	无 DLC
+No keys	未添加密钥
+No firmware	未添加固件
+No update	无更新
+Not built yet	尚未构建
+Not enough free space	可用空间不足
+Not imported	未导入
+Not played yet	尚未游玩
+Not ready yet	尚未就绪
+Older	较旧
+Newer	较新
+Only on this game	仅限此游戏
+Open Android settings	打开系统设置
+Open build log	打开构建日志
+Open builds	打开构建队列
+Open companions	打开伴侣管理
+Open game	打开游戏
+Open library	打开游戏库
+Open mods	打开模组
+Open saves	打开存档
+Open storage	打开存储管理
+Optional update	可选更新
+Override	覆盖
+Pick	选择
+Pick a folder	选择文件夹
+Pick a zip	选择 zip 文件
+Pictures	图片
+Play anyway	仍然游玩
+Play on the TV	在电视上游玩
+Playing on this device	在本机游玩
+Preparing the game	正在准备游戏
+Preparing the game's files	正在准备游戏文件
+Previous	上一步
+Quick settings	快捷设置
+Read	读取
+Reading firmware…	正在读取固件…
+Reading keys…	正在读取密钥…
+Recommended for this device	本设备推荐
+Remove data	移除数据
+Remove driver	移除驱动
+Remove folder	移除文件夹
+Remove from list	从列表移除
+Remove keys	移除密钥
+Remove firmware	移除固件
+Remove shortcut	移除快捷方式
+Removing…	正在移除…
+Reorder	重新排序
+Required	必需
+Required for building	构建必需
+Reset controls	重置按键
+Reset driver	重置驱动
+Reset filter	重置筛选
+Reset to default layout	恢复默认布局
+Restart app	重启应用
+Restart now	立即重启
+Restore default	恢复默认
+Restoring…	正在还原…
+Retry build	重新构建
+Retry download	重新下载
+Retry import	重新导入
+Save backup	保存备份
+Save folder	存档目录
+Save location	保存位置
+Save path	保存路径
+Saving…	正在保存…
+Scan again	重新扫描
+Scan complete	扫描完成
+Scan folder	扫描文件夹
+Screen layout	屏幕布局
+Screen size	屏幕尺寸
+Search drivers	搜索驱动
+Search settings…	搜索设置…
+Second screen off	副屏已关闭
+Second screen on	副屏已开启
+See all	查看全部
+See details	查看详情
+See log	查看日志
+Select a folder	选择一个文件夹
+Select a file	选择一个文件
+Select a game	选择一款游戏
+Select a user	选择一个用户
+Set up now	立即设置
+Share report	分享报告
+Show all games	显示全部游戏
+Show details	显示详情
+Show hidden	显示隐藏项
+Skip for now	暂时跳过
+Skip setup	跳过引导
+Sound off	已静音
+Sound on	声音已开启
+Space needed	所需空间
+Start build	开始构建
+Start now	立即开始
+Stop build	停止构建
+Storage access	存储访问权限
+Storage low	存储空间不足
+Switch	切换
+Switch off	关闭
+Switch on	开启
+Tap to allow	点击允许
+Tap to retry	点击重试
+Tap to select	点击选择
+Tap to start	点击开始
+Temporary files	临时文件
+The build finished.	构建已完成。
+The build stopped.	构建已停止。
+The game is ready.	游戏已就绪。
+The game is running.	游戏正在运行。
+The game stopped.	游戏已停止。
+This game has no companion.	此游戏暂无双屏伴侣。
+This game is built.	此游戏已构建完成。
+This game is not built yet.	此游戏尚未构建。
+This game needs an update.	此游戏需要更新。
+This version	此版本
+Too hot	温度过高
+Turn off all	全部关闭
+Turn on all	全部开启
+Undo	撤销
+Uninstall driver	卸载驱动
+Unpack	解包
+Update and DLC	更新与 DLC
+Update game	更新游戏
+Update ready	更新已就绪
+Updates and DLC	更新与 DLC
+Updating…	正在更新…
+Use	使用
+Use another folder	使用其他文件夹
+Use custom driver	使用自定义驱动
+Use default driver	使用默认驱动
+Use this folder	使用此文件夹
+Use this save	使用此存档
+Used by	被以下内容使用
+Waiting…	等待中…
+What changed	变更内容
+Work folder	工作目录
+Working…	处理中…
+Your build	你的构建
+Your companion	你的伴侣
+Your drivers	你的驱动
+Your files	你的文件
+Your firmware	你的固件
+Your keys	你的密钥
+Your mods	你的模组
+Your saves	你的存档
+Your settings	你的设置
+Your users	你的用户
+Zip file	Zip 压缩包
+app update	应用更新
+build kit	构建套件
+build kits	构建套件
+mod kit	模组套件
+mod kits	模组套件
+ready	就绪
+running	运行中
+paused	已暂停
+failed	失败
+done	完成
+waiting	等待中
+Can this phone run your games?	检测当前设备能否运行你的游戏
+Needs no game	无需游戏文件即可测试
+Building, playing, updating and what to try when something fails (opens the browser)	构建、游玩、更新及故障排查指南（打开浏览器）
+The newest log	分享最新的运行或构建日志
+This phone	当前设备
+THIS PHONE	当前设备
+Phone	设备信息
+Ready, with limits	基本就绪（存在限制）
+Run again	重新检测
+Every game's needs are met; see the warnings below.	已满足所有游戏运行要求，请查看下方提示。
+Every game's needs are met.	已满足所有游戏运行要求。
+Pick a GPU driver	选择 GPU 驱动
+Open the app's settings	打开应用设置
+Readiness report	环境就绪报告
+Readiness report copied	就绪报告已复制
+Share the readiness report	分享就绪报告
+Settings changed from the defaults	已修改的非默认设置
+Granted.	已授予。
+Not granted: the app reads .nup files picked with the file picker and dump folders copied into it, not a dump folder elsewhere on the phone.	未授予：目前仅能读取通过文件选择器选取的 .nup 文件及已复制到应用内的目录，无法直接扫描设备其他位置的文件夹。
+Battery use is Restricted: Android may stop the app in the background.	电池策略受限：Android 可能在后台终止应用。
+The app is in Android's restricted standby group: it may be stopped in the background.	应用处于系统受限待机分组，可能在后台被终止。
+No restriction.	无限制。
+Last game exit	上次游戏退出记录
+No game has run yet.	尚未运行过任何游戏。
+Memory kills	内存不足终止记录
+None in the last 7 days.	最近 7 天内无记录。
+None in env.txt.	env.txt 中未开启诊断开关。
+Its own GPU driver	游戏独立 GPU 驱动
+Status on Android	Android 适配状态
+Android SDK	Android 系统版本
+This game is still being brought up on Android: it may stop or draw wrongly on any phone, this one included.	该游戏仍在 Android 适配阶段，在任何设备上都可能闪退或画面异常。
+Guest-address memory is available through a tested exported-memory alias (memory.fdAlias=1).	客体地址空间已通过已验证的导出内存别名可用（memory.fdAlias=1）。
+The driver reports placed memory maps, but its guest-buffer remap test failed.	驱动宣称支持固定地址内存映射，但客体缓冲重映射测试未通过。
+Android 13 or newer: games need it (the app itself runs on Android 12)	Android 13 或更高版本：运行游戏必需（应用本身支持 Android 12）
+Vulkan 1.3 loader: the graphics replay is written for Vulkan 1.3	Vulkan 1.3 加载器：图形回放基于 Vulkan 1.3
+Vulkan 1.3 GPU driver: the graphics replay is written for Vulkan 1.3	Vulkan 1.3 GPU 驱动：图形回放基于 Vulkan 1.3
+A graphics and compute queue: everything is submitted to one such queue	图形与计算队列：所有指令提交至同一队列
+Timeline semaphores: the game's fences are built on them	时间线信号量：用于实现游戏同步栅栏
+Dynamic rendering: every render pass is recorded with it	动态渲染：所有渲染通道均基于它录制
+Swapchain: without it no picture reaches the screen	交换链：缺乏它画面无法输出到屏幕
+Memory map 2: placed memory maps need it	Memory map 2：固定地址内存映射必需
+Placed memory maps: the game's GPU memory is mapped at the game's own addresses; without them nothing is drawn	固定地址内存映射：将游戏显存映射到游戏自身地址，缺失则无法渲染
+Texture tables (update after bind): the game's texture pools live in them	纹理表（绑定后更新）：存放游戏纹理池
+Texture tables (partially bound): the game's texture pools live in them	纹理表（部分绑定）：存放游戏纹理池
+Texture tables (runtime arrays): the game's texture pools live in them	纹理表（运行时数组）：存放游戏纹理池
+Graphics self-test: waiting for the surface	图形自检：等待渲染表面就绪
+Back to return; Share log sends this run's log.	按返回键退出；点击「分享日志」可发送本次测试日志。
+The last build stopped	上次构建已停止
+The last build was stopped	上次构建已手动停止
+The companion did not install	副屏伴侣未安装
+Direct NSP/XCI	直读 NSP/XCI
+Reads your original NSP/XCI files	直接读取原始 NSP/XCI 文件
+Direct NSP/XCI: the game reads your original NSP/XCI files, with no .nup copy. Keep them where they are.	直读 NSP/XCI：游戏直接读取原始 NSP/XCI 文件，无需复制为 .nup。请保持原文件位置不变。
+The newest found	已找到的最新版本
+Picked by you	你手动选择的版本
+Left out by you	已由你排除
+Supported, slower first build	支持（首次构建较慢）
+Where and how	构建位置与选项
+WHERE AND HOW	构建位置与选项
+Destination	输出位置
+Default location	默认位置
+Install the companion	安装副屏伴侣
+None for this game yet	该游戏暂无副屏伴侣
+Dump folder	解包文件夹
+Plaintext NSP	明文 NSP
+About a minute	约 1 分钟
+Less than a minute left	剩余不足 1 分钟
+About a minute left	剩余约 1 分钟
+Saving the shaders	正在保存着色器
+Turnip for Peanuts Native (Alliance-Sky)	Turnip Peanuts 专版（Alliance-Sky，推荐 Y700）
+Turnip builds tuned for Peanuts Native (Adreno 6xx/7xx and 8xx/Gen 8, KGSL clock floor, Full LTO).	专为 Peanuts Native 调优的 Turnip 驱动（支持 Adreno 6xx/7xx 与 8xx/Gen 8，含 KGSL 频率保底与 Full LTO 优化）。
+
+# ---- Peanuts Native 0.2.3 additions ----
+Companions	副屏伴侣
+For your games	游戏相关
+Frame generation options	帧生成选项
+Game defaults	游戏默认设置
+Learn shaders while playing	游玩时学习着色器
+My reports	我的反馈报告
+Performance and picture	性能与画面
+Report updates	反馈状态更新
+Reverse	反向
+Send log	发送日志
+Centre	居中
+Fixed, 2x	固定 2 倍
+Not linked	未关联
+Off, on a handheld with its own controls On	默认关闭；带实体按键的掌机默认开启
+Draws frames between the game's own, for smoother motion with a little more input delay. ZeroFG is built in. LSFG uses your own Lossless.dll.	在游戏原生帧之间插入过渡帧，使画面更流畅（会带来少量输入延迟）。ZeroFG 已内置；LSFG 需使用自备的 Lossless.dll。
+The target frame rate, the frames added for each game frame and, for LSFG, the motion estimation size. Pick Lossless.dll is here too.	可设置目标帧率、插帧倍数；LSFG 还可调整运动估计分辨率并在此选择 Lossless.dll。
+Remembers the effects a game uses while you play and makes them ready before its next start. From the second start on, objects no longer show up late because of them. A game can have its own choice: the Peanuts tab of the in-game menu.	记录游玩过程中用到的特效并在下次启动前预热，从第二次启动起不再因特效现编而延迟显示。可在游戏内菜单的「Peanuts」标签页按游戏单独设置。
+Companions are pages made for one game that show while you play, like its map, items or stats: on a second screen, beside the game or from the in-game menu. Install, update or remove them here, also from a .dsmod.zip file without the internet.	副屏伴侣是为单款游戏打造的辅助页面（如地图、道具、状态），可在副屏、画面旁或游戏内菜单显示。支持在线安装/更新/移除，也可离线导入 .dsmod.zip 文件。
+A game starts and plays without technical details: a peanut and the game's cover instead of log lines, and no notices about graphics work over the game. The parts show under it while it is on. The logs keep every detail.	以简洁模式启动和游玩游戏：用花生动画与游戏封面替代日志滚动，并隐藏画面上的图形处理提示；开启后下方可分项控制。日志文件仍完整保留。
+A mod kit converts a whole mod, such as CTGP Deluxe, for your version of the game. The app brings mod kits. With downloads on, it looks for newer ones in its releases on GitHub, and an installed mod changes only when you update it in the game's Mods & Cheats.	模组套件可将大型模组（如 CTGP Deluxe）转换为适配你当前游戏版本的格式。应用内置常用模组套件，开启下载后会在 GitHub Releases 检查更新，仅在游戏「模组与金手指」中手动更新时生效。
+Answers to common questions, and what to try when something fails. Opens the browser.	查看常见问题解答与故障排查方法（将在浏览器中打开）。
+Checks whether this device can run your games: Android, memory, file access, the GPU and its driver, and each game's needs.	检测当前设备是否满足运行条件：Android 版本、内存、文件权限、GPU 与驱动及各游戏需求。
+Checks your reports once a day and shows a notice when one gets a reply, a review or a fix. Asks to show notifications when you turn it on.	每天检查一次你的反馈报告，收到回复、审核或修复时发送通知。开启时会请求通知权限。
+Draws a test picture for a few seconds, with no game, and says whether the GPU and its driver passed.	无需游戏，渲染几秒测试画面以检验当前 GPU 及驱动是否正常工作。
+Every switch the app's host offers, by area, with a search. Each starts at Auto, which writes nothing.	按分类展示宿主支持的全部高级开关并支持搜索；默认均为「自动」（不写入配置）。
+Lets adb commands add games, start Prepare and install GPU drivers. Turn it on only while you use adb.	允许通过 adb 命令添加游戏、启动构建及安装 GPU 驱动。仅在使用 adb 时开启。
+Links this user to an account on peanuts-native.dev: you approve a code there, and the app can then send your reports and logs. Unlink removes the link from this phone and the site.	将当前用户关联到 peanuts-native.dev 账号以提交报告和日志；取消关联会同步解除本机与网站的绑定。
+Off, starting a game pauses music or a video, as most games do. On, they keep playing beside the game, a video in picture-in-picture too, and a phone call still pauses the game's sound. From the next game start.	关闭时启动游戏会暂停后台音乐或视频；开启后允许后台音频和画中画视频与游戏同播，来电时仍会暂停游戏声音。下次启动生效。
+Part of Smooth Experience: no notice when the graphics driver left out parts of the picture.	简洁体验选项：当显卡驱动跳过部分绘制时不在画面上弹出提示。
+Part of Smooth Experience: no notice while a game makes graphics in the background. On a first run parts of the picture may be missing for a moment.	简洁体验选项：游戏后台编译图形管线时不弹出提示。首次运行时个别画面元素可能会短暂延后显示。
+Part of Smooth Experience: the game's cover and a peanut instead of log lines, until the game shows.	简洁体验选项：在游戏画面出现前显示游戏封面与花生加载动画，替代技术日志。
+Sends a report with the newest log of a game run to peanuts-native.dev, after you say how the game runs. A user not linked yet links first, with one sign-in.	填写运行情况后将最新游戏日志提交到 peanuts-native.dev。未关联账号时会先引导关联。
+Sends the newest log of a game run or of a build, for a bug report.	发送最近一次游戏运行或构建的日志，用于反馈问题。
+Shows the rows made for testing in a game's settings: advanced resolution, Upscaler and Dynamic resolution.	在游戏设置中显示面向测试的选项：高级分辨率、画面缩放器与动态分辨率。
+What the version of the app you have brought. It comes from the app's releases on GitHub once and is kept, so it shows without internet after that.	查看当前版本的更新内容。首次从 GitHub Releases 获取后会缓存在本地，后续离线可看。
+Where a game's picture sits when it leaves black bars: drag it where you want it. Kept for each screen shape, for all games. In a game, with the companion beside it, Arrange screens moves and resizes both.	当游戏画面留有黑边时，可拖动调整其显示位置（按屏幕形态全局记忆）。游玩时若并排显示副屏伴侣，可通过「排列画面」同时移动和缩放。
+Your reports on peanuts-native.dev with their review, replies and the versions that fix them. A fix in the version you have asks you to try again. Shows only in builds with the site link.	查看你在 peanuts-native.dev 提交的报告、审核回复与修复版本（仅在启用网站关联的版本中显示）。
+LSFG · needs your Lossless.dll	LSFG · 需要自备 Lossless.dll
+Lossless.dll not found (looked in Documents/Emulation/bios, Switch2, Download and the app's files)	未找到 Lossless.dll（已搜索 Documents/Emulation/bios、Switch2、Download 及应用目录）
+Lossless.dll: picked by hand	Lossless.dll：已手动选择
+Lossless.dll: the copy picked earlier	Lossless.dll：使用此前选择的副本
+Mode: performance (the only shader set Eden's LSFG uses)	模式：性能（LSFG 默认着色器集）
+Mode: performance.	模式：性能。
+Motion estimation resolution (lower is faster)	运动估计分辨率（越低越快）
+Not in this build (built with -PnxLsfg=false).	当前构建未包含帧生成功能（构建时关闭了 LSFG）。
+Target frame rate	目标帧率
+The generator is kept for this game. The other choices count for every game.	帧生成器按当前游戏单独保存，其余选项对全部游戏生效。
+Not in this version of the app.	当前应用版本不支持此功能。
+Now: adding frames.	当前状态：正在插帧。
+Now: could not start. Share log has the details.	当前状态：无法启动，请通过「分享日志」查看详情。
+Now: needs your Lossless.dll. Pick it in Settings › Graphics › Frame generation.	当前状态：需要自备 Lossless.dll，请在「设置 › 图形 › 帧生成」中选择。
+Now: not in this version of the app.	当前状态：当前应用版本不包含此功能。
+Now: not running yet.	当前状态：尚未运行。
+Now: off.	当前状态：已关闭。
+Now: this phone's GPU cannot run it.	当前状态：本机 GPU 不支持运行帧生成。
+Now: waiting for a steady frame rate.	当前状态：正在等待帧率稳定。
+Now: your Lossless.dll could not be read. Pick it again in Settings.	当前状态：无法读取 Lossless.dll，请在设置中重新选择。
+This version of the app has no frame rate cap.	当前应用版本未提供帧率上限控制。
+A short pop-in, not a stutter	短暂弹出加载，避免卡顿
+Advanced (for testers)\nwindow and 3D scene set apart	高级模式（测试用）\n分别设置窗口与 3D 渲染分辨率
+Advanced: window and 3D scene apart	高级：窗口与 3D 场景分开设置
+All grass and foliage	保留全部草木植被
+Android places the threads	由 Android 系统自动调度线程
+Back from the background: paused until a tap	从后台返回：保持暂停直到点击
+Back from the background: runs at once	从后台返回：立即继续运行
+Busy threads off the small cores	繁忙线程避开小核，优先使用大核
+Controller layout	手柄按键布局
+Custom setup (window and 3D scene set apart)	自定义（窗口与 3D 场景分开设置）
+Draws every layer	绘制全部图层
+Drops to 30 when 60 does not hold	无法稳住 60 帧时自动回落至 30 帧
+Dynamic rendering	动态渲染
+Fill the screen	铺满屏幕
+Fill the screen (the game draws for this screen's shape; from the next start)	铺满屏幕（按当前屏幕比例渲染，下次启动生效）
+For testing and troubleshooting.	用于测试与故障排查。
+Game default (its own dynamic resolution)	游戏默认（使用游戏自带动态分辨率）
+Hide Advanced	隐藏高级选项
+How far the phone's gyro turns the aim; from the next start	设备陀螺仪体感瞄准灵敏度（下次启动生效）
+Less CPU a pass on Qualcomm's driver	高通驱动下减少每通道 CPU 开销
+Less grass and foliage, less GPU work	减少草木植被细节，降低 GPU 负载
+Made when first drawn: may stutter	首次绘制时现编：可能出现卡顿
+Menus and text follow the window. Sizes marked about are estimates. The 3D pictures are made from your game files when the game is prepared.	菜单与文字跟随窗口分辨率；标「约」的尺寸为估算值。3D 场景预设在构建游戏时生成。
+Needs Prepare again: makes this 3D scene size from your game files (Storage › Prepare again)	需要重新构建：从游戏文件生成该 3D 场景分辨率（存储 › 重新构建）
+Needs Prepare again: patches the game's code (Storage › Prepare again)	需要重新构建：需对游戏代码打补丁（存储 › 重新构建）
+Never drops to 30; less even under 60	不锁 30 帧；低于 60 帧时帧间隔可能略不均匀
+No rumble	无震动
+Normal speed when the frame rate drops	掉帧时保持正常游戏速度
+One draw per mesh	逐网格单独绘制
+Per segment	按分段计时
+Per submission	按提交计时
+Per segment: the game's timestamps see the real GPU time, so its dynamic resolution can adapt. Per submission: one time for the whole submission (the older behaviour). A DM_NVN_GPU_TS line in env.txt wins.	按分段：让游戏获取真实 GPU 耗时以正确触发动态分辨率。按提交：整次提交统一计时（旧版行为）。env.txt 中的 DM_NVN_GPU_TS 优先。
+Play starts the Switch 2 Edition (its own pack). Same save as the Switch game.	点击开始将启动 Switch 2 版（独立数据包），与原版共用存档。
+Play starts the Switch game. Turn on for the Switch 2 Edition; the save is shared.	点击开始将启动原版 Switch 游戏；开启后可切换至 Switch 2 版（共用存档）。
+Recommended for this phone	针对本机推荐
+Recommended puts them back.	点击「使用推荐设置」可恢复。
+Repeated meshes drawn as one	重复网格合并实例化绘制
+Screen shape (the picture fills the window; applies at the next start)	贴合屏幕比例（画面铺满窗口，下次启动生效）
+Search every switch; each starts at Auto	搜索全部高级开关；默认均为「自动」
+Shader update available	有着色器更新可用
+Shader update available. Optional	有着色器更新可用（可选）
+Shader update	着色器更新
+Sharper	更锐利
+Skips layers drawn over later	跳过会被后续覆盖的图层
+Slows down with the frame rate	随帧率下降而变慢
+Softer	更柔和
+Texture data in a file: needs GBs free	纹理数据缓存在文件中（需数 GB 可用空间）
+Texture data in compressed RAM	纹理数据保留在压缩内存中
+The controller, or the phone without one	优先手柄，无手柄时使用本机震动
+The game will follow global settings. Extra environment lines are kept.	该游戏将恢复跟随全局设置，额外环境变量会被保留。
+The in-game panel changes the frame rate cap, Hold 60 fps, Full game speed and frame generation while the game runs.	帧率上限、保持 60 帧、完整游戏速度与帧生成均可在游戏内快捷菜单实时调整。
+The in-game panel changes the upscaler and the window while the game runs; the rest applies at the next start.	缩放器与画面窗口可在游戏内实时切换，其余选项下次启动生效。
+The settings you changed for this game that have a recommendation for this phone take it again. Your other settings stay.	本游戏中有设备推荐值的选项将恢复为推荐配置，其他自定义选项保持不变。
+These apply at the next start.	以下更改将在下次启动游戏时生效。
+Update shaders	更新着色器
+Use recommended	使用推荐设置
+What the game's GPU timestamps measure: per segment lets its dynamic resolution see the real GPU time	控制游戏 GPU 时间戳统计方式：按分段可让动态分辨率准确感知 GPU 负载
+Your own values stay: change any setting below.	你自定义的设置会被保留，可在下方随时修改。
+Peanuts	Peanuts
+Menu settings	菜单设置
+X All off	X 全部关闭
+A Select  B Back	A 选择  B 返回
+From the next start	下次启动生效
+Screen filter	画面滤镜
+Overlay lines	监控项显示
+Style and position	样式与位置
+Hide while the bottom screen shows stats	副屏显示性能统计时自动隐藏
+Just started	刚刚启动
+Keep playing	继续游玩
+Unsaved progress is lost. The log stays for Share log.	未保存的进度将会丢失，运行日志仍会保留以便分享。
+Measuring	正在监测
+Runs well	运行流畅
+Runs well, getting warm	运行流畅，机身略温热
+Short stutters	偶有短暂卡顿
+Slower than the limit	帧率低于目标上限
+The GPU is at its limit	GPU 已达性能瓶颈
+The processor is at its limit	CPU 已达性能瓶颈
+Too hot, so it slows down	设备过热触发降频
+Nothing holds it back.	目前没有任何性能瓶颈。
+Nothing to do yet.	暂无需调整。
+A lower frame rate limit makes it run evenly.	适当降低帧率上限可让帧生成更平稳。
+A lower frame rate limit or resolution cools it.	降低帧率上限或分辨率有助于降温。
+A lower frame rate limit or resolution helps.	降低帧率上限或分辨率有助于提升流畅度。
+A lower resolution helps most.	降低渲染分辨率效果最明显。
+As fast as last time	与上次表现相当
+Often new shaders. They get fewer the longer you play.	多为新着色器现编所致，游玩时间越长会越少。
+One moment, the game has to draw first.	请稍候，需等游戏开始渲染画面。
+AVERAGE	平均帧率
+BATTERY	电量
+ENERGY	能耗
+PEAK HEAT	峰值温度
+POWER	功耗
+STUTTERS	卡顿次数
+Aim	目标
+Average	平均
+Energy	能耗
+Peak heat	峰值温度
+Power	功耗
+Stutters	卡顿
+Right now	当前状态
+This session	本次游玩
+Last time	上次记录
+Where you left off	上次游玩笔记
+Your note	游玩笔记
+Write a note for next time	写一条备忘留给下次
+Where do you want to go next?	下次打算去哪或做什么？
+Your note for this game. You see it when you come back.	为这款游戏记录备忘，下次打开时提醒自己。
+Play for	目标续航时长
+No goal	不限时长
+Fix	立即优化
+Not learning	未开启学习
+Not saved	未保存
+Not shared	未分享
+Take a picture	截屏
+The game alone, without the menu. It goes to Pictures, Peanuts.	仅截取纯净游戏画面（不含菜单），保存至相册 Pictures/Peanuts。
+Session card	本次战绩卡
+Save picture	保存图片
+Share the session card	分享战绩卡
+Show my device	显示设备型号
+Export the session report	导出游玩报告
+Share the session report	分享游玩报告
+Share text	分享文字
+Peanuts session report	Peanuts 游玩报告
+The report could not be written. Try again in a moment.	无法写入报告，请稍后重试。
+No app on this device takes it.	本机没有可处理该分享的应用。
+Opens Performance, where the limit and the resolution are.	前往「性能」卡片调整帧率上限与分辨率。
+Sets the frame rate limit, as Performance does, and keeps it for this game.	直接调整并保存本游戏的帧率上限。
+Moves the limit a step every 30 seconds so the battery lasts that long. For this session.	每 30 秒微调一次帧率上限以达成目标续航时间（仅限本次会话）。
+For this game, at once and at its next starts. Off keeps it black, which saves battery.	对本游戏立即及后续启动生效；关闭可息屏省电。
+What this game uses is made ready before its next start, so nothing shows up late because of it. For this game.	记录本游戏用到的着色器并在下次启动前预热，减少物体延迟出现。
+Save timeline	存档时间线
+Go back to a save	回溯历史存档
+Go back to this save	回溯到此存档
+Keep for good	永久保留
+Kept for good	已永久保留
+Keeps a copy each time the game saves, with its picture.	每次游戏存盘时自动保留一份带截图的快照。
+Off. When it is on, the newest 10 stay, and those you keep for good.	已关闭。开启后将保留最近 10 个存档快照及所有永久保留的存档。
+The game's own saves. The game starts again from the one you pick.	均为游戏原生存档，选择后将从该时间点重新启动游戏。
+The game closes and starts again from this save. Your save of now stays in the timeline.	游戏将关闭并从所选存档重启，当前进度仍会保留在时间线中。
+Yes, start again	确认并重启
+You start where the game saved, not at the exact moment of the picture.	将从游戏实际存盘点恢复，而非截图瞬间的精确位置。
+Waits for the game to save.	等待游戏进行存档。
+Kept when the game saved	游戏存盘时自动保留
+Your own backup	手动备份
+Your save before you went back	回溯前的自动备份
+Charging.	正在充电。
+Max	最高
+This game changes its frame rate only at its next start, so there is nothing to move now.	该游戏仅在下次启动时切换帧率，当前无法动态调整。
+This game runs only at its own frame rate, so there is nothing to move.	该游戏仅以原生帧率运行，无法动态调整上限。
+Chosen	已选
+In the room	在房间内
+In your room	在你的房间内
+Playing with you	与你同玩
+Joined just now	刚刚加入
+Joined 1 hour ago	1 小时前加入
+Keep this screen on, or everyone leaves the room.	请保持此屏幕常亮，否则所有玩家都会断开房间连接。
+Local play ended.	本地联机已结束。
+Lost the connection to the room. Is the host's screen on and on the same Wi-Fi?	已断开与房间的连接。请确认房主亮屏且处于同一 Wi-Fi。
+No name	未命名
+Open the game's local play to see players here.	在游戏内开启本地联机后，玩家会显示在此处。
+Removing someone takes them out of the game's session, as if their connection dropped. They can join again.	移除玩家会将其移出当前联机房间（如同断线），对方之后仍可重新加入。
+The connection to the room ended.	房间连接已断开。
+The host closed the room.	房主已关闭房间。
+The room closed.	房间已关闭。
+To leave, use the game's own menu. If the host's game stops, the room closes for everyone.	请通过游戏内菜单退出联机；若房主退出游戏，房间将对所有人关闭。
+You closed the room.	你已关闭房间。
+You left the room.	你已离开房间。
+Build kit	构建套件
+Signed kit	官方签名套件
+Signed build kits	已签名构建套件
+Signed by peanuts-kits	由 peanuts-kits 签名验证
+Unsigned kit	未签名套件
+Unsigned build kit, not checked by the project	未签名构建套件，未经项目官方校验
+Unsigned kit, not checked by the project	未签名套件，未经项目官方校验
+Unsigned build kits off	已关闭未签名构建套件
+Allow unsigned build kits	允许未签名构建套件
+Allow unsigned build kits is off, so the kit was not used.	未开启「允许未签名构建套件」，因此未使用该套件。
+Official	官方认证
+Trusted creator	可信作者
+Local or unsigned	本地或未签名
+Tested	已实测
+Untested	未测试
+Does not run	暂无法运行
+Nobody has told us of a run on Android yet.	目前尚未收到 Android 实机运行反馈。
+The game starts on Android. Nobody has played further than that yet.	游戏可在 Android 上启动，但暂无深入游玩报告。
+The game was built from this kit and played on Android.	已使用该套件在 Android 上完成构建并实机游玩。
+The game was played on Android, but only for a short time or before it had this kit.	曾在 Android 上短暂运行，或为旧套件时期的测试记录。
+The game was tried on Android and does not run yet.	已在 Android 上测试，目前暂无法运行。
+I can play it	可以正常游玩
+I can play it, but something is wrong	可以玩，但存在问题
+It does not start, or it closes	无法启动或闪退
+Only the menus or the opening	仅能进入菜单或片头
+How does it run?	运行表现如何？
+Test report	测试报告
+Your test report	你的测试报告
+Open the form	打开提交表单
+No browser here. The report is copied.	本机无浏览器，报告内容已复制到剪贴板。
+Please write under notes what goes wrong.	请在备注中写明具体异常现象。
+It is about your last run. If you changed the driver since then, correct it. The form asks for the log too: Share log… saves it.	以下信息来自上次运行。若期间更换过驱动请手动更正；表单还需要日志，可先用「分享日志…」保存。
+Tests	实机测试
+Tests by game version	按游戏版本查看测试
+All tests (1)	全部测试（1）
+Nobody wrote down on which GPU.	暂无对应 GPU 测试记录。
+You played it? Help › Report how it runs… on the game's page adds your device.	玩过这款游戏？可在游戏详情页「帮助 › 反馈运行情况…」提交你的设备测试结果。
+Arm's driver	Arm 系统驱动
+Imagination's driver	Imagination 驱动
+Qualcomm's driver	高通系统驱动
+Samsung's driver	三星驱动
+Get kit	获取套件
+Update kit	更新套件
+Update kit (rebuild)	更新套件（需重编）
+Kit available	有可用套件
+Kit and companion	构建套件与副屏伴侣
+Import .pnk kit	导入 .pnk 套件
+Import a .pnk kit	导入 .pnk 构建套件
+Import a file	导入本地文件
+Import a file puts it here	点击「导入本地文件」后将显示在此处
+Add support for this game from a .pnk kit file	通过 .pnk 套件文件为该游戏添加支持
+Add support for this game from a .pnk kit file without updating or restarting the app.	无需更新或重启应用，直接通过 .pnk 套件文件添加该游戏支持。
+What the app needs to know of this game to build it: its settings, its shader list and its fixes. Kits get better without an app update.	包含构建与运行该游戏所需的配置、着色器表与修复项。套件可独立更新，无需升级应用。
+What's new in the build kit	构建套件更新内容
+What's new in the build kit.	查看构建套件更新内容。
+Check now	立即检查
+Check now looks what is there	点击「立即检查」查看可用更新
+Update all	全部更新
+Updating	正在更新
+Sync	同步
+Sync build kits	同步构建套件
+Enable auto sync	开启自动同步
+Download kits	下载构建套件
+Download companions	下载副屏伴侣
+Download mod kits	下载模组套件
+For my games	仅我的游戏
+Only my games	仅我的游戏
+Only when I ask	仅手动检查时
+Only when I build	仅构建游戏时
+Games you do not have yet	库中尚未添加的游戏
+Your games show here once they are in the library	将游戏加入游戏库后，对应套件会显示在这里
+Search for a game	搜索游戏
+No game with that name	未找到该名称的游戏
+Try a part of it	请尝试输入部分关键词
+Kits for the next app too	同时显示需新版应用的套件
+They wait here and are used after its update	已暂存于此，应用升级后自动启用
+Every kit here works with this app	以下所有套件均兼容当前应用版本
+Everything is up to date	全部已是最新
+Everything is up to date.	全部已是最新版本。
+Up to date.	已是最新。
+Not checked yet	尚未检查
+Nothing to do	无需操作
+Nothing to show yet	暂无可显示内容
+Nothing waits	无等待项
+Nothing from a file	暂无本地导入项
+Nothing is looked for or downloaded by itself	不会自动检查或后台下载任何内容
+A game gets its kit when you build it	构建游戏时按需获取对应套件
+After a build, and updates once a day	构建后安装，每天自动检查一次更新
+New kits and updates, once a day	每天检查一次新套件与更新
+The app looks again tomorrow	应用将于明天再次检查
+The app shows what is new and waits for you	发现更新后仅做提示，等你确认后再应用
+Off, they load on Wi-Fi only	关闭时仅在 Wi-Fi 下下载
+Use mobile data	使用移动数据
+Use mobile data this time	本次使用移动数据
+Wait for Wi-Fi	等待 Wi-Fi
+Waiting for Wi-Fi	正在等待 Wi-Fi
+No internet	无网络连接
+Needs internet	需要联网
+No internet. This is what is on this device.	当前无网络，仅显示本机已有内容。
+Looking at GitHub	正在连接 GitHub
+Looking what is new	正在检查更新
+Tap to stop	点击停止
+Working	正在处理
+Kits wait	等待更新的套件
+Next in line	排队等待中
+In use	使用中
+Not downloaded.	尚未下载。
+Update app	更新应用
+Update the app	更新应用
+Needs a newer app	需要新版应用
+Needs newer app	需要新版应用
+Newer app required	需要更新应用版本
+Requires a newer app version.	需要更新的应用版本。
+This kit update requires a newer app version.	此套件更新需要新版应用。
+This version needs a newer app.	此版本需要新版应用。
+Waits for the app	等待应用更新
+Get it now, use it after the app update	立即下载，待应用更新后启用
+Keep it for later	暂存待用
+Kept for later, it waits on this device and is used after the app update.	已暂存于本机，更新应用后将自动启用。
+Checked	已校验
+Checking the signature	正在验证签名
+Checking the signature and putting it in place	正在验证签名并安装
+Checking and putting it in place	正在校验并安装
+Checking it and putting it in place	正在校验并安装
+Checking every part	正在校验所有组件
+Checking every part of it	正在逐项校验
+Checking the file	正在检查文件
+Checking the new .pnk	正在检查新 .pnk 套件
+Reading the file	正在读取文件
+Reading its settings and shader lists	正在读取配置与着色器列表
+Unpacking the kit	正在解包套件
+Putting it in place	正在安装就位
+Putting the kit in place	正在安装套件
+Putting it beside the game	正在配置到游戏目录
+Making its settings ready	正在准备配置
+Downloading the signed kit	正在下载官方签名套件
+Getting the signed kit	正在获取官方签名套件
+Getting the kit	正在获取套件
+Switching to the signed kit	正在切换至官方签名套件
+Switch to the signed	切换至官方签名版
+Go back to my file	切回我导入的文件
+Build the game	构建游戏
+Build the game first	请先构建游戏
+Add the game first	请先添加游戏
+Build again to use it	重新构建后生效
+Downloaded, not in use yet	已下载，尚未启用
+Not on this device yet	本机尚未下载
+Older .zip	旧版 .zip 套件
+An older kit file	旧版套件文件
+Build kit from an older .zip	来自旧版 .zip 的构建套件
+Changing the older kit	正在转换旧版套件
+Change the file	转换文件
+Change the old file	转换旧版文件
+Change the old file?	转换该旧版文件？
+Change and use it	转换并使用
+Better: the signed kit	推荐：官方签名套件
+There is a signed kit	已有官方签名套件
+The signed kit is here	官方签名套件已就绪
+The signed kit is here now	官方签名套件已就绪
+You use the signed kit now	当前已使用官方签名套件
+Your kit is signed now	你的套件已切换为官方签名版
+You use a kit from a file. The signed one is here now.	你当前使用本地导入的套件，官方签名版现已可用。
+From a file, not checked	本地文件（未校验）
+From a file, not signed	本地文件（未签名）
+From a file, not checked.	来自本地文件，未经校验。
+From a file, not signed.	来自本地文件，未签名。
+From a file, not signed. It stays on this device.	来自本地文件（未签名），已保存在本机。
+From a file. The catalog has it now	本地文件（目录现已收录官方版）
+From a file. The signed kit is here now	本地文件（现已有官方签名版）
+From a file. You keep it	本地文件（你选择保留）
+You keep this one.	当前保留此版本。
+Keep my file	保留我的文件
+If you keep your file	如果保留你的文件
+If you switch	如果切换
+Use my file	使用我的文件
+Use your file?	使用你选择的文件？
+Use this kit	使用此套件
+Use a kit file…	选择套件文件…
+Use an unsigned build kit?	使用未签名的构建套件？
+I trust this file	我信任此文件
+Only this file. The app asks for each one	仅限当前文件，每次导入都会再次确认
+Get it anyway	仍然获取
+What can happen	可能带来的影响
+The game may not build, not start or look wrong. You can remove the kit again at any time.	游戏可能无法构建、无法启动或画面异常，你随时可以移除该套件。
+It can change the settings and shader lists of this game. It cannot change the game's code, the app refuses that without a signature.	该文件可修改本游戏的配置与着色器表，但不能修改游戏代码（无签名时应用会拒绝代码变更）。
+It changes the code of the game. Only a signed kit may do that.	该文件试图修改游戏代码，仅官方签名套件允许执行此操作。
+It changes the code of the game. Only signed kits may do that.	该文件试图修改游戏代码，仅官方签名套件允许执行此操作。
+It holds code. A kit may only bring tables and settings.	该文件包含可执行代码，套件仅允许携带数据表与配置。
+Remove this kit?	移除此套件？
+Remove the companion?	移除此副屏伴侣？
+Remove unsigned kits	移除未签名套件
+Remove unsigned kits?	移除所有未签名套件？
+Not removed	未移除
+The kit could not be removed.	无法移除该套件。
+It is deleted from this device. The game and its saves stay.	将从本机删除，已构建的游戏与存档保持不变。
+It is gone from the app. Your own copy of the file is not touched.	已从应用中移除，你原始保存的文件不受影响。
+It can be downloaded again at any time.	随时可以重新下载。
+The catalog can install it again at any time.	随时可以从目录重新安装。
+The game you built keeps working.	已构建好的游戏仍可正常运行。
+The next build uses it.	下次构建游戏时生效。
+The next build uses what the app brings itself.	下次构建将改用应用内置版本。
+To build it again you need a kit.	下次重新构建时需要重新获取套件。
+This game does not run yet	该游戏暂无法运行
+This game does not run here yet	该游戏在此设备上暂无法运行
+This kit is experimental	此套件为实验版本
+This kit is untested	此套件尚未经过测试
+The kit is ready	套件已就绪
+The kit waits for its game	套件已就绪，等待添加游戏
+The companion is installed	副屏伴侣已安装
+The companion waits for its game	副屏伴侣已就绪，等待添加游戏
+The mod kit is added	模组套件已添加
+The kit was not downloaded	套件未能下载
+The file was not used	未使用该文件
+Kit file not used	未使用套件文件
+This file cannot be used	无法使用此文件
+This file is damaged	文件已损坏
+This is a mod kit	这是一个模组套件
+This is for another game	这是其他游戏的套件
+This is not a kit or a companion	这不是构建套件或副屏伴侣文件
+This kit cannot be used	无法使用此套件
+This kit is not signed	此套件未签名
+This kit is not signed.	此套件未签名。
+This kit is older	此套件版本较旧
+This kit needs a newer app	此套件需要新版应用
+This older kit cannot be used	无法使用此旧版套件
+This companion cannot be used	无法使用此副屏伴侣
+This companion is not checked	此副屏伴侣未经过校验
+This companion is older	此副屏伴侣版本较旧
+This companion needs a newer app	此副屏伴侣需要新版应用
+You have this kit already	已安装该套件
+You have this companion already	已安装该副屏伴侣
+No build kit for this game yet	该游戏暂无构建套件
+No build kit for this game yet.	该游戏暂无构建套件。
+No companion for this game yet	该游戏暂无副屏伴侣
+No companion for this game yet.	该游戏暂无副屏伴侣。
+No history for this game's build kit yet.	该游戏的构建套件暂无历史更新记录。
+None of your games has a build kit to download yet.	你的游戏库中暂无需要下载的构建套件。
+Build kit catalog synced	构建套件目录已同步
+Build kit sync failed	构建套件同步失败
+Kit download failed	套件下载失败
+Kit feed check	套件源检查
+Checking kit feed	正在检查套件源
+Contacting the signed .pnk kit feed.	正在连接官方签名 .pnk 套件源。
+Could not reach peanuts-kits.	无法连接到 peanuts-kits。
+The feed could not be verified.	套件源签名验证失败。
+No kit update found.	未发现套件更新。
+Update available, rebuild	有可用更新（需重新构建）
+Update ready, no rebuild	有可用更新（无需重新构建）
+Rebuild code	重写代码
+Rebuild code rewrites its code and keeps its shaders.	仅重写游戏代码，保留已编译的着色器。
+Rebuild now	立即重编
+Rebuild now keeps what did not change.	仅重新处理有变动的部分，保留未改动内容。
+Needs a signed kit	需要官方签名套件
+Built with an unsigned build kit: needs a signed kit	由未签名套件构建：需要官方签名套件
+Built with an unsigned kit. Rebuild with its signed kit	由未签名套件构建，请使用官方签名套件重新构建
+Built with an unsigned build kit.	使用了未签名的构建套件。
+Built with a build kit that is not checked.	使用了未经校验的构建套件。
+Built with the previous build kit. The newer one could not be downloaded.	沿用了旧版构建套件，新版未能下载。
+Keep your games up to date?	保持游戏套件自动更新？
+Look for new kits	自动查找新套件
+New kits	新构建套件
+Once a day on Wi-Fi, from peanuts-kits on GitHub	每天在 Wi-Fi 下从 GitHub peanuts-kits 检查一次
+Every kit is signed, and the app asks before it changes a game.	每个套件均带有数字签名，修改游戏前都会征求你的确认。
+New games and fixes come as small build kits, without an app update. The app asks before it changes a game.	新游戏支持与问题修复将以小巧的构建套件推送，无需升级应用；应用前会先询问你。
+New games and fixes come as small build kits, without an app update: once a day on Wi-Fi, from peanuts-kits on GitHub. Every kit is signed, and the app asks before it changes a game.	新游戏支持与修复将通过小巧的构建套件推送，每天在 Wi-Fi 下从 GitHub peanuts-kits 检查一次。每个套件均经签名验证，变更前会先征求你的同意。
+Nothing is downloaded. You can turn it on later in Settings, under App.	不会自动下载任何内容，日后可在「设置 › 应用」中随时开启。
+What builds your games, up to date	游戏构建套件已是最新
+What builds your games. New ones are not looked for	管理游戏构建套件（未开启自动检查）
+Pick another file	重新选择文件
+Open peanuts-kits	打开 peanuts-kits
+On peanuts-kits you can ask for a signed kit.	你可以在 peanuts-kits 上申请官方签名套件。
+Every .pnk build kit is verified against bundled root keys and signed delegation and revocation lists before installation. Outdated or revoked signatures are refused.	每个 .pnk 构建套件在安装前都会使用内置根密钥以及签名的授权/吊销列表进行校验，过期或已吊销的签名将被拒绝。
+Pick a .pnk kit archive. Raw profile.bin files are compiled automatically inside the app.	请选择 .pnk 套件包；原始 profile.bin 会在应用内自动编译生成。
+Build kits end in .pnk, older ones in .zip, and companions in .dsmod.zip.	构建套件后缀为 .pnk，旧版套件为 .zip，副屏伴侣为 .dsmod.zip。
+Show the companion	显示副屏伴侣
+On the second screen, a TV or beside the game	显示在副屏、电视或游戏画面旁
+Beside the game	在游戏画面旁
+On the TV	在电视上
+On the device's screen	在设备屏幕上
+Still loading	仍在加载
+Show the older version	查看旧版本
+Install when it closes	关闭游戏后安装
+Waiting for the game to close	正在等待游戏关闭
+Close the game first	请先关闭游戏
+Installing the companion	正在安装副屏伴侣
+Go on	继续
+Checked. There is a newer mod kit. The game's Mods & Cheats shows it.	检查完成：有新版模组套件，可在游戏的「模组与金手指」中查看。
+Checked. There is no newer mod kit.	检查完成：当前已是最新模组套件。
+Off, nothing is downloaded	关闭，不自动下载
+Off: only kits a release names.	关闭：仅允许官方发布清单中的套件。
+Newer ones are downloaded on Wi-Fi	有新版时在 Wi-Fi 下自动下载
+From Peanuts Native's releases on GitHub. Off, nothing is downloaded	来源：GitHub Peanuts Native Releases；关闭时不下载
+Download is off, so nothing is downloaded.	已关闭下载，因此未下载任何文件。
+There is no Wi-Fi, and Use mobile data is off.	当前无 Wi-Fi，且未开启「使用移动数据」。
+GitHub is busy	GitHub 访问繁忙
+GitHub is busy, so the build kit was not downloaded. Nothing was changed. Try again in a few minutes.	GitHub 请求繁忙，未能下载套件。未做任何更改，请几分钟后重试。
+There is no internet now	当前无网络连接
+It could not be downloaded	无法下载
+It did not work	操作未能完成
+Nothing was changed.	未做任何更改。
+Nothing on this device was changed.	未更改本机任何文件。
+Invert right stick left / right	反转右摇杆左右方向
+Invert right stick up / down	反转右摇杆上下方向
+Invert left / right	反转左右方向
+Invert up / down	反转上下方向
+Left looks right in games	游戏中向左推向右看
+Up looks down in games	游戏中向上推向下看
+Vibrate on press	按键震动反馈
+Vibration strength	震动强度
+Your own vibration	自定义震动
+Strength	强度
+Weak	弱
+Strong	强
+Cross	十字形
+Round	圆形
+Shape	形状
+Arm width	臂宽
+Across	水平
+Up and down	垂直
+Wider	更宽
+Closer	更窄
+The middle presses too (no dead spot: each direction reaches the centre)	中心区域亦可触发（无死区，各方向延伸至中心）
+Mode	模式
+Pressed while you hold it (default)	按住触发，松开释放（默认）
+Stays pressed until you tap it again	点按锁定按下，再次点击松开
+Tap to start, tap again to stop (no need to hold)	点击开始，再次点击停止（无需长按）
+Macro: tap a step to change it	宏命令：点击步骤可编辑
+Add a step	添加步骤
+Remove step	删除步骤
+Wait before the next step	下一步前等待
+Wait before it	触发前等待
+Presses	连发频率
+Try	试按
+Try it	试一试
+Press the controls to try them. Tap Try again to move them.	现在可试按各按键；再次点击「试按」恢复拖动调整。
+Drag a control to move it. Tap it for its size. Two fingers resize it.	拖动控件可调整位置，点击调整大小，双指缩放。
+Editing the layout for all games	正在编辑全局触控布局
+Editing this game's own layout	正在编辑本游戏专属布局
+Layout to edit	要编辑的布局
+For all games	全局（全部游戏）
+This game uses its layout	本游戏使用专属布局
+This game's own layout. Its first change starts from the layout for all games.	本游戏专属布局，首次修改以全局布局为起点。
+This game's own settings	本游戏专属设置
+This game's own	本游戏专属
+As for all games	跟随全局设置
+Use the settings for all games	恢复跟随全局设置
+Use the settings for all games?	恢复使用全局设置？
+Its own layout	独立布局
+Its own settings	独立设置
+Its own settings and layout	独立设置与布局
+Reset the layout?	重置触控布局？
+Remove the layout	移除布局
+Reset the controls	重置触控参数
+Reset the controls?	重置所有触控参数？
+Save as…	另存为…
+Import layout	导入布局
+Export layout	导出布局
+Layout imported	触控布局已导入
+Layout, colors and skins exported	布局、配色与皮肤已导出
+Skin	皮肤
+Without a skin	不使用皮肤
+Import a skin (.zip)	导入皮肤 (.zip)
+Skin imported and in use	皮肤已导入并启用
+The skin was not imported	皮肤未能导入
+Colors	配色
+Base color	基础色
+Use base color	使用基础色
+Custom design	自定义配色方案
+Presets	预设方案
+Your design	我的方案
+Your designs	我的配色方案
+Save these colors	保存当前配色
+Not a color	不是有效的颜色代码
+Pressed buttons are always white.	按下状态的按键始终高亮为白色。
+Snap to grid	对齐网格
+A moved control lands on the grid	拖动控件时自动吸附到网格
+Fit to screen	自适应屏幕
+Shrinks the controls on a short screen	在较矮的屏幕上自动微缩按键
+Spacing and offset	间距与偏移
+Spacing across	横向间距
+Spacing up and down	纵向间距
+Offset across	横向偏移
+Offset up and down	纵向偏移
+Buttons shown	显示的按键
+Show / hide button	显示/隐藏悬浮按钮
+The small button at the top centre that hides the controls	屏幕顶部中央用于快速显隐虚拟按键的小按钮
+Hide after no touch	无触控时自动隐藏
+Touch beside the buttons	按键之外区域的触摸
+Goes to the game's touch screen	透传给游戏触摸屏
+Swipe	滑动视角
+Swipe sensitivity	滑动灵敏度
+Swipe: turns the camera as you swipe its half	滑动模式：在半屏滑动即可转动视角
+Floating	浮动摇杆
+Hidden	隐藏摇杆
+Fixed: where it is drawn	固定：仅在摇杆绘制处响应
+Floating: it comes to your thumb near it	浮动：摇杆随手指落点出现
+Hidden: anywhere on its half, drawn under your thumb	隐藏：在对应半屏任意处按下即唤出
+Auto: hides when you use a controller, back when it disconnects	自动：连接手柄时隐藏，断开后恢复
+Off: never shown	关闭：始终不显示
+On: also while you use a controller	开启：使用手柄时也保持显示
+Landscape and portrait	横屏与竖屏
+Preview of the on-screen controller	屏幕虚拟手柄预览
+Tap the preview to edit and try the controls full screen.	点击预览可全屏编辑并试按虚拟按键。
+Start a game first	请先启动一次游戏
+Left stick	左摇杆
+Right stick	右摇杆
+Left stick press	左摇杆下压 (L3)
+Right stick press	右摇杆下压 (R3)
+L stick click	左摇杆下压 (L3)
+R stick click	右摇杆下压 (R3)
+Stick press	摇杆下压
+Stick presses	摇杆下压
+D-pad up	十字键 上
+D-pad down	十字键 下
+D-pad left	十字键 左
+D-pad right	十字键 右
+Face buttons	右侧功能键 (ABXY)
+Top button	上方按键
+Bottom button	下方按键
+Left button	左侧按键
+Right button	右侧按键
+Minus	减号键 (−)
+Plus	加号键 (+)
+Down	下
+Dead zone	死区
+Range	行程范围
+Sticks	摇杆校准
+Rumble and motion	震动与体感
+Rumble in games	游戏内震动
+Rumble to find	震动定位手柄
+Rumble on	开启震动
+Rumble off	关闭震动
+Rumble yes	支持震动
+Rumble no	无震动
+It rumbles now.	手柄正在震动。
+This controller cannot rumble.	该手柄不支持震动。
+Pro Controller	Pro 手柄
+Nintendo: A on the right	任天堂布局：A 在右侧
+Xbox: A at the bottom	Xbox 布局：A 在下方
+PlayStation: symbols	PlayStation：图形符号
+PlayStation layout	PlayStation 布局
+Home button only	仅 Home 键
+Hold − and + only (half a second)	仅长按 − 和 + 键（0.5 秒）
+Home, or hold − and + (half a second)	Home 键，或同时长按 − 和 + 键（0.5 秒）
+No controller	未连接手柄
+None connected	未连接
+No controller connected. Buttons, set-up, sticks and rumble for each one	未连接手柄。连接后可分别设置按键、校准摇杆与震动
+No controller. Connect one, then press any button on it.	未检测到手柄，请连接后按下任意键。
+Connect a controller by Bluetooth or USB, then press any button on it.	通过蓝牙或 USB 连接手柄，然后按下任意按键。
+The controller went away	手柄已断开连接
+Controller	手柄
+This device	本机
+From the controller	来自手柄
+From this device	来自本机
+Play with touch	使用触控游玩
+Switch to Docked	切换为底座模式
+Press L + R	请按 L + R
+Each player presses L and R together.	请每位玩家同时按下 L 和 R 键。
+Press L and R together on the controller you want to play with.	请在要使用的手柄上同时按下 L 和 R 键。
+Needed	必需
+Set up again	重新配置
+Not set up yet	尚未配置
+Not set up yet. Press each button once, about a minute	尚未配置，依次按一遍各按键（约需 1 分钟）
+Press each button once	依次按下各个按键
+Press anything to test it. What you press lights up.	按下任意键进行测试，按下的键会高亮显示。
+Everything you press lights up. Hold B to finish.	按下的按键会同步高亮，长按 B 键结束测试。
+Hold B for two seconds to stop.	长按 B 键两秒结束。
+Rests in the centre.	静置位置居中正常。
+Rests a little off centre: caught by the dead zone.	静置时略有偏移，已在死区范围内过滤。
+Opens the game menu	打开游戏内菜单
+Confirm in most games	多数游戏中的确认键
+This game only	仅限本游戏
+Every game without a mapping of its own	所有未单独配置映射的游戏
+Nothing pressed, so nothing changed	未检测到按键，未做更改
+Custom (as the default)	自定义（与默认一致）
+Skipped	已跳过
+Both found	左右均已识别
+Both skipped	左右均已跳过
+Partly found	部分识别
+Steps	步骤
+Press the button with the letter A	请按下标有字母 A 的按键
+Press the top button	请按上方按键
+Press the bottom button	请按下方按键
+Press the left button	请按左侧按键
+Press the right button	请按右侧按键
+Press up on the D-pad	请按十字键上
+Press right on the D-pad	请按十字键右
+Press the left menu button (− or Select)	请按左侧菜单键（− 或 Select）
+Press the right menu button (+ or Start)	请按右侧菜单键（+ 或 Start）
+Press the left stick in	请垂直按下左摇杆 (L3)
+Press the right stick in	请垂直按下右摇杆 (R3)
+Push the left stick right	向右推左摇杆
+Push the left stick to the right	向右推左摇杆
+Push the left stick down	向下推左摇杆
+Push the right stick to the right	向右推右摇杆
+Push the right stick down	向下推右摇杆
+Move the stick, not a button.	请推动摇杆，而不是按按键。
+Press a button, not a stick.	请按按键，而不是推动摇杆。
+That is the left stick. Move the right one.	这是左摇杆，请推动右摇杆。
+That is the right stick. Move the left one.	这是右摇杆，请推动左摇杆。
+That one is already set. Press another, or Skip.	该按键已绑定，请按其他键或选择跳过。
+Peanuts cannot use this button yet. Skip it.	暂不支持此按键，请跳过。
+Peanuts cannot use this button yet. Pick another.	暂不支持此按键，请选择其他键。
+Cheats and mods from this device	从本机导入金手指与模组
+Add cheats or mods from this device	从本机添加金手指或模组
+Add cheats	添加金手指
+Get mods	获取模组
+Install mod	安装模组
+Install mod…	安装模组…
+Installing a mod	正在安装模组
+Adding mods	正在添加模组
+Delete this mod	删除此模组
+Delete this mod?	删除此模组？
+Delete failed	删除失败
+Order of the mods	模组加载顺序
+When two mods that are on have the same file, the one higher in the list wins.	当两个启用的模组修改同一文件时，列表中靠上的优先生效。
+The new order applies from the game's next start.	新的模组顺序将在下次启动游戏时生效。
+Play without mods	无模组运行
+Rebuild with mods	重新构建模组版
+Build with mods failed	模组版构建失败
+Cannot build with mods	无法构建模组版
+Cannot build with these mods	无法使用所选模组构建
+Needs a build	需要构建
+No mods installed	未安装模组
+Apply files to	将文件应用到
+SD card files	SD 卡文件
+Mod kit	模组套件
+Converting with mod kit	正在通过模组套件转换
+Ready. Play starts the game with its code mods.	已就绪，点击开始将带代码模组启动游戏。
+Files, cheats and code mods from this device	管理本机的文件、金手指与代码模组
+All off	全部关闭
+Show in the game	在游戏内显示
+The Cheats and Mods tabs in the quick menu	快捷菜单中的金手指与模组标签页
+The Cheats and Mods tabs of the quick menu, for this game. Off hides them; the cheats you turned on still run.	控制本游戏快捷菜单中是否显示金手指与模组标签页；隐藏后已开启的金手指依然生效。
+Works at once	立即生效
+Not possible here	此处不可用
+Not supported	不支持
+Save as a ZIP	另存为 ZIP
+From a mod	来自模组
+From your file	来自本地文件
+From your folder	来自本地文件夹
+From your zip	来自本地压缩包
+Added earlier	此前已添加
+Restart the game to apply	重启游戏后生效
+Restart the game?	重启游戏？
+Save in the game first	请先在游戏内存档
+The game stops and starts again with the mods as they are now. Progress since the last save is lost.	游戏将关闭并按当前模组配置重新启动，上次存档后的进度将会丢失。
+Build the game first: cheats are made for one build of it	请先构建游戏：金手指需匹配具体的游戏版本
+Added already	已经添加
+No cheats in it	其中没有金手指
+No mods in this zip	该压缩包中不含模组
+Not added	未添加
+Nothing added	未添加任何内容
+Nothing was added.	未添加任何内容。
+Keep them anyway	仍然保留
+These cheats are for another game	这些金手指适用于其他游戏
+These cheats are for another version	这些金手指适用于其他游戏版本
+These cheats do not name their version	这些金手指未标明对应版本
+Reading the zip…	正在读取压缩包…
+Checking free space…	正在检查剩余空间…
+Copying the zip…	正在复制压缩包…
+Counting its files…	正在统计文件数量…
+Builds, now	构建任务 · 进行中
+Builds, history	构建任务 · 历史记录
+No builds yet	暂无构建记录
+Nothing builds now	当前没有进行中的构建
+Nothing builds now. History shows the builds that ended.	当前无构建任务，可在「历史记录」中查看已完成的构建。
+Up next	接下来
+Starting	正在启动
+Queued	已加入队列
+Stop all	全部停止
+Stop the build?	停止当前构建？
+Stop the build queue?	停止构建队列？
+Remove from the queue?	从队列中移除？
+Screens off	息屏继续
+Screens off while a build runs	构建运行时允许息屏
+Waiting for the charger	等待连接充电器
+Waiting for the night	等待夜间时段
+Waiting: a game is running	等待中：有游戏正在运行
+Waiting: the battery is low	等待中：电量过低
+Waiting: the phone is hot	等待中：设备温度较高
+Waiting: the phone is hot. It goes on from where it stopped when it has cooled down. If it does not feel hot, tap Go on anyway.	等待中：设备温度偏高，降温后将自动从断点继续；若机身不烫可点击「仍然继续」。
+Paused: the phone is too hot	已暂停：设备温度过高
+What helps	解决建议
+Open the game page	打开游戏详情页
+Open Builds	打开构建列表
+Add to queue	加入队列
+Build anyway	仍然构建
+Build anyway?	仍然继续构建？
+Build needed	需要构建
+Build with it	使用此文件构建
+Build with update	带更新包构建
+Import again	重新导入
+Import again?	重新导入？
+Import again…	重新导入…
+Import again with DLC	带 DLC 重新导入
+Delete and import	删除并重新导入
+Delete the old game file first?	先删除旧游戏文件？
+Rebuild, import again	重新构建 / 重新导入
+Low disk space	存储空间不足
+Not built yet.	尚未构建。
+No base game found	未找到游戏本体
+No base game found. Only an update or DLC is in the folder.	未找到游戏本体，文件夹中仅包含更新包或 DLC。
+No update was found for this game. The base builds on its own.	未找到该游戏的更新包，将仅使用本体构建。
+No DLC was found for this game.	未找到该游戏的 DLC。
+None found	未找到
+Untested game version	未经测试的游戏版本
+Wrong version	版本不匹配
+More ways	更多方式
+NSP or XCI	NSP 或 XCI
+NSP or XCI, read directly	直接读取 NSP / XCI（免复制 .nup）
+Reads your NSP/XCI files directly, no .nup copy	直接读取原始 NSP/XCI 文件，无需生成 .nup 副本
+Install the companion too	同时安装副屏伴侣
+Installs after the build	构建完成后自动安装
+Add keys	添加密钥
+Choose firmware	选择固件
+Keys and firmware are needed before building.	构建前需要先添加密钥与固件。
+Keys are needed before building.	构建前需要先添加密钥。
+Firmware is needed before building.	构建前需要先选择固件。
+Keys and firmware are added once for every game. A missing font can crash some games at boot.	密钥与固件只需添加一次即可供所有游戏共用；缺少系统字体可能导致部分游戏启动崩溃。
+They stay on this device. Nothing is uploaded.	文件仅保存在本机，不会上传到任何服务器。
+Needed once, before the first build	首次构建前仅需配置一次
+Pick a file…	选择文件…
+Pick the update (.nsp, .nsz, .xci or .xcz)	选择更新包 (.nsp/.nsz/.xci/.xcz)
+Pick a DLC (.nsp, .nsz, .xci or .xcz)	选择 DLC (.nsp/.nsz/.xci/.xcz)
+Reading the update you picked	正在读取所选更新包
+Reading the DLC you picked	正在读取所选 DLC
+Versions	版本信息
+All versions	全部版本
+Areas	分区
+As in Settings	跟随全局设置
+Back up, restore and import	备份、恢复与导入
+Build log and title ID	构建日志与标题 ID
+Share log, title ID and folders	分享日志、标题 ID 与文件夹
+Import pack, home screen shortcut	导入数据包与桌面快捷方式
+Pack, folders and shortcut	数据包、文件夹与快捷方式
+For testing. Every switch at Auto	用于调试测试，默认全为自动
+Starts the game with what is set on this page.	按当前页面设置启动游戏。
+Starts the game's Switch 2 Edition with what is set on this page.	按当前页面设置启动 Switch 2 版游戏。
+Not played	尚未游玩
+Played today	今天玩过
+Played yesterday	昨天玩过
+About, Games	关于 · 支持的游戏
+Search the games	搜索支持的游戏
+Name, short name or title ID	游戏名、简称或标题 ID
+In this app	应用内置
+In your library	已在游戏库中
+Not in your library	未加入游戏库
+Not in your library.	尚未加入游戏库。
+With a dual-screen companion	支持副屏伴侣
+Title IDs	标题 ID
+Copy title ID	复制标题 ID
+How it runs	运行情况
+Known issues	已知问题
+What you need	所需文件
+The base game	游戏本体
+The base game and an update	游戏本体与更新包
+None listed	暂无记录
+Reports on GitHub	查看 GitHub 玩家报告
+Reports on GitHub, opens the browser	在浏览器中打开 GitHub 玩家报告
+Reports from players are on GitHub.	玩家实机报告托管在 GitHub。
+Still being brought up on Android	仍在 Android 适配完善中
+Tested between two devices on the same Wi-Fi.	已在同一 Wi-Fi 下的两台设备间实测联机。
+The picture takes the shape of your screen.	支持画面铺满当前屏幕比例。
+Plays your own Switch games natively on this device.	在本机原生运行你自己的 Switch 游戏。
+Website	官方网站
+Thanks to everyone who tested a game on their device and wrote what they saw.	感谢每一位实机测试并提交反馈的玩家。
+Building a game	构建游戏
+Five steps, about a minute. Everything can be changed later in Settings.	共 5 步，约 1 分钟；所有选项均可随时在设置中修改。
+Your own Switch games, built for this device. Five short steps: file access, your keys, your firmware, your games and their updates.	将你自己的 Switch 游戏构建为本机原生运行版本。只需简单 5 步：文件权限、密钥、固件、游戏目录与更新配置。
+Update and DLC folders	更新包与 DLC 文件夹
+SD card	SD 卡
+Your games show on Home now. Anything here can be changed later in Settings.	游戏已显示在主页，所有配置随时可在设置中调整。
+Games take their fonts from your console's firmware, and Miis their parts. Without the fonts some games stop at their start.	游戏字体与 Mii 部件均取自你的主机固件；缺少固件字体可能导致部分游戏启动时闪退。
+Android lets an app read folders outside its own only with this access. The app reads the folders you add, and nothing leaves this device.	Android 需要此权限才能读取你指定的外部游戏目录。应用仅读取你添加的文件夹，绝不上传任何数据。
+Add every folder you keep games in: the phone, an SD card, both. Open a folder's chip to remove it; its files stay.	添加所有存放游戏的文件夹（本机或 SD 卡均可）；点击文件夹标签可移除，不会删除原文件。
+Turnip, the open Mesa driver, in one build for Adreno 6xx, 7xx and 8xx.	开源 Mesa Turnip 驱动，单包适配 Adreno 6xx / 7xx / 8xx。
+Turnip builds, and Qualcomm's own drivers taken from other devices.	Turnip 构建版以及从其他机型提取的高通官方驱动。
+Turnip test builds aimed at Adreno 8xx. Its author calls them unstable.	面向 Adreno 8xx 的 Turnip 测试版（作者标注为不稳定）。
+Turnip built from Mesa every two weeks, with builds for some phones' quirks.	每两周从 Mesa 构建的 Turnip 驱动，含部分机型专修版。
+Qualcomm's drivers from GameHub, for Adreno 8xx (Snapdragon 8 Elite).	来自 GameHub 的高通驱动，面向 Adreno 8xx（骁龙 8 至尊版）。
+Turnip builds and Qualcomm's own drivers, most of them for Adreno 8xx.	Turnip 与高通官方驱动合集，主力面向 Adreno 8xx。
+Turnip builds for Adreno, including an edition tuned for Snapdragon 8 Gen 2.	Adreno Turnip 构建版，含骁龙 8 Gen 2 优化分支。
+Mesa PanVK builds for supported Mali and Immortalis GPUs with Arm's kbase kernel driver.	适用于 Mali / Immortalis GPU 的 Mesa PanVK 驱动。
+System is the phone's own driver. A custom one can make a game run faster or look right, and another game worse.	「系统」即设备自带驱动。第三方驱动可能让某些游戏更快或画面更正常，但也可能导致另一些游戏异常。
+The phone's own driver.	设备系统自带驱动。
+Recommended for this phone.	本机推荐驱动。
+Follow the recommendation for this game or the app default.	跟随该游戏的推荐驱动或应用默认驱动。
+Your choice applies to games using the app default.	此选择将应用于使用默认驱动的全部游戏。
+Your choice applies to this game on its next start.	此选择将在下次启动本游戏时生效。
+It applies from the next game start.	将在下次启动游戏时生效。
+A driver zip with its meta.json, from anywhere on the phone.	从本机任意位置选择包含 meta.json 的驱动压缩包 (.zip)。
+Pick a zip file	选择 ZIP 文件
+In the app's driver folder.	位于应用驱动目录中。
+Install again	重新安装
+Installed and picked	已安装并选用
+Installed from this file	已从此文件安装
+Show older releases	显示更早版本
+Notes	更新说明
+Hide notes	隐藏说明
+On this phone	当前设备
+Check each release's supported GPUs.	请核对各版本说明中支持的 GPU 型号。
+This source has no driver zips in its releases.	该源的发布页中暂无 .zip 驱动包。
+GitHub did not answer in time	连接 GitHub 超时
+GitHub's limit for this hour is reached	已达 GitHub 本小时 API 限额，请稍后再试
+No notice when the graphics driver left out parts of the picture.	显卡驱动跳过部分画面绘制时不显示提示。
+No notice while the game makes graphics in the background. On a first run parts of the picture may be missing for a moment.	后台编译图形管线时不显示提示。首次运行时个别画面元素可能短暂延后出现。
+Off. Turn it on for a start and play without logs and notices.	已关闭。开启后启动与游玩过程更安静，隐藏日志滚动与技术提示。
+On, but nothing below is picked.	已开启，但下方尚未勾选具体项。
+On. A calm start and no notices over the game. Pick each part below.	已开启：安静启动并隐藏游戏内提示，可在下方勾选分项。
+The game's cover and a peanut instead of log lines, until the game shows.	显示游戏封面与花生加载动画，替代启动时的日志滚动。

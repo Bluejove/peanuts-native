@@ -49,6 +49,7 @@ public final class Toasts {
     private static final Runnable GONE = Toasts::dismiss;
 
     static void show(Context c, CharSequence text, int duration) {
+        text = ZhCn.tr(text);
         boolean main = Looper.myLooper() == Looper.getMainLooper();
         Activity a = main ? Themes.resumed() : null;
         if (a == null || a.isFinishing() || a.isDestroyed() || !ThemeParts.glassNotes(a)) { Toast.makeText(c, text, duration).show(); return; }
