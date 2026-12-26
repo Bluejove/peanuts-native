@@ -1,0 +1,241 @@
+name: Build Y700 Gen 5 APK
+
+on:
+  push:
+    branches: [y700-gen5-opt]
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "GitHub Release tag to publish the APK under"
+        required: false
+        default: "y700-latest"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-y700-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build Peanuts Native 0.2.3 Y700 (arm64 Oryon)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      PACK_WORK: /tmp/nxpack-work
+      RELEASE_TAG: ${{ github.event.inputs.release_tag || 'y700-latest' }}
+      APK_NAME: PeanutsNative-0.2.3-y700-gen5.apk
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Install system packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y zsh patch ninja-build cmake zlib1g-dev
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Python 3.14
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+          cache: pip
+          cache-dependency-path: .github/requirements/lint.txt
+
+      - name: Install Python packages
+        run: python -m pip install -r .github/requirements/lint.txt fonttools
+
+      - name: Setup Rust Android target (crates/libpeanuts_pack.so)
+        working-directory: crates
+        run: |
+          rustup target add aarch64-linux-android
+          rustc --version
+          cargo --version
+
+      - name: Setup .NET 10 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Setup Android SDK & NDK 28.2.13676358
+        run: |
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_NDK_HOME=$SDK/ndk/28.2.13676358" >> "$GITHUB_ENV"
+          yes | "$SDK/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+          "$SDK/cmdline-tools/latest/bin/sdkmanager" \
+            "platforms;android-36" \
+            "build-tools;35.0.0" \
+            "cmake;3.22.1" \
+            "ndk;28.2.13676358"
+
+      - name: Cache large game tables store
+        uses: actions/cache@v4
+        with:
+          path: .git/peanuts-tables
+          key: peanuts-tables-023-${{ hashFiles('kits/tables/*.tsv') }}
+
+      - name: Fetch large game tables (for bundled offline build)
+        run: |
+          python3 scripts/tables.py get --from https://github.com/igawa6/peanuts-native.git
+          python3 scripts/tables.py check
+
+      - name: Cache on-device packer stage
+        id: stage-cache
+        uses: actions/cache@v4
+        with:
+          path: /tmp/nxpack-work/stage
+          key: nxpack-stage-023-oryon-${{ hashFiles('packer/android/**', 'engine/peanuts/pack_worker/**', 'packer/dmsh_xlate_android/**', 'packer/dmsh_xlate/**', 'packer/vk_android_spv_native/**', 'packer/rwspin_native/**', 'third_party/ooz/**', 'third_party/zstd-zbic/**', 'third_party/ryujinx/**') }}
+
+      - name: Build on-device packer stage (SM8850P ARMv8.6-A)
+        if: steps.stage-cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p "$PACK_WORK"
+          zsh scripts/ondevice-stage.sh "$PACK_WORK" all
+          ls -lh "$PACK_WORK/stage/lib"
+
+      - name: Verify packer stage contents
+        run: |
+          for f in libpython3.14.so libnxpack.so libzbicdec.so libcra.so libdmsh_xlate.so libSPIRV-Tools-shared.so libdmsh_spvn.so libdmsh_rwspin.so libunoodle.so; do
+            test -f "$PACK_WORK/stage/lib/$f" || { echo "Missing $f"; exit 1; }
+          done
+          test -f "$PACK_WORK/stage/python/lib/python3.14/lib-dynload/_nxyaz0.cpython-314-aarch64-linux-android.so" || { echo "Missing _nxyaz0"; exit 1; }
+          python3 packer/xlate_tree.py --check-lib "$PACK_WORK/stage/lib/libdmsh_xlate.so"
+
+      - name: Run unit tests (CpuCores, RunningDisplay, ZhCn, Rust, Importer)
+        run: |
+          python3 packer/tests/test_android_cpucores.py
+          python3 tests/test_running_display.py
+          python3 packer/tests/test_zh_cn.py
+          (cd crates && cargo test --workspace --locked --offline)
+          cmake -S engine/peanuts/import -B /tmp/nximport-test -DCMAKE_BUILD_TYPE=Release
+          cmake --build /tmp/nximport-test -j "$(nproc)"
+          ctest --test-dir /tmp/nximport-test --output-on-failure
+
+      - name: Cache Gradle packages
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-023-${{ hashFiles('app/build.gradle', 'app/gradle/wrapper/gradle-wrapper.properties') }}
+          restore-keys: gradle-023-
+
+      - name: Build optimized Y700 Gen 5 APK (0.2.3)
+        working-directory: app
+        env:
+          Y700_KEYSTORE_B64: ${{ secrets.Y700_KEYSTORE_B64 }}
+          Y700_KEYSTORE_PASS: ${{ secrets.Y700_KEYSTORE_PASS }}
+        run: |
+          chmod +x gradlew
+          if [ -n "$Y700_KEYSTORE_B64" ] && [ -n "$Y700_KEYSTORE_PASS" ]; then
+            printf '%s' "$Y700_KEYSTORE_B64" | base64 -d > /tmp/y700-signing.p12
+            export NX_SIGN_STORE=/tmp/y700-signing.p12
+            export NX_SIGN_ALIAS=y700
+            export NX_SIGN_PASS="$Y700_KEYSTORE_PASS"
+            echo "Using persistent Y700 signing key from GitHub Secrets"
+          else
+            echo "::warning::Y700_KEYSTORE_B64 not set; falling back to runner debug key"
+          fi
+          ./gradlew assembleRelease \
+            -PnxApp=peanuts \
+            -PnxAppId=y700 \
+            -PnxLabel="Peanuts Native Y700" \
+            -PnxVersion=0.2.3-y700 \
+            -PnxDebuggable=false \
+            -PnxGenericHost=true \
+            -PnxKits=bundled \
+            -PnxPackStage="$PACK_WORK/stage" \
+            --no-daemon \
+            --stacktrace
+          APK=$(find build/outputs/apk/release -name '*.apk' | head -n 1)
+          test -n "$APK" || { echo "APK not found"; exit 1; }
+          cp "$APK" "$GITHUB_WORKSPACE/$APK_NAME"
+          ls -lh "$GITHUB_WORKSPACE/$APK_NAME"
+          sha256sum "$GITHUB_WORKSPACE/$APK_NAME" | tee "$GITHUB_WORKSPACE/$APK_NAME.sha256"
+
+      - name: Verify APK metadata, libraries, and signature
+        run: |
+          BT="$ANDROID_HOME/build-tools/35.0.0"
+          BADGING=$("$BT/aapt2" dump badging "$GITHUB_WORKSPACE/$APK_NAME")
+          echo "$BADGING" | head -n 5
+          echo "$BADGING" | grep -q "name='dev.nxnative.android.y700'" || { echo "Wrong package ID"; exit 1; }
+          echo "$BADGING" | grep -q "versionCode='200300'" || { echo "Wrong versionCode"; exit 1; }
+          echo "$BADGING" | grep -q "versionName='0.2.3-y700'" || { echo "Wrong versionName"; exit 1; }
+          if echo "$BADGING" | grep -q "application-debuggable"; then
+            echo "APK must not be debuggable"; exit 1
+          fi
+          "$BT/apksigner" verify --print-certs "$GITHUB_WORKSPACE/$APK_NAME"
+          for entry in \
+            lib/arm64-v8a/libnxhost.so \
+            lib/arm64-v8a/libnxlaunch.so \
+            lib/arm64-v8a/libpeanuts_pack.so \
+            lib/arm64-v8a/libdmsh_xlate.so \
+            lib/arm64-v8a/libSPIRV-Tools-shared.so \
+            assets/i18n/zh_cn.tsv \
+            assets/pack/tools.zip \
+            assets/pack/python.zip; do
+            unzip -l "$GITHUB_WORKSPACE/$APK_NAME" "$entry" >/dev/null || { echo "Missing APK entry: $entry"; exit 1; }
+          done
+          echo "All APK checks passed!"
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: PeanutsNative-0.2.3-Y700-Gen5-APK
+          path: |
+            ${{ env.APK_NAME }}
+            ${{ env.APK_NAME }}.sha256
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SHA=$(cut -d' ' -f1 "$GITHUB_WORKSPACE/$APK_NAME.sha256")
+          SIZE=$(du -h "$GITHUB_WORKSPACE/$APK_NAME" | cut -f1)
+          cat > /tmp/release-notes.md <<EOF
+          ## Peanuts Native 0.2.3 — Y700 Gen 5 (\`TB323FU\`) 定制优化版
+
+          - **版本**: \`0.2.3-y700\`（基于上游正式修复版 \`v0.2.3-2\`，commit \`${{ github.sha }}\`）
+          - **包名**: \`dev.nxnative.android.y700\`（\`versionCode=200300\`，使用同一固定签名密钥，可从 \`0.2.2.1-y700\` **直接覆盖安装，保留所有已构建游戏、存档与驱动**；同时与官方原版互不覆盖）
+          - **构建内容**: 完整通用宿主（Generic Host）+ 内置 ZeroFG 帧生成 + Rust \`.pnk\` 构建套件引擎（\`libpeanuts_pack.so\`）+ 内置全部 198 款游戏离线构建表（\`bundled\`）+ 非调试 Release ART 模式（\`debuggable=false\`）
+          - **文件大小**: \`${SIZE}\`
+          - **SHA-256**: \`${SHA}\`
+
+          ### 上游 0.2.3 重磅更新
+          - **Peanuts Native Kits (\`.pnk\`)**：支持导入/订阅带数字签名的 \`.pnk\` 构建套件（\`davdxpx/peanuts-kits\`），无需等待应用更新即可获取新游戏适配、修复、按 GPU 分类的实机测试状态与版本回退；同时本定制版仍内置全量离线构建表，离线环境下亦可直接构建内置游戏。
+          - **全新游戏内菜单**：卡片式性能/显示/操控控制、性能瓶颈实时诊断（过热 / GPU / CPU / 着色器卡顿）、**存档时间线**（带截图的历史存档快照一键回溯）、一键纯净截屏、游玩战绩卡与续航目标调频。
+          - **内置 ZeroFG 帧生成**：无需外部 \`Lossless.dll\` 即可在游戏内实时切换 \`关闭 / ZeroFG / LSFG\` 帧生成。
+          - **游玩时学习着色器 & 性能回升**：修复 0.2.2 在部分游戏中的每绘制遍历回退与长时游玩掉帧问题，全局开启着色器学习，下次启动优先预热。
+          - **操控增强**：新增右摇杆反转、按键锁定/连发（Turbo）/宏命令、十字键几何微调与触控震动强度自定义。
+
+          ### 针对拯救者 Y700 第五代（骁龙 8E5 SM8850P + Adreno 840 + 3040×1904 16:10 165Hz）的定制优化
+          1. **SM8850P ARMv8.6-A 原生指令集与编译优化**：全线原生库（含 0.2.3 新增的 \`zerofg\` 与 \`pntouch\`）启用实机验证的 \`-march=armv8.6-a+crc+crypto+fp16+fp16fml+sha3+sm4+i8mm+bf16\`，宿主 \`libnxhost.so\` 与 \`pn_mod_*\` 由 \`-O1\` 提升至 \`-O2 -fno-strict-aliasing\`；保持 \`.NET 10\` NativeAOT 着色器转译器默认稳定配置。
+          2. **全大核 2+6 调度与双超大核防饿死优化**：修正 \`dm_pack.c\`、\`nxlaunch.c\` 与 \`CpuCores.java\` 的核心分类（\`>= 3.0 GHz\` 大核底线）；并在开启「使用大核」且检测到 2 颗 \`>= 4.0 GHz\` 超大核（Oryon Prime）时自动将 \`vk-replay\` 与游戏主线程 \`0x1001\` 分别隔离在两颗超大核上，彻底避免主线程被挤到小/中核导致严重锁卡顿。
+          3. **平板端构建并发提速**：\`CpuCores.MAX_WORKERS=6\`、\`BuildMemory\` 12GB 档 \`5/4\`、16GB+ 档 \`6/6\`，解除 \`PackService\` 转译并发 4 线程硬上限。
+          4. **默认启用 \`PN_LOCK_SPIN=50\` 锁自旋优化**：显著减少 \`ArbitrateLock\` 休眠唤醒造成的百毫秒级掉帧深坑（仍可在 \`env.txt\` 或「额外环境变量」中用 \`PN_LOCK_SPIN=0\` 覆盖）。
+          5. **内置 \`Alliance-Sky/turnip-peanuts-native\` 驱动源**：在「GPU 驱动 › 添加驱动」置顶展示，方便 Y700 五代一键安装/更新 Adreno 840 专版 Turnip（如 \`Turnip_A8xx_P1-Fix\`）。
+          6. **全面升级的简体中文界面汉化**：内置 **2,905 条**词条 + 60+ 条动态模板，完整覆盖 0.2.3 全新游戏内菜单、\`.pnk\` 构建套件、ZeroFG 帧生成、存档时间线、性能瓶颈诊断、副屏伴侣、手柄校准与连发宏，同时支持设置页中英文双语搜索并保留游戏名、标题 ID、路径与技术日志原文。
+
+          ### 升级安装说明
+          - 如果平板上已安装之前的 \`0.2.2.1-y700\`（\`dev.nxnative.android.y700\`），**直接覆盖安装即可，切勿先卸载**，所有已构建游戏、存档、密钥、固件与 GPU 驱动都会完整保留。
+          EOF
+          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release upload "$RELEASE_TAG" "$GITHUB_WORKSPACE/$APK_NAME" "$GITHUB_WORKSPACE/$APK_NAME.sha256" --clobber
+            gh release edit "$RELEASE_TAG" --notes-file /tmp/release-notes.md --title "Peanuts Native 0.2.3 Y700 Gen 5 (0.2.3-y700)"
+          else
+            gh release create "$RELEASE_TAG" "$GITHUB_WORKSPACE/$APK_NAME" "$GITHUB_WORKSPACE/$APK_NAME.sha256" \
+              --target "${{ github.sha }}" \
+              --title "Peanuts Native 0.2.3 Y700 Gen 5 (0.2.3-y700)" \
+              --notes-file /tmp/release-notes.md
+          fi
