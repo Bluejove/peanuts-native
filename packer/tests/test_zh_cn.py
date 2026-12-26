@@ -128,7 +128,7 @@ class TranslatorTest(unittest.TestCase):
         self.assertEqual(out['12 games'], '12 款游戏')
         self.assertEqual(out['Played 2h 15m'], '已游玩 2 小时 15 分钟')
         # 0.2.3 assertions
-        self.assertEqual(out['Build kits'], '构建套件')
+        self.assertEqual(out['Build kits'], '构建套件 (Build Kits)')
         self.assertEqual(out['Import .pnk kit'], '导入 .pnk 套件')
         self.assertEqual(out['Save timeline'], '存档时间线')
         self.assertEqual(out['Session card'], '本次战绩卡')
