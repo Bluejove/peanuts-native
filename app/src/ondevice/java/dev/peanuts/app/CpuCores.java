@@ -11,7 +11,8 @@ import java.nio.file.Files;
  */
 final class CpuCores {
     static final double LITTLE = 0.75;
-    static final int MAX_WORKERS = 4;   // more workers each hold a copy of the profile's tables (memory) for little more speed
+    static final long BIG_FLOOR_KHZ = 3_000_000L;   // >= 3.0 GHz Oryon Performance cores are always big cores even beside >4.5 GHz Prime cores
+    static final int MAX_WORKERS = 6;   // allow up to 6 workers on 8-big-core flagships (BuildMemory caps for RAM)
 
     private CpuCores() {}
 
@@ -21,7 +22,7 @@ final class CpuCores {
         for (long f : maxKhz) high = Math.max(high, f);
         int n;
         if (high == 0) n = available - 2;
-        else { n = 0; for (long f : maxKhz) if (f >= LITTLE * high) n++; }
+        else { n = 0; for (long f : maxKhz) if (f >= LITTLE * high || f >= BIG_FLOOR_KHZ) n++; }
         return Math.max(1, Math.min(MAX_WORKERS, n));
     }
 

@@ -26,6 +26,7 @@ set(NXIMPORT_SOURCES
     ${NX_ZSTD})
 if(ANDROID)
   add_library(nximport SHARED ${NXIMPORT_SOURCES} ${CMAKE_CURRENT_SOURCE_DIR}/nximport_jni.c)
+  target_compile_options(nximport PRIVATE -march=armv8.6-a+crc+crypto+fp16+fp16fml+sha3+sm4+i8mm+bf16)
   target_link_options(nximport PRIVATE -Wl,--no-undefined -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384)
   target_link_libraries(nximport PRIVATE log z)   # z: zlib, for a deflated member of a firmware .zip (nx_zip.c / nximport.c font_try_zip_deflate); the NDK ships it
 else()

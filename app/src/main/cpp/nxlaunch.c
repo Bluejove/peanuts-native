@@ -694,24 +694,25 @@ static long cpu_max_khz(int c) {
 }
 JNIEXPORT jint JNICALL Java_dev_peanuts_app_Native_pinThreads(JNIEnv *env, jclass cls, jboolean separateMain) {
     (void)env; (void)cls;
-    static cpu_set_t fast, mid; static int ready;
+    static cpu_set_t fast, mid; static long top_khz; static int ready;
     if (!ready) {
         int n = (int)sysconf(_SC_NPROCESSORS_CONF); if (n > CPU_SETSIZE) n = CPU_SETSIZE;
         long top = 0;
         for (int c = 0; c < n; c++) { long k = cpu_max_khz(c); if (k > top) top = k; }
         if (!top) return -1;   // no cpufreq: leave the scheduler alone
-        // Fast: the cores at the top clock. Middle: the others at 75 % of it or more (a mid cluster: 2.8 of 3.19 GHz on a Snapdragon 8 Gen 2, 3.53 of 4.32 on an
-        // 8 Elite), never the small cores (1.8 of 2.8 on an older big.LITTLE). Without a middle group the encoder and the game share the fast cores
+        // Fast: the cores at the top clock. Middle: the others at 75 % of it or more (and >= 3.0 GHz Oryon Performance cores on 8 Elite / 8 Elite Gen 5),
+        // never the small cores (1.8 of 2.8 on an older big.LITTLE). Without a middle group the encoder and the game share the fast cores
         CPU_ZERO(&fast); CPU_ZERO(&mid);
-        for (int c = 0; c < n; c++) { long k = cpu_max_khz(c); if (k == top) CPU_SET(c, &fast); else if (k * 4 >= top * 3) CPU_SET(c, &mid); }
+        for (int c = 0; c < n; c++) { long k = cpu_max_khz(c); if (k == top) CPU_SET(c, &fast); else if (k * 4 >= top * 3 || k >= 3000000L) CPU_SET(c, &mid); }
         if (!CPU_COUNT(&mid)) mid = fast;
+        top_khz = top;
         ready = 1;
         fprintf(stderr, "[nxlaunch] thread placement: the replay thread on %d core(s) at %ld MHz, the encoder and the game on %d%s\n",
                 CPU_COUNT(&fast), top / 1000, CPU_COUNT(&mid), CPU_EQUAL(&mid, &fast) ? " (the same: no middle cluster)" : "");
     }
-    // With two fast cores, give replay and guest main one each. Leave the other guest threads on the middle cores.
+    // With two fast cores (>= 4 GHz Oryon Prime pair or profile-tuned), give replay and guest main one each. Leave the other guest threads on the middle cores.
     cpu_set_t replay = fast, main_core = fast;
-    int isolate = separateMain && CPU_COUNT(&fast) == 2 && !CPU_EQUAL(&fast, &mid);
+    int isolate = (separateMain || top_khz >= 4000000L) && CPU_COUNT(&fast) == 2 && !CPU_EQUAL(&fast, &mid);
     if (isolate) {
         for (int c = 0; c < CPU_SETSIZE; ++c) {
             if (!CPU_ISSET(c, &fast)) continue;
